@@ -1,0 +1,3 @@
+# Preserve exact raw bytes across Windows and Linux CI so SHA-256 manifests and
+# frozen Lean v7 checksums remain invariant across git checkouts.
+* -text

@@ -1,0 +1,539 @@
+\pdfinfo{/Author () /Creator () /Producer ()}
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm,top=22mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,xcolor,hyperref}
+\definecolor{ink}{HTML}{174855}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={F06: Upper-boundary regularity on the square}}
+\pagestyle{plain}
+\setlength{\headheight}{14pt}
+\setlength{\parskip}{2pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\area}[1]{\lvert #1\rvert}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\cl}{\overline}
+\newcommand{\HH}{\mathcal H^1}
+\newcommand{\ones}{\mathbf 1}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\code}[1]{{\small\ttfamily\def\_{\textunderscore\allowbreak}#1}}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[2]
+\begin{document}
+\begin{center}
+{\large\color{ink} F06 \quad|\quad Final mathematical closure A}\\[5pt]
+{\LARGE\bfseries Upper-boundary regularity on the square}\\[5pt]
+{\normalsize Independent proof for \S4.4 of release candidate \texttt{v1.0-rc3}}\\[2pt]
+{\small 7 December 2026}
+\end{center}
+
+\section{Statement and variational hypotheses}
+Let $a\geq0$, $A=a+1$, $\mathbf e=(1,1)$, $Q=(0,1)^2$, and $D=(-1,1)^2$.
+On $Q$ minimize
+\begin{equation}
+ J_a(v)=\int_Q\left\{\tfrac12|\nabla v-a\mathbf e-y|^2+v\right\}\,dy
+ \label{eq:J}
+\end{equation}
+over nonnegative convex $H^1(Q)$ functions. The norm in the energy is Euclidean.
+Use the convex representative in the interior and its continuous trace on the
+closed square. The existence of that trace follows below. A trace convention is
+necessary because an integral over $Q$ does not detect arbitrary changes of
+point values on its boundary.
+
+\begin{theorem}[Upper edges and northeast corner]\label{th:main}
+For the minimizer $v$ of \eqref{eq:J}, define
+\[
+ U(t)=v(\mathbf e-t)+A(t_1+t_2),\qquad
+ W(x)=U(|x_1|,|x_2|).
+\]
+Then $W$ is convex and belongs to $C^{1,1}_{\rm loc}(D)$. In particular
+\[
+ \widetilde v(y)=W(\mathbf e-y)-A(2-y_1-y_2),\qquad y\in(0,2)^2,
+\]
+is a local $C^{1,1}$ extension through every point of the two relatively open
+upper edges and through $(1,1)$. Its coordinate derivatives on the physical edges satisfy
+\[
+ \partial_1\widetilde v(1,s)=A,\qquad
+ \partial_2\widetilde v(s,1)=A\qquad(0<s\leq1).
+\]
+For every $x_0\in D$, $B_d(x_0)\subset D$, $d>0$, $p\in\partial W(x_0)$,
+and $|y-x_0|<d/4$,
+\begin{equation}
+ 0\leq W(y)-W(x_0)-p\cdot(y-x_0)
+ \leq C_d |y-x_0|^2,\qquad C_d=128(3+2a/d).
+ \label{eq:target}
+\end{equation}
+On any convex $K\subset D$ with this common clearance $d$, the actual gradient
+satisfies $|\nabla W(x)-\nabla W(y)|\leq2C_d|x-y|$ for all $x,y\in K$.
+\end{theorem}
+
+The proof supplies the two inputs named \code{hUpperSlope} and
+\code{Ch44GaussGreenInterface} in the release. The latter is instantiated by
+one affine function, one boundary trace and one Dirichlet integral. The full
+comparison with that function yields the release constant. Its first variation
+yields the smaller constant in \eqref{eq:target}. The clearance $d$ can
+decrease to zero on approach to the mixed corners.
+
+\section{Preliminary regularity and the coordinate slope bound}
+\begin{lemma}[Existence, uniqueness and a Lipschitz representative]\label{lem:lip}
+Problem \eqref{eq:J} has a unique minimizer in $H^1(Q)$. In physical
+coordinates $\Omega=a\mathbf e+Q$, $u(x)=v(x-a\mathbf e)$ is Lipschitz with
+constant $2R$, where $R=\sup_{\Omega}|x|$.
+\end{lemma}
+\begin{proof}
+Bounded energy on a minimizing sequence bounds the gradient in $L^2$ and
+the nonnegative means in $L^1$. Poincar\'e's inequality bounds the $H^1$ norm.
+The weakly closed admissible cone can be described by $u\geq0$ a.e.\ and
+$\partial_{\xi\xi}u\geq0$ in distributions in every direction $\xi$.
+The latter condition characterizes the convex representative, by interior
+mollification. Weak compactness and lower semicontinuity give a minimizer.
+Strict convexity of the squared norm gives equal gradients for any two
+minimizers by the midpoint test. Their constant difference is zero by equality
+of energies.
+
+Here is a direct bound on the gradient. At a point of differentiability set
+$p=\nabla u(x)$, $b=x\cdot p-u(x)$, and $\pi=b-|p|^2/2$. The affine
+function $z\mapsto z\cdot p-b$ supports $u$. Keep the pairs $(p,b)$ for
+which $\pi\geq0$, add $(0,0)$, and take their closure $G$. Since
+$|p|^2/2\leq b\leq R|p|$ for a kept pair, $G$ is compact. Put
+$\widehat u(z)=\max_{(p,b)\in G}(z\cdot p-b)$. It is a nonnegative
+Lipschitz convex minorant of $u$. At each differentiability point of
+$\widehat u$, an active pair has $p=\nabla\widehat u$, so
+$z\cdot\nabla\widehat u-\widehat u-|\nabla\widehat u|^2/2\geq0$.
+At every kept type, its original plane is active and $\widehat u=u$;
+where both functions are differentiable their gradients agree. Thus replacing
+$u$ by $\widehat u$ increases the pointwise profit
+$z\cdot\nabla u-u-|\nabla u|^2/2$ strictly on all negative-profit
+differentiability points, up to null sets, and leaves it equal elsewhere.
+The energy is the integral of $|z|^2/2$ minus that profit. Minimality forces
+the negative-profit set to be null. Consequently $|\nabla u|\leq 2R$ a.e.
+Interior mollification along compact segments gives the Lipschitz estimate
+on $\Omega$ and the unique continuous extension to its closure.
+\end{proof}
+
+This preliminary estimate can also be imported from McCann--Rankin--Zhang
+(MRZ), arXiv:2412.15505v4, Lemma A.1. Only bounded first derivatives enter.
+
+\begin{lemma}[Increasing rearrangement on square slices]\label{lem:sort}
+Let $F$ be convex and Lipschitz on $\cl Q$. For each fixed second coordinate
+$z$, replace $s\mapsto F(s,z)$ by its increasing equimeasurable quantile
+$F^\uparrow(s,z)$. Choose the endpoint values $\min_s F(s,z)$ and
+$\max_s F(s,z)$. Then $F^\uparrow$ is convex, Lipschitz, and
+\begin{equation}
+ \int_Q|\partial_i F^\uparrow|^2\leq\int_Q|\partial_i F|^2
+ \quad(i=1,2).
+ \label{eq:sort}
+\end{equation}
+Slice means are preserved, including on the transverse boundary. If
+$F\geq\psi$ and $\psi$ is continuous and nondecreasing in $s$, then
+$F^\uparrow\geq\psi$.
+\end{lemma}
+\begin{proof}
+Set $I(z,c)=\{s\in[0,1]:F(s,z)\leq c\}$ and $m(z)=\min_sF(s,z)$.
+The epigraph of the rearrangement in the variables $(s,z,c)$ is given by
+$c\geq m(z)$ and $0\leq s\leq |I(z,c)|$ on $0\leq z\leq1$.
+The first condition distinguishes empty fibers from nonempty fibers of length
+zero. Each nonempty fiber is a compact interval. A convex combination of
+two such intervals is contained in the interval at the interpolated $(z,c)$,
+and has length the same convex combination of their lengths. This proves
+epigraph convexity. Inclusion of sublevel sets gives order preservation and
+hence preserves a lower obstacle fixed by sorting. Equimeasurability gives
+the mean statement.
+
+Sorting is a sup-norm contraction by order preservation and commutation with
+addition of constants. This preserves a Lipschitz bound in the transverse
+variable. On a fixed slice with Lipschitz constant $L>0$, for any two values
+$c<c'$ in its range, a subinterval crosses from $c$ to $c'$ with all
+intermediate values strictly between them. Its length is at least
+$(c'-c)/L$. Thus $|\{c<F<c'\}|\geq(c'-c)/L$. If the sorted slice takes
+values $c<c'$ at $s<s'$, equimeasurability puts this measure at most
+$s'-s$. This gives the same axial Lipschitz bound. Constant slices are immediate.
+
+For a piecewise affine slice $g$, omit the finitely many vertex and plateau
+values. At a regular value $c$ let $m_j$ denote the nonzero slopes of the
+branches crossing that value. The sublevel length has derivative
+$\sum_j |m_j|^{-1}$, so the rearranged inverse graph gives
+\[
+ \int_0^1 |(g^\uparrow)'|^2
+ =\int_{\min g}^{\max g} \frac{dc}{\sum_j|m_j|^{-1}}
+ \leq \int_{\min g}^{\max g}\sum_j|m_j|\,dc
+ =\int_0^1|g'|^2 .
+\]
+Atoms give constant intervals of the sorted function and contribute zero.
+Dyadic linear interpolants converge uniformly and in $H^1$ since their
+derivatives are cell averages. Sup-norm contraction and weak lower
+semicontinuity pass the inequality to $g$. Integrate in $z$.
+
+For the transverse derivative use
+$\|g^\uparrow-k^\uparrow\|_2\leq\|g-k\|_2$. Indeed, after a common shift to
+make the slices nonnegative, the layer-cake formula gives
+$\int gk\leq\int g^\uparrow k^\uparrow$: terminal intervals of prescribed
+lengths have maximal intersection. The squared norms of individual slices
+are preserved. Apply the contraction to the slices at $z$ and $z+\epsilon$,
+divide the squared inequality by $\epsilon^2$, and integrate over
+$0<z<1-\epsilon$. The Lipschitz bounds justify dominated convergence of
+the difference quotients a.e. This proves \eqref{eq:sort}.
+\end{proof}
+
+\begin{lemma}[Coordinate secants]\label{lem:slope}
+If $x,y\in\cl Q$ and $x_i\leq y_i$ for $i=1,2$, then
+\begin{equation}
+ 0\leq v(y)-v(x)\leq A\big((y_1-x_1)+(y_2-x_2)\big).
+ \label{eq:slope}
+\end{equation}
+In particular $U$ is coordinatewise nondecreasing and each of its
+coordinate secants has slope in $[0,A]$.
+\end{lemma}
+\begin{proof}
+Write $I_{c,Q}(F)=\int_Q(\tfrac12|\nabla F-(c\mathbf e+t)|^2+F)$.
+For $c\geq0$ and either coordinate, the corresponding linear gradient
+term on that slice is exactly
+\begin{equation}
+ -\int_0^1(c+s)\partial_sF\,ds
+ =\int_0^1 F\,ds+cF(0,z)-(c+1)F(1,z).
+ \label{eq:sliceflux}
+\end{equation}
+Sorting in $s$ decreases the lower endpoint and increases the upper one.
+The other coordinate's integrated term is unchanged: integrate it by parts
+in that coordinate and use slice means in the bulk and on its two boundary
+faces. The potential is also preserved. Lemma~\ref{lem:sort} thus gives
+$I_{c,Q}(F^\uparrow)\leq I_{c,Q}(F)$.
+
+Apply this separately in each coordinate to $v$ with $c=a$ and obstacle zero.
+Uniqueness proves $v=v^\uparrow$ for each sorting operation.
+The map $T F(t)=F(\mathbf e-t)+A(t_1+t_2)$ bijects the original
+class with convex functions above $\psi_Q(t)=A(t_1+t_2)$. We have
+$\nabla(TF)-t=-(\nabla F(\mathbf e-t)-a\mathbf e-(\mathbf e-t))$ and
+\begin{equation}
+ I_{0,Q}(TF)=J_a(F)+A,
+ \label{eq:shift}
+\end{equation}
+since $\int_Q(t_1+t_2)=1$. Thus $U=Tv$ uniquely minimizes $I_{0,Q}$
+above $\psi_Q$. The same two sorting comparisons, now with $c=0$,
+preserve this increasing obstacle and prove $U$ is increasing in each
+coordinate. The two monotonicities give \eqref{eq:slope} directly,
+including endpoints by continuity. They also give the asserted secants of $U$.
+\end{proof}
+
+\section{Full-square minimization}
+\begin{lemma}[Reflection and the energy of four quadrants]\label{lem:reflect}
+Put $\psi_D(x)=A(|x_1|+|x_2|)$ and
+$I_D(F)=\int_D(\tfrac12|\nabla F-x|^2+F)$. Then $W$ is convex on
+$\cl D$, lies above $\psi_D$, is $A$-Lipschitz for the $\ell^1$ distance,
+and minimizes $I_D$ among convex functions above $\psi_D$.
+Its energy is $4(J_a(v)+A)$.
+\end{lemma}
+\begin{proof}
+The componentwise triangle inequality, the coordinate monotonicity of $U$
+and convexity of $U$ give convexity of $U(|x_1|,|x_2|)$. The obstacle
+and Lipschitz bound follow from the definition and Lemma~\ref{lem:slope}.
+For each of the four diagonal sign matrices $R$, an arbitrary competitor
+$V$ gives $V_R(t)=V(Rt)$ on $Q$, convex and above $\psi_Q$.
+Orthogonality and the a.e.\ chain rule give
+$\nabla V_R(t)-t=R(\nabla V(Rt)-Rt)$. The axes have area zero. Hence
+\[
+ I_D(V)=\sum_R I_{0,Q}(V_R)\geq4I_{0,Q}(U)
+ =I_D(W)=4(J_a(v)+A).
+\]
+The bijection in \eqref{eq:shift} requires only convexity and the obstacle
+for quadrant competitors. It imposes no slope restriction on $V_R$.
+The argument applies directly to finite-energy competitors for the
+$H^1$ formulation. For the released closed-square Lipschitz test class
+every $V_R$ is an admissible Lipschitz test. The lift used below belongs
+to this class.
+
+Explicitly, $\bar V(x)=\frac14\sum_R V(Rx)$ is convex, even and feasible.
+The derivative of the average is the average of the pullback derivatives
+a.e. Jensen's inequality for $|\cdot|^2$ and invariance of volume yield
+$I_D(\bar V)\leq I_D(V)$. Evenness gives $I_D(\bar V)=4I_{0,Q}(\bar V|_Q)$.
+Finally, $\phi(y)=\bar V(\mathbf e-y)-A(2-y_1-y_2)$ is a nonnegative
+convex original competitor and $I_{0,Q}(\bar V|_Q)=J_a(\phi)+A$.
+These are precisely the three real-energy premises of the symmetrization
+theorem in \code{ProOpen1Closures.lean}.
+\end{proof}
+
+\section{The affine competitor and the boundary flux}
+The following construction applies to any convex $W$ on $\cl D$, Lipschitz
+for $\ell^1$ with constant $M$, minimizing $I_D$ above a fixed lower
+obstacle, provided the competitor class contains its affine maxima and their
+convex interpolations with $W$. For the F06 minimizer take $M=A$.
+
+\begin{lemma}[One affine lift for all estimates]\label{lem:lift}
+Fix $B_d(x_0)\subset D$, $0<r<d/4$, and any support
+$P(x)=W(x_0)+p\cdot(x-x_0)$. Set $f=W-P$ and
+$h=\max_{\cl B_r(x_0)} f$. If $h>0$, there is a unit vector $n$ so that,
+writing $s=(x-x_0)\cdot n$,
+\[
+ \ell(x)=\frac h{2r}(r+s),\quad L=P+\ell,\quad
+ q=\nabla L,\quad w=(L-W)_+,\quad S=D\cap\{L>W\},
+\]
+the set $S$ is open, convex, contains $x_0$, and is contained in
+$\{-r<s<r\}$. We have $w(x_0)=h/2$, $0\leq w\leq h$, and
+$\|q\|_\infty\leq M$.
+\end{lemma}
+\begin{proof}
+Continuity and convexity put a maximum on the sphere, at $x_*=x_0+rn$.
+The open-ball supremum agrees with the closed-ball maximum by continuity.
+Choose $g\in\partial W(x_*)$, possible at an interior point. The affine
+support to $f$ with slope $g-p$ is at most $h$ on the ball, with equality
+at $x_*$. Thus $g-p=\kappa n$ with $\kappa\geq0$ by the supporting
+hyperplane of a Euclidean ball (including the zero-vector case). At
+$x_0$ the support inequality gives $0\geq h-\kappa r$.
+For $s\leq-r$, $\ell\leq0\leq f$; for $s\geq r$,
+$f\geq h+\kappa(s-r)\geq \ell$. These prove the slab and height bounds;
+strict positivity at the center proves positive area. Concavity of $L-W$
+gives convexity of $S$. The lifted gradient is
+\begin{equation}
+ q=(1-\theta)p+\theta g,\qquad
+ \theta=\frac{h}{2r\kappa}\in(0,1/2].
+ \label{eq:slopes}
+\end{equation}
+Testing supports along the two coordinate lines gives
+$\|p\|_\infty,\|g\|_\infty\leq M$. This proves the same bound on $q$.
+\end{proof}
+
+\begin{lemma}[Exact energy comparison]\label{lem:energy}
+Let $\Gamma=\{z\in\partial D:w(z)>0\}$, $B=\HH(\Gamma)$,
+$E=\int_D|\nabla w|^2$. Write $\nu$ for the outward unit normal,
+defined off the four vertices. Then
+\begin{align}
+ I_D(W+w)-I_D(W)
+ &=3\int_D w+\int_{\partial D}w(q-z)\cdot\nu\,d\HH-\tfrac12 E\geq0,
+ \label{eq:energy}\\
+ E&\leq3\int_D w+\int_{\partial D}w(q-z)\cdot\nu\,d\HH
+ \leq 3h|S|+(M-1)_+\,hB .
+ \label{eq:first}
+\end{align}
+\end{lemma}
+\begin{proof}
+$W+w=\max(W,L)$ is feasible. On $S$, $\nabla w=q-\nabla W$ a.e.;
+off $S$, $\nabla w=0$ a.e., including any positive-area equality set
+by the Lipschitz positive-part chain rule. Therefore the difference of
+the squared-gradient integrands equals $(q-z)\cdot\nabla w-
+|\nabla w|^2/2$. In the fixed square the two coordinate integrations
+by parts give
+\[
+ \int_D(q-z)\cdot\nabla w=2\int_Dw+
+ \sum_{i=1}^2\left[
+    (q_i-1)\int_{z_i=1}w+
+    (-q_i-1)\int_{z_i=-1}w\right].
+\]
+The face integrals use ordinary length. This identity is just the
+one-dimensional fundamental theorem for Lipschitz slices and Fubini.
+It includes no trace of $\nabla W$ and needs no normal on the internal
+boundary of $S$. Adding the potential proves \eqref{eq:energy}.
+For $0<t\leq1$, $W+t w=(1-t)W+t\max(W,L)$ is also feasible. Its energy
+increment equals
+\[
+ t\left(3\int_Dw+\int_{\partial D}w(q-z)\cdot\nu\,d\HH-E\right)
+ +\tfrac12t^2E .
+\]
+Divide by $t$ and let $t\downarrow0$. On each face $z\cdot\nu=1$ and
+$q\cdot\nu\leq M$ by \eqref{eq:slopes}. Only $\Gamma$ contributes.
+This yields \eqref{eq:first}.
+\end{proof}
+
+In the original square the corresponding formula for any affine
+test plane $H(y)=b+k\cdot y$ and
+$w_0=(H-v)_+$ is
+\[
+ J_a(v+w_0)-J_a(v)=
+ 3\int_Qw_0-\tfrac12\int_Q|\nabla w_0|^2+
+ \sum_{i=1}^2\left[
+ (k_i-A)\int_{y_i=1}w_0+(a-k_i)\int_{y_i=0}w_0\right].
+\]
+The face coefficients follow by the same slice calculation. This also
+checks the signs in the reflected formula before any rotation.
+
+\section{Boundary length, slices and the quadratic bound}
+\begin{lemma}[Boundary length and lower Dirichlet estimate]\label{lem:slices}
+For the same $S,w,h,r,d,B,E$ as above,
+\begin{equation}
+ dB\leq2|S|,\qquad
+ |S|h^2\leq128r^2 E .
+ \label{eq:two}
+\end{equation}
+\end{lemma}
+\begin{proof}
+On each open face $F$ of the square, $\Gamma\cap F$ is an interval,
+possibly empty, by concavity of $L-W$. The open triangle from $x_0$
+to this interval belongs to $S$: the affine difference is strictly
+positive at the center and at the base. Its area is
+$\dist(x_0,\operatorname{aff} F)\HH(\Gamma\cap F)/2$.
+Different faces give disjoint triangular interiors, since a ray from an
+interior point has only one exit. Their heights are at least $d$.
+Summing proves the first inequality. Vertices have zero length.
+
+Set $T=x_0+(S-x_0)/2$. On $S$, $w=L-W$ is concave, so $w\geq h/4$
+on $T$. Also $|T|=|S|/4$ and $\operatorname{width}_{n}(T)\leq r$.
+For $y=(x_0+x)/2\in T$, $x\in S$, and $|b|<d/2$,
+$y+b=(x_0+2b+x)/2\in D$. Thus $B_{d/2}(y)\subset D$.
+On the line $y+\R n$ we can move forward a distance $r-s(y)$ to the
+plane $s=r$. This is at most $3r/2<2r<d/2$. The endpoint and the whole
+segment belong to $D$; at the endpoint $w=0$. For almost every such
+line, absolute continuity, Fubini after an orthogonal change of basis,
+and Cauchy--Schwarz give
+\[
+ \int_{(y+\R n)\cap D}|\partial_n w|^2\,d\HH
+ \geq\frac{(h/4)^2}{2r}=\frac{h^2}{32r}.
+\]
+Each line whose transverse parameter belongs to
+$\operatorname{proj}_{n^\perp}(T)$ contains a suitable $y$. Null exceptional
+lines are harmless. The length of this projection is at least $|T|/r
+=|S|/(4r)$, by integrating the fiber lengths of $T$. Integrating the last
+display proves the second inequality in \eqref{eq:two}.
+\end{proof}
+
+\paragraph{Fixed-square proof of the trace estimate.}
+One can implement the first inequality in \eqref{eq:two} with the same
+facewise fundamental theorem used in Lemma~\ref{lem:energy}. For
+$0<\epsilon<h/2$ put $\eta=\min(1,w/\epsilon)$. Wherever
+$0<w<\epsilon$, concavity of $g=L-W$ gives
+$(z-x_0)\cdot\nabla g(z)\leq g(z)-g(x_0)<0$ at differentiability points.
+Thus $(z-x_0)\cdot\nabla\eta\leq0$ a.e., including outside the transition
+layer by the truncation chain rule. On every face $(z-x_0)\cdot\nu\geq d$.
+Applying the coordinate fundamental theorem to $(z-x_0)\eta$ gives
+\[
+ d\int_{\partial D}\eta
+ \leq 2\int_D\eta+\int_D(z-x_0)\cdot\nabla\eta
+ \leq 2|S|.
+\]
+As $\epsilon\downarrow0$ the boundary trace of $\eta$ tends to $\mathbf
+1_\Gamma$ and is bounded by one. This proves $dB\leq2|S|$ using only
+integrals on a fixed square and its four sides.
+
+With the full lift alone, \eqref{eq:energy} and \eqref{eq:two} give, for
+every $M\geq0$ as above,
+\begin{equation}
+ E\leq2(3h|S|+MhB),\qquad
+ h\leq256(3+2M/d)\,r^2 .
+ \label{eq:release}
+\end{equation}
+These are the constants in rc3. Using \eqref{eq:first} instead, and $M=A$,
+gives $E\leq(3+2a/d)h|S|$. Since $h>0$ and $|S|>0$, cancellation in
+the second part of \eqref{eq:two} gives $h\leq128(3+2a/d)r^2$.
+The other case, $h=0$, already satisfies this inequality. Evaluating
+at a point with $|y-x_0|=r$ proves \eqref{eq:target}; a formulation using
+open balls takes $r\downarrow|y-x_0|$. The argument allows $S$ to
+extend to the fixed boundary, even when $r$ is very small.
+
+\begin{lemma}[Identification and Lipschitz continuity of the derivative]\label{lem:deriv}
+Suppose for every $x$ in a convex set $K$ there is a support $p_x$, a
+common $\delta>0$ with $B_\delta(x)\subset D$, and a common $C\geq0$
+such that the error of this support lies in $[0,C|y-x|^2]$ in the ball.
+Then $W$ is differentiable at each such $x$, with derivative $p_x$,
+and $|p_x-p_y|\leq2C|x-y|$ on $K$.
+\end{lemma}
+\begin{proof}
+Divide the error by $|y-x|$ and let $y\to x$. For the Lipschitz bound
+let $t=|x-y|<\delta$. If $t>0$ and $p_x\neq p_y$, put
+$b=t(p_x-p_y)/|p_x-p_y|$. The support at $x$ evaluated at $y+b$,
+the upper estimate at $y$ evaluated at $y+b$, and the upper estimate
+at $x$ evaluated at $y$ give
+\[
+ W(x)+p_x\cdot(y+b-x)\leq W(y+b)
+ \leq W(x)+p_x\cdot(y-x)+p_y\cdot b+2Ct^2.
+\]
+Thus $t|p_x-p_y|\leq2Ct^2$. Subdivide the segment in $K$ for general
+$x,y$. The cases of coincident points or slopes follow directly.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{th:main}]
+Apply Lemma~\ref{lem:deriv} on closed balls compactly contained in $D$,
+using \eqref{eq:target} and subgradient existence at interior points.
+This proves $W\in C^{1,1}_{\rm loc}(D)$. Differentiability and evenness
+give $\partial_iW=0$ on $x_i=0$ inside $D$, including both identities
+at the origin. Differentiating the extension in Theorem~\ref{th:main}
+gives $\partial_i\widetilde v=A-\partial_iW(\mathbf e-y)$. This proves
+the upper-edge and corner traces, also as one-sided derivatives of $v$.
+\end{proof}
+
+\section{Dependencies for a Lean implementation}
+The analytic implications below are independent of the square classification,
+the geometry of bunching, strict interior slope bounds and the northeast
+Poisson problem. Every derivative norm appearing in the conclusion is
+Euclidean. The Lipschitz premise on $W$ in the released interface uses the
+$\ell^1$ distance, which yields the coordinate bound in \eqref{eq:slopes}.
+
+\begingroup\small
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.21\linewidth}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.40\linewidth}@{}}
+\toprule
+Result & Immediate inputs & Object to export\\
+\midrule
+Lemma~\ref{lem:lip} & Original minimization, convexity & Unique continuous Lipschitz representative\\
+Lemmas~\ref{lem:sort}--\ref{lem:slope} & Original and transformed minimization; quantile and interval calculus & Closed-square comparable-pair inequality \code{hUpperSlope}; $M=A$\\
+Lemma~\ref{lem:reflect} & Coordinate secants, isometric change of variables, Jensen & Concrete quadrature, energy shift and comparison for all admissible tests\\
+Lemma~\ref{lem:lift} & Interior supports, maximum on ball, Lipschitz bound & A single tuple $(n,\ell,L,q,w,S,\Gamma,B,E)$\\
+Lemma~\ref{lem:energy} & Same tuple, minimality, positive part, facewise FTC & Full comparison \eqref{eq:energy} and its first variation \eqref{eq:first}\\
+Lemma~\ref{lem:slices} & Same tuple, square geometry and rotated Fubini & $dB\leq2|S|$ and $|S|h^2\leq128r^2E$\\
+Equations \eqref{eq:release}, \eqref{eq:target} & Energy and slices for identical witnesses & \code{Ch44GaussGreenInterface}; quadratic support at every center\\
+Lemma~\ref{lem:deriv}, Theorem~\ref{th:main} & Quadratic support, reflection & Actual gradient $2C$-Lipschitz; both upper normal traces\\
+\bottomrule
+\end{tabular}
+\endgroup
+
+\paragraph{Concrete witnesses.}
+In \code{Ch4\_4/VariationalMinimalityClosure.lean}, instantiate
+\code{h44\_ibp\_and\_slice\_bound} with the continuous affine $\ell$
+of Lemma~\ref{lem:lift}, $\text{\code{perimE}}=\HH(\partial D\cap\{w>0\})$
+and $E=\int_D|\nabla w|^2=\int_S|\nabla w|^2$. The released set for
+its volume is exactly $S=\{y\in D:W(y)-P(y)<\ell(y)\}$.
+It is bounded, open and contains $x_0$, so its volume is finite and
+strictly positive. Keep all three inequalities on a single set of
+witnesses. The separate \code{Ch44PureDivergenceInterface} quantifies
+over unlabelled real numbers for the perimeter and energy; a separate
+existence proof need not choose the same numbers as the slicing proof.
+
+\paragraph{Concrete energy and gradient.}
+For \code{evenReflect\_energy\_minimality\_of\_rcMinimizer}, supply
+$E_{\rm full}=I_D(V)$, $E_{\rm sym}=I_D(\bar V)$ and
+$E_{\rm quad}=I_{0,Q}(\bar V|_Q)$ as proved in Lemma~\ref{lem:reflect}.
+In the conclusion of the released top-level theorem, the existential
+Lipschitz field is not tied to $\nabla W$ in the proposition itself.
+A suitable strengthened statement binds the \emph{same} field $p$ in
+both clauses:
+\[
+ \exists p,\quad
+ (\forall x\in K,\ DW(x)[\,\cdot\,]=p(x)\cdot[\,\cdot\,])\quad\land\quad
+ (\forall x,y\in K,\ |p(x)-p(y)|\leq2C|x-y|).
+\]
+Use \code{HasFDerivAt} for the first clause. The existing lemmas
+\code{quadraticSupport\_implies\_hasFDerivAt} and
+\code{quadraticSupport\_implies\_grad\_lipschitz}
+apply to the same chosen subgradient, as in Lemma~\ref{lem:deriv}.
+For the public original-model declarations in rc3, instantiate $a>0$.
+The proof above also covers $a=0$; exporting that endpoint uses the
+corresponding original minimization and admissibility facts at $a=0$.
+
+\paragraph{Status and sources.}
+This note resolves the mathematical obligations. The supplied release
+continues to expose the named hypotheses. No new Lean build or
+machine-checked implementation is asserted here.
+
+\small\begin{enumerate}\setlength{\itemsep}{1pt}
+\item F06, \emph{The Rochet--Chon\'e Square Model}, v1.0-rc3,
+pp.~16--18 (\emph{Two slope bounds}; \emph{Regularity along the entire
+open upper edges}). \emph{Private manuscript (internal archival artifact; scrubbed in public release)}.
+\item F06, v1.0-rc3, \code{formal/F06FormalEconLab/Ch4\_4/} and
+\code{Ch2/RochetChoneVariational.lean}.
+\emph{Release archive (internal archival artifact; scrubbed in public release)};
+\emph{acceptance report (internal archival artifact; scrubbed in public release)}, P0-C1 and PRO-OPEN-1.
+\item R. J. McCann, C. Rankin and K. S. Zhang,
+\emph{The monopolist's free boundary problem in the plane},
+\href{https://arxiv.org/html/2412.15505v4}{arXiv:2412.15505v4}, Remark 1.9 and Lemma A.1.
+The remark identifies the withdrawn boundary result and distinguishes it
+from the preliminary Lipschitz bound.
+\item R. J. McCann, C. Rankin and K. S. Zhang,
+\emph{$C^{1,1}$ regularity for principal-agent problems},
+\href{https://arxiv.org/html/2303.04937v3}{arXiv:2303.04937v3}, Lemma 9
+and its use in the interior comparison. The proof here specializes the
+affine competitor and supplies its obstacle and fixed-face terms explicitly.
+\item S. Chen, A. Figalli and Y. R.-Y. Zhang,
+\emph{Global regularity and free boundary geometry in the planar
+Chon\'e--Rochet model}, \href{https://arxiv.org/abs/2603.21196}{arXiv:2603.21196}.
+Its global boundary assertions are unnecessary for this local proof;
+see also MRZ v4, Remark 1.9.
+\end{enumerate}
+\end{document}

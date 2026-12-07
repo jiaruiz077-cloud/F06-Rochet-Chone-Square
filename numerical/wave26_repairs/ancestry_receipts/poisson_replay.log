@@ -1,0 +1,12 @@
+{
+  "primal": "primal.json",
+  "polar": "polar-base.json",
+  "alpha": "1",
+  "conditional_S_ge_b": false,
+  "tested_triangles": 159234,
+  "total_area": "79617/409600",
+  "divergence_debit_lower": "3336709924042224867861/250000000000000000000000000000",
+  "curl_debit_lower": "15732632580507607/1000000000000000000000000000000",
+  "total_debit_lower": "13346855428801479979051/1000000000000000000000000000000",
+  "total_debit_decimal": 1.334685542880148e-08
+}

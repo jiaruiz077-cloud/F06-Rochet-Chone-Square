@@ -1,0 +1,134 @@
+\section{What the curvature of optimal profit measures}
+Take $B=\Pi_{\mathrm{diag}}$ and $F=\Pi-B$. Thus $B'(a)=\beta(a)=2a+at_a^2+t_a^3$. Throughout this section the type square has unit mass. Let $c=c_a$ be the common intercept of the closed exclusion set $Z_a$ on the lower edges and $A=A_a=|Z_a|$. The unit mass identity and convex lower-set geometry imply
+\begin{equation}
+ T_c\subset Z_a\subset[0,c]^2,\quad 3A+2ac=1,\quad
+ t/\sqrt{2}\le c\le t,\quad A-t^2/2=(2a/3)(t-c),\qquad t=t_a.
+ \label{eq:profitintercept}
+\end{equation}
+Indeed, $A\ge c^2/2$ gives $c\le t$ by the increasing quadratic defining $t$. Thus $c^2\ge A\ge t^2/2$. If $c=t$, the inclusion $T_c\subset Z_a$ and equal areas imply equality of the closed convex sets.
+
+\begin{theorem}[Profit curvature and allocation response]
+The corrected profit is concave on $[0,\infty)$, strictly concave and increasing on $[0,a_*]$, and constant on $[a_*,\infty)$. For almost every $a>0$, the strong $L^2$ derivative $h=\partial_a q_a$ exists and
+\begin{align}
+0\le \|h\|_2^2\le \Pi''(a)&\le 2(1-A)\le 2-t^2=\beta'(a),\label{eq:responseupper}\\
+\beta'(a)-\Pi''(a)
+ &=2(A-t^2/2)+\int_{Q\setminus Z_a}|h-e|^2\,dy
+       +\big(\Pi''(a)-\|h\|_2^2\big).\label{eq:responseexact}
+\end{align}
+At any such $a>0$, the curvature reaches $\beta'(a)$ only if the exclusion set is triangular, the allocation response is $e$ almost everywhere among buyers, and the last term vanishes. In the open supercritical regime all three conditions hold. An a.e. assertion does not assign a second derivative at onset.
+\end{theorem}
+\begin{proof}
+Adding the first-order variational inequalities at $a$ and $b$ gives
+\[
+ \|q_b-q_a\|_2^2\le (b-a)\langle e,q_b-q_a\rangle .
+\]
+Therefore the path is Lipschitz into the Hilbert space $L^2$. At almost every interior parameter it is strongly differentiable, and division by $(b-a)^2$ gives $\|h\|_2^2\le\langle e,h\rangle=\Pi''(a)$ by the profit envelope. Both components of each allocation are nonnegative by coordinate monotonicity. On $Z_a$ they vanish almost everywhere. The restrictions of the right difference quotients to this set consequently belong to the nonnegative cone of $L^2$, and the left quotients belong to the nonpositive cone. The strong limits agree, hence $h=0$ there. Cauchy--Schwarz on the complement yields
+$(\Pi'')^2\le 2(1-A)\|h\|_2^2$, including the case $\Pi''=0$.
+
+Differentiating $3t^2/2+2at=1$ gives $t'=-2t/(3t+2a)$. Hence $\beta'=2+t^2+(2at+3t^2)t'=2-t^2$. Expansion of the square in \eqref{eq:responseexact} yields the claimed identity. The profit envelope has a Lipschitz derivative. Thus the a.e. upper curvature bound proves concavity by integration. On $0<a<a_*$, equality of the exclusion set with the triangle is impossible by the preceding square characterization. Thus $c<t$ and $A>t^2/2$. The curvature inequality is strict almost everywhere on every subcritical subinterval. On and beyond onset, $F'=0$ by the marginal-profit identity and triangular exclusion. Before onset $F'>0$.
+\end{proof}
+
+The first term in \eqref{eq:responseexact} counts the excess excluded area, relative to the smallest feasible excluded area. The second measures departures of served consumers from a one-for-one increase in both allocations. The last is the slack in the cross-parameter variational inequality. Observing $\Pi''$ gives an upper bound on the size of each departure. For example, at almost every $a>0$,
+\[
+ A\le 1-\Pi''/2,\qquad
+ t-c\le \frac{3}{4a}(\beta'-\Pi''),\qquad
+ \mu_a(Z_a\triangle T_t)\le (4a+6t)(t-c).
+\]
+For the last bound both sets contain $T_c$. The area of their difference is at most $A+t^2/2-c^2$, and its two lower-edge portions have length $2(t-c)$.
+
+\begin{proposition}[Boundary location from a scalar marginal profit]
+Let $d_{\mathrm H}$ denote Euclidean Hausdorff distance on the closed square and set $\delta=t-c$. At every parameter,
+\begin{equation}
+ \delta^3+a\delta^2\le F'(a),\qquad
+ \delta\le d_{\mathrm H}(Z_a,T_t)
+ \le \left(1+\frac{4a}{3t}\right)\delta .
+ \label{eq:hausprofit}
+\end{equation}
+In particular $d_{\mathrm H}(Z_0,T_{t_0})=t_0-c_0$. The exponents $1/3$ at $a=0$ and $1/2$ at fixed $a>0$ for inferring a boundary distance from moment excess are sharp within the class of symmetric convex lower sets of unit $\mu_a$ mass. This sharpness concerns aggregate geometry and imposes no assertion on critical exponents of the optimal path.
+\end{proposition}
+\begin{proof}
+Since $2c\ge\sqrt{2}t>t$, the two corners of $T_t$ with first or second coordinate above $c$ are disjoint. Neither belongs to $Z_a$. The interior contributions to the distance-weighted discrepancy from these corners total
+$2\cdot 3\int_c^t\int_0^{t-x}(t-x-y)\,dy\,dx=\delta^3$; their two lower-edge contributions total $a\delta^2$.
+
+Put $r=\max_{Z_a}s$. Symmetry and convexity give $(r/2,r/2)\in Z_a$. The convex hull of this point and $T_c$ has area $cr/2$. Consequently $r-t\le(t+4a/3)\delta/c$ by \eqref{eq:profitintercept}. Points of $T_t$ are within $\delta$ of $T_c$ by homothety, while $(t,0)$ is exactly $\delta$ from $Z_a$. For a point of $Z_a$ with $s>t$, the perpendicular projection to $s=t$ remains in the first quadrant because both coordinates are at most $c\le t$. Its distance to $T_t$ is $(s-t)/\sqrt2$. Use $c\ge t/\sqrt2$ to obtain the upper bound.
+
+For sharpness fix $a$, take $c=t-\delta$, and set
+$K_\delta=[0,c]^2\cap T_{t+\eta}$ with $\mu_a(K_\delta)=1$. For small $\delta>0$, the required $\eta>0$ is the small solution of
+\[
+ t\eta-\eta^2/2-2\eta\delta-\delta^2=(2a/3)\delta .
+\]
+This follows by direct triangular area integration, and the implicit function theorem applies since $t>0$. At zero shift $\eta=\delta^2/t+O(\delta^3)$. At positive shift $\eta=2a\delta/(3t)+O(\delta^2)$. The loss from $T_t\setminus K_\delta$ is exactly $\delta^3+a\delta^2$. Its complement's contribution is bounded by $3(t+\eta)\eta^2$, since it is contained in the interior strip $t<s\le t+\eta$ and both intercepts are below $t$. The distance is at least $\delta$. These estimates prove the stated sharpness.
+\end{proof}
+
+\section{A level-of-profit test and a verified value oracle}
+For any $0\le a<b$, the strict and flat regimes give
+\begin{equation}
+ \Pi(b)-\Pi(a)-[B(b)-B(a)]>0\ \Longleftrightarrow\ a<a_*,
+ \qquad
+ \Pi(b)-\Pi(a)=B(b)-B(a)\ \Longleftrightarrow\ a\ge a_*.
+ \label{eq:profitleveltest}
+\end{equation}
+This follows by integrating $F'$. In particular a single known supercritical $b$ supplies a common reference level for all lower $a$. With certified enclosures $L_j\le\Pi(j)\le U_j$ and $b_-\le B(b)-B(a)\le b_+$, a numerical lower certificate is $L_b-U_a-b_+>0$. The interval $[L_b-U_a-b_+,U_b-L_a-b_-]$ can also be intersected with $[0,\infty)$. Positive width intervals containing zero give no proof of flatness by sign testing alone. An independent supercritical witness, an exact equality certificate, or an effective lower bound on the subcritical gap at a specified distance would supply additional information. The curvature result gives an explicit inequality in the other direction. If $b\ge a_*$ and $a<a_*$, integration of $-F''\le\beta'\le2$ from $F'(a_*)=0$ yields $F(b)-F(a)\le(a_*-a)^2$. Since $F$ is nondecreasing, any strictly positive certified lower bound $g$ on $F(b)-F(a)$ proves $a_*\ge a+\sqrt g$, even when $b$ is below onset.
+
+\begin{proposition}[Finite-dimensional upper bounds for continuum profit]
+Split $Q$ into $n^2$ congruent squares of side $h=1/n$, centers $y_i$ and masses $p_i=h^2$. Let $V_h$ be the finite point-type profit optimum with objective
+\[
+ \sum_i p_i[(ae+y_i)\cdot Q_i-|Q_i|^2/2-U_i],
+ \quad U_i\ge0,\quad U_j\ge U_i+Q_i\cdot(y_j-y_i).
+\]
+Then $\Pi(a)\le V_h+h^2/12$. For any nonnegative numbers $\lambda_{ij}$ satisfying $\sum_j(\lambda_{ji}-\lambda_{ij})\le p_i$, an explicit upper bound is
+\begin{equation}
+ \Pi(a)\le\frac{h^2}{12}
+ +\sum_i\frac{1}{2p_i}\left|p_i(ae+y_i)
+       -\sum_j\lambda_{ij}(y_j-y_i)\right|^2 .\label{eq:profitdual}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Average the optimizer and its gradient separately on each cell to obtain $(U_i,Q_i)$. Couple any pair of cells with the same centered offset $z$. Convexity implies $v(y_j+z)\ge v(y_i+z)+q(y_i+z)\cdot(y_j-y_i)$ for almost every $z$. The averages therefore obey discrete incentive compatibility. Cell average profit less the corresponding discrete objective summand per unit mass equals
+\[
+ \mathbb E\big[z\cdot(q-Q_i)-|q-Q_i|^2/2\big]
+ \le\mathbb E|z|^2/2=h^2/12 .
+\]
+For the second claim add $\sum_{ij}\lambda_{ij}(U_j-U_i-Q_i\cdot(y_j-y_i))$ to the objective. On the discrete feasible set this raises its value. The resulting coefficient of $U_i$ is nonpositive; its supremum over $U_i\ge0$ contributes zero. Completing the square in each $Q_i$ gives \eqref{eq:profitdual}.
+\end{proof}
+
+For a lower bound take any rational affine menu $w(y)=\max(0,\max_k[g_k\cdot y+k_k])$. On the polygon where plane $k$ is active the profit density is the constant $ae\cdot g_k-|g_k|^2/2-k_k$. Half-plane clipping, polygon area and profit summation use rational arithmetic when $a$ is rational. Duplicate planes can be merged. The interior of a tie between distinct slopes has area zero.
+
+Arbitrarily fine upper and lower enclosures exist. For a direct convergence proof optionally cap each coordinate of $Q_i$ in a fixed box containing the actual allocations and zero (the square manuscript gives $[0,a+1]^2$). The cell comparison still holds, and the dual supremum is now the separable maximum over this box. Normalize each discrete optimizer by $\min_i U_i=0$ and form the envelope of its supporting planes and zero. It equals $U_i$ at every center, has $Q_i$ as a subgradient there, and is uniformly bounded and Lipschitz. From any sequence $h\downarrow0$ extract a uniformly convergent subsequence, with convex nonnegative limit $w$. For almost every $y$, $w$ is differentiable; bounded subgradients of the envelopes at moving cell centers converge to $\nabla w(y)$, by passing to limits in their supporting inequalities. The gradients of the envelopes at $y$ converge to the same value outside their countable union of exceptional sets. Dominated convergence shows that the discrete objective and the continuum profit of the corresponding menu have the same subsequential limit. The upper comparison and feasible lower bound squeeze both to $\Pi(a)$. A rational finite quadratic program with these polyhedral constraints admits verifiable primal and dual approximations (indeed on an optimal face its KKT equations and inequalities are rational linear). Thus every strict test \eqref{eq:profitleveltest} can in principle be certified by refinement. Formula \eqref{eq:profitdual} with unrestricted products suffices for the concrete bounds below; convergence of that unrestricted discretization is not needed for their validity.
+
+\paragraph{A strict finite-difference witness.}
+On $0\le a\le1/100$ the manuscript's elementary comparison function
+$H(x,y)=\tfrac32(x-(2-a)/3)_+^2+a(y-1)$ is below $v_a$. For completeness, $w=(H-v_a)_+$ is a feasible lift, and on $w>0$ one has $\Delta H=3$; the east and south fluxes of $\nabla H-ae-y$ vanish, its north flux is $-1$, and the lift vanishes on the west edge. The directional first variation at the lifted utility along $w$ is nonpositive by integration by parts; it equals the nonnegative first variation at $v_a$ plus $\|\nabla w\|^2$. Since $w=0$ at the southwest corner, it vanishes everywhere. Thus $H(c,0)\le0$ gives $c\le2/3+\sqrt{1/150}<3/4$, while $3(4/5)^2/2+2(1/100)(4/5)<1$ gives $t>4/5$. By \eqref{eq:hausprofit}, $F'>(1/20)^3$, and integration certifies the true square inequality
+\[
+ \boxed{\Pi(1/100)-\Pi(0)-[B(1/100)-B(0)]>1/800000.}
+\]
+This analytical witness relies on a global variational barrier and the exact marginal identity. It does not estimate the numerical location of the transition.
+
+\paragraph{Independent objective enclosures.}
+The companion program clips rational menu polygons and verifies the rational inequality \eqref{eq:profitdual} on a $12\times12$ grid. Each interval is rounded outward.
+\begin{center}
+\begin{tabular}{ccc}
+$a$&Lower bound on $\Pi(a)$&Upper bound on $\Pi(a)$\\
+\hline
+$0$&$0.176521608$&$0.197364338$\\
+$1/100$&$0.181805833$&$0.203323376$\\
+$1/2$&$0.634044868$&$0.672975899$
+\end{tabular}
+\end{center}
+Monotone Riemann sums give the certified benchmark increment
+\[B(1/100)-B(0)\in[0.005510027,0.005510289].\] The independent profit levels give the interval $[-0.021068794,0.021291740]$ for the corrected difference before using its known sign. Its width exceeds the analytical witness; it produces no new numerical threshold bracket. Verification of the supplied candidate menus and dual arrays requires only Python's standard library.
+
+
+\paragraph{An enclosure of the permanent differentiation premium.}
+The equal-bundle profit can also be enclosed directly in levels. Split the score interval $[0,2]$ into bins of length $1/16384$, use exact triangular bin probabilities, and bound $(a+m(s))_+^2$ between its rounded-down left and rounded-up right endpoint values. Each rounding is outward to $10^{-12}$. Combining with the continuum menu and dual certificates gives
+\[
+\begin{array}{c|c|c}
+ a&\Pi_{\rm diag}(a)&F(a)\\\hline
+ 0 &[0.144419909,0.144446369]&[0.032075240,0.052944429]\\
+ 1/2 &[0.601835389,0.601909487]&[0.032135382,0.071140510]\\
+ 2 &[4.634995467,4.635296465]&[0.026539544,0.131716135]
+\end{array}
+\]
+The full-profit enclosure at $a=2$ is $[4.661836008,4.766711603]$. Monotonicity and the Chapter 2 analytical result $a_*<2$ imply that the permanent premium is in $[0.032135382,0.131716135]$. The first row also improves the uniform lower bound from $1/54$ to $0.032075240$ using computer certificates. No numerical threshold estimate is needed for these conclusions. The monetary units correspond to one buyer in expectation and the manuscript's unit-square normalization.
+
+If one additionally accepts the archived Stage 8 baseline bracket hypothesis from the v7 audit, its transferred endpoint $a_*<2513580437/5757800000<1/2$ places the second row on the plateau. Under that additional numerical input the permanent interval is $[0.032135382,0.071140510]$. The transfer lemma explicitly assumes its bracket specification. The wider interval above is independent of that specification.

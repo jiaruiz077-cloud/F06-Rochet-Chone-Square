@@ -1,0 +1,18 @@
+[
+  {
+    "file": "polar-base.json",
+    "sha256": "88d324213c8736e5ad41a9c2aaf4c7c233bf865bc3d8a178aaae51473a149730",
+    "overcover_faces": 9078,
+    "overcover_controls": 18577,
+    "nonzero_symmetric": 0,
+    "nonzero_skew": 17936
+  },
+  {
+    "file": "target_reproject_candidate.json",
+    "sha256": "41cee689fbcd205f58fcbf0684b8c275b20b5dd172a7738ac8cea76145c56657",
+    "overcover_faces": 9078,
+    "overcover_controls": 18577,
+    "nonzero_symmetric": 0,
+    "nonzero_skew": 17936
+  }
+]

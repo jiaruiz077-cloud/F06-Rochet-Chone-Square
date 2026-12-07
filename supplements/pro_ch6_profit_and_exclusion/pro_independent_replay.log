@@ -1,0 +1,43 @@
+F06-Profit-and-Exclusion.pdf: OK
+README.md: OK
+certificate-replay.txt: OK
+profit_code/README.md: OK
+profit_code/a001_n12.json: OK
+profit_code/a05_n12.json: OK
+profit_code/a0_n12.json: OK
+profit_code/a0_n6.json: OK
+profit_code/a2_n12.json: OK
+profit_code/generate.py: OK
+profit_code/premium.py: OK
+profit_code/verify.py: OK
+tex/F06-Profit-and-Exclusion.tex: OK
+tex/assays.tex: OK
+tex/bridge.tex: OK
+tex/curvature_general.tex: OK
+tex/diagonal.tex: OK
+tex/general.tex: OK
+tex/inverse_limits.tex: OK
+tex/paid_check.tex: OK
+tex/sell_square.tex: OK
+tex/seller_rates.tex: OK
+tex/square_audit.tex: OK
+tex/square_new.tex: OK
+Analytic corrected gap F(1/100)-F(0) > 1/800000
+a0_n12.json  a=0  continuum profit [0.176521608, 0.197364338]
+a001_n12.json  a=1/100  continuum profit [0.181805833, 0.203323376]
+a05_n12.json  a=1/2  continuum profit [0.634044868, 0.672975899]
+a2_n12.json  a=2  continuum profit [4.661836008, 4.766711603]
+Benchmark B(1/100)-B(0) [0.005510027, 0.005510289]
+Independent level-enclosure corrected gap [-0.021068794, 0.021291740]
+shift 0
+full optimum [0.176521608, 0.197364338]
+equal-bundle optimum [0.144419909, 0.144446369]
+differentiation premium including analytic lower bound [0.032075240, 0.052944429]
+shift 1/2
+full optimum [0.634044868, 0.672975899]
+equal-bundle optimum [0.601835389, 0.601909487]
+differentiation premium including analytic lower bound [0.032135382, 0.071140510]
+shift 2
+full optimum [4.661836008, 4.766711603]
+equal-bundle optimum [4.634995467, 4.635296465]
+differentiation premium including analytic lower bound [0.026539544, 0.131716135]

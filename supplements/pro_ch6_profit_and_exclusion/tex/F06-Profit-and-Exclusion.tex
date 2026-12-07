@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in,top=.85in,bottom=.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,microtype,xcolor,hyperref,fancyhdr}
+\definecolor{inkblue}{HTML}{183F55}
+\hypersetup{colorlinks=true,linkcolor=inkblue,urlcolor=inkblue,citecolor=inkblue,pdftitle={Marginal profit, exclusion, and the value of product differentiation}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small F06\enspace /\enspace Research supplement}\fancyhead[R]{\small Marginal profit and exclusion}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\begin{document}
+\thispagestyle{empty}
+{\small\sffamily\color{inkblue} F06 RESEARCH SUPPLEMENT\hfill 7 DECEMBER 2026}
+\vspace{.35in}
+
+{\huge\bfseries Marginal profit, exclusion, and the value of product differentiation\par}
+\vspace{.12in}
+{\large Translation experiments in multidimensional screening\par}
+\vspace{.17in}
+\noindent\rule{\textwidth}{.45pt}
+
+\noindent\textbf{Abstract.} On the uniform Rochet--Chon\'e square, the lower bound for marginal profit is the exact marginal profit of a seller who can offer only equal quantities. Permitting unequal proportions earns a strictly positive premium, at least $1/54$. The premium is strictly increasing and strictly concave below paid two-ended onset and is constant from onset onward, as follows from the paid-band characterization reconstructed here. This gives a finite-profit test, boundary stability estimates, and a certified objective oracle. For vector shifts with correlated types, the gradient of corrected profit selects a type whose participation constraint binds. Observing all shifts identifies a one-type participation relaxation and, with a density bounded above and below, the type domain. A per-sale cost experiment recovers exclusion from a kink in profit. Finally, in a seller's market, the dimension of the least-valuation face yields sharp worst-case orders for extra profit. With codimension one the gain is bounded, with codimension two it is at most logarithmic, and with codimension $d\ge3$ it is $O(t^{(d-2)/(d-1)})$. Uniform pyramids and their products attain these orders for unrestricted screening. These rate estimates use no square classification.
+\vspace{.08in}
+\tableofcontents
+\clearpage
+\section{Models, evidence, and dependencies}
+The private source is the 26-page manuscript of 5 December 2026 \cite{F06}. The v7 formalization audit \cite{audit} provides theorem statements and named hypotheses. Its machine checks concern precisely those statements. In particular, the displayed Lean results for the specialized square identity and stability use $0<a$ and a first-moment interface. Its converse uses an exterior-cut localization interface. Section~\ref{sec:square} supplies mathematical arguments for those inputs and the right-hand derivative at zero. Global analytic assumptions about the square's boundary are unnecessary here.
+
+\begin{center}\small
+\begin{tabular}{@{}p{.32\linewidth}p{.64\linewidth}@{}}\toprule
+Result & Dependency and status \\ \midrule
+Square marginal identity and stability & Verified derivations of F06 Chapter 6, using MRZ's unconditional inner traces and localization.\\[3pt]
+Equality versus paid onset & Exterior continuation and the required Chapter 2 paid-band implications are checked here. The parameter estimate is unnecessary.\\[3pt]
+Dollar premium, curvature and boundary control & Deductions in this supplement. Reference-bundle optimum is a direct one-dimensional mechanism calculation.\\[3pt]
+Aggregate identification, signed localization and seller's-market bounds & Theorems in the specified all-products quadratic model. Depend on the assumptions in each statement, independently of F06 Chapters 2--7.\\[3pt]
+Square transport asymptotics & Deductions from the supercritical allocation representation in F06 Chapter 7.\\[3pt]
+Computer evidence & Rational primal and dual certificates bound objective values on the original continuum square. Their precision does not resolve the sign of the tested increment. A separate analytic certificate does.\\ \bottomrule
+\end{tabular}\end{center}
+
+\paragraph{Relation to existing research.}
+Armstrong \cite{Armstrong} analyzes the desirability of exclusion in multiproduct pricing; Rochet and Chon\'e \cite{RC} introduce sweeping and distinguish bunching from exclusion. McCann and Zhang \cite{MZ,MZremark} develop duality and identify an inconsistency in the original square ansatz. MRZ \cite{MRZ} prove the Appendix A localization used here, and state uniqueness of the blunt-bunching bifurcation as an expectation in Remark 7.7. Their Remark 1.9 records a gap in fixed-boundary regularity claims and its bearing on the planar regularity assertions of Chen, Figalli and Zhang \cite{CFZ}. McCann, O'Brien and Rankin \cite{MOR} study the planar free boundary away from the blunt region and exclusion. Those regularity theorems are not inputs to the new rate or identification results. O'Brien \cite{OB} establishes a seller's-market monotonicity formula and asks for quantitative rates after Remark 4.5. Section~\ref{sec:rates} treats that question. Novelty statements here describe deductions beyond the specified texts. Publication priority and formal machine verification of the new proofs remain open.
+
+\input{square_audit}
+\input{diagonal}
+\input{square_new}
+\input{general}
+\input{bridge}
+\input{inverse_limits}
+\input{assays}
+\input{seller_rates}
+\input{curvature_general}
+\input{sell_square}
+
+\input{paid_check}
+\section{What remains undetermined}
+The dollar level of the square's differentiation premium on the plateau depends on the exterior optimum. These results give a positive lower bound and a level oracle. They leave its exact value, the sharp subcritical gap as $a\uparrow a_*$, and a competitive two-sided profit-only threshold certificate undetermined. A finite interval of uncertainty containing zero cannot by itself distinguish exact constancy from a tiny positive increment. Finite observed sales data also involve estimation error beyond the deterministic oracle considered here.
+
+For general type laws the signed localized measure can price deviations from a reference set whose shape is economically infeasible. The abstract exclusion point and the per-sale experiment still apply without such a shape comparison. The codimension theorem determines the worst-case profit order and, in the divergent examples, the welfare-loss order. A pointwise $O(t^{-2})$ exclusion bound for every planar isolated support point, an asymptotic coefficient for a specified general domain, and a full analogue of the square's clipped allocation distribution remain separate open problems here.
+
+\begin{thebibliography}{99}\small
+\bibitem{F06} F06 research manuscript. \emph{The Rochet--Chon\'e Square Model: Threshold, Product Geometry, and Welfare}. Chapters 2, 6, 7 (bundled in \texttt{paper/full\_monograph.pdf}).
+\bibitem{audit} F06 FormalEconLab. \emph{Formalization library and module \texttt{Ch6/MarginalProfitCore.lean}} (bundled in \texttt{formal/}).
+\bibitem{Armstrong} M. Armstrong. Multiproduct nonlinear pricing. \emph{Econometrica} 64 (1996), 51--75. \href{https://ideas.repec.org/a/ecm/emetrp/v64y1996i1p51-75.html}{Publication record}.
+\bibitem{RC} J.-C. Rochet and P. Chon\'e. Ironing, sweeping, and multidimensional screening. \emph{Econometrica} 66 (1998), 783--826. \href{https://www.math.utoronto.ca/mccann/1855/papers/rochetchone98.pdf}{Paper}.
+\bibitem{MZ} R. J. McCann and K. S. Zhang. A duality and free boundary approach to adverse selection. \href{https://www.math.toronto.edu/mccann/papers/McCannZhang23%2B.pdf}{Author's copy}.
+\bibitem{MZremark} R. J. McCann and K. S. Zhang. Remark on Rochet and Chon\'e's square screening example. \emph{Journal of Convex Analysis} 32 (2025), 579--584. \href{https://doi.org/10.68381/jca32028}{Publisher}.
+\bibitem{MRZ} R. J. McCann, C. Rankin and K. S. Zhang. The monopolist's free boundary problem in the plane. \href{https://arxiv.org/abs/2412.15505v4}{arXiv:2412.15505v4}. Theorem 1.1, Proposition 2.4, Remarks 1.9 and 7.7, Appendix A.
+\bibitem{CFZ} S. Chen, A. Figalli and Y. R.-Y. Zhang. Global regularity and free boundary geometry in the planar Chon\'e--Rochet model. \href{https://arxiv.org/abs/2603.21196}{arXiv:2603.21196}.
+\bibitem{MOR} R. J. McCann, L. D. O'Brien and C. Rankin. On the Hausdorff dimension and singularities of the monopolist's free boundary curve. \href{https://arxiv.org/abs/2603.14100}{arXiv:2603.14100}.
+\bibitem{OB} L. D. O'Brien. Monopolist nonlinear pricing in a seller's market. \href{https://arxiv.org/abs/2609.24011}{arXiv:2609.24011v1}. Proposition 2.3, Theorem 3.1, Lemma 4.1, Proposition 4.3 and Remark 4.5.
+\bibitem{AZ} G. Aryal and F. Zincenko. Identification and estimation of multidimensional screening. \href{https://arxiv.org/abs/1411.6250}{arXiv:1411.6250}.
+\bibitem{Strassen} V. Strassen. The existence of probability measures with given marginals. \emph{Annals of Mathematical Statistics} 36 (1965), 423--439.
+\end{thebibliography}
+\end{document}

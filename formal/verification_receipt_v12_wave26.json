@@ -1,0 +1,2185 @@
+{
+  "schema_version": "f06-wave26-verification-receipt-v12",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "verified_utc": "2026-12-07T13:21:05Z",
+  "v7_bundle_sha256_preserved": "76f600ef6238d6ce67a291017bfd951cd33f08c4a5187fffd4c2ddfaa8106c7c",
+  "v7_modules_preserved": 30,
+  "module_count": 52,
+  "total_lines": 22783,
+  "total_theorem_and_lemma_decls": 512,
+  "total_public_theorems_and_lemmas": 275,
+  "sorry_count": 0,
+  "custom_axiom_count": 0,
+  "dag_cycle_count": 0,
+  "importers_of_ch36": [],
+  "importers_of_audits": [],
+  "ch45_independent_of_ch44_closures": true,
+  "ch45_ch44_closure_overlap": [],
+  "f06_formal_untouched": true,
+  "all_public_theorems_axiom_audited": 275,
+  "axiom_audit_elapsed_s": 957.958,
+  "all_modules_sha256_bundle": "0e5b93b78901beca83e7b10b53bf0bc52ff7826859f250b04caf29f9d3a89388",
+  "axioms_map": {
+    "F06FormalEconLab.Audits.tiltedPlane_slab_and_height_blowup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Audits.untiltedPlane_slab_and_height_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Audits.ch64_uniform_lipschitz_extension_on_closedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch4_onset_upper_bound_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch4_ne_vertex_uniform_limit_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch2_rochet_chone_threshold_transfers_ch3_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch2_rochet_chone_moreau_and_cutTrace_bundle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.collinear_of_convex_empty_interior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.noPaidTwoEdgeOverlap_of_noPaidTwoEndedChord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.positiveAreaOneEndedBunching_below_ch2_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.sub_mem_unitClosedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.add_mem_closedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch45DiagG1_endpoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Bridges.ch45_onset_upper_bound_from_concrete_neMaxRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.clean_symm_of_unique_minimizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.clean_zeroDiagNbhd_of_mrz_thm1_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.clean_diag_leaf_structure_two_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.clean_diagSecondDerivBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.unique_critical_threshold_of_clean_mrz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.chord_hermite_hadamard_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.chord_hermite_hadamard_eq_zero_of_coordSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.innerFirstVariation_nonneg_and_zero_on_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.slope_formula_and_cutoff_bounds_of_cutBalance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.corner_triangle_quadratic_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.continuationProfile_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.inner_triangle_uniqueness_of_variational_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.exact_continuation_minimality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.unique_critical_threshold_of_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.paid_chord_contact_eq_segment_and_line_inter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.symmetric_diag_fderiv_and_supporting_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.corner_triangle_exclusion_of_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.paidTwoEndedChord_classified_as_swChord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.smallBarrierH_convex_deriv_and_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.small_parameter_lower_barrier_of_chord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.nePerturb_convex_deriv_and_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.ne_corner_slope_ge_a_add_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.large_parameter_has_paid_chord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.unique_critical_threshold_of_mrz_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.no_supporting_face_crosses_paid_chord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.paidSWChordAt_implies_paidTwoEndedChord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.exclCutoff_spec_and_kappa_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.innerProfile_hasDerivAt_and_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.continuationProfile_convex_nonneg_and_zeroSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.lowerBarrierB_pos_on_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.paidChordParams_eq_iUnion_Ioi_kappa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.unique_critical_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.maximal_chord_attained_above_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.critical_zeroSet_eq_swTriangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.rcEnergyOn_bregman_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.volume_swChord_zero_and_triangle_area": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.innerProfile_pde_and_cutFlux_invariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.cornerQuadratic_pde_and_edge_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.swChord_cutMassBalance_and_slope_le_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.derived_corner_variational_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.derived_inner_triangle_uniqueness_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.derived_exact_continuation_minimality_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.derived_small_barrier_and_ne_slope_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.derived_diagSecondDerivBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch2.unique_critical_threshold_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_apply_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_apply_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.toEuclid2_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3TargetField_kappa_eq_shifted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FieldF_outer_wall_zero_flux_and_div_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FreeConvexGradConeLip_isConvexCone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_isClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_isConvexCone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FreeConvexGradConeLip_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3ZeroTraceClampedGradCone_isConvexCone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3ZeroTraceClampedGradCone_subset_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.exists_unique_isConeProjection_of_isClosed_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.exists_unique_isConeProjection_ch3FreeConvexGradCone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.isMeasurable_pentagonDomain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.pentagonDomain_eq_swOpenExterior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.isFiniteMeasure_pentagonDomain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.volume_pentagonDomain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_negCoordSum_mem_free_not_clamped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FieldFL2_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.grad2D_memLp_pentagon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.grad2DToPentagonL2_mem_freeCone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_cutFlux_at_kappa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3ExteriorPotentialEnergy_shift_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_cutFirstVar_eq_l2_inner_of_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.swChord_supporting_slope_eq_sub_kappa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_economicU_minimizes_exteriorEnergy_and_isConeProjection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_reference_cut_fifth_is_paidSWChord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_reference_cut_fifth_economicU_isConeProjection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3FieldF_properties_and_cutFlux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.coneProjection_orthogonality_and_moreau_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.pairedCert_exact_identity_and_soundness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.pairedCert_fixed_primal_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.boundaryEnergy_orthogonal_cert_soundness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.secant_mean_and_debit_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.barycentric_bubble_poisson_debit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_diagonal_B_unique_maximizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_point_value_lower_and_upper_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3.ch3_bracket_transfer_to_aStar_and_cutTraceMoment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.dec6_1917_ch23_baseline_bracket_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.paid_prefix_peeling_three_steps_margin_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.paid_prefix_peeling_ch45_bracket_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.pro_cubic_ne_disk_ch45_bracket_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.evalMaxAffine_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkEdgeNormalSlopeJumpQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkFixedWallZeroTractionQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.poisson_orthogonal_debit_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.stage8_actual_trial_cut_signs_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.stage8_repaired_hinge_norm_trial_cut_signs_verified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.polarCone_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.free_vs_clamped_polar_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.free_cone_moreau_vs_clamped_paired_bundle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkPolygonAreaCoverQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.outward_decimal_enclosure_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkSymm2x2PSDQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkOrientPosQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkOutwardEnclosureQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkSignedMarginPosQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.peeling_cs_radius_monotonicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.checkBracketTransferQ_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.moreau_midpoint_ball_exact_radius_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.stage8_ch23_bracket_transfer_and_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.stage8_enhanced_ch45_bracket_transfer_and_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch3_6.stage8_supercritical_and_subcritical_regime_demo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.openProductSquare_boundary_flux_neg_and_interior_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.hessian_det_bound_and_dual_monge_ampere": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.no_paid_leaf_hits_upper_edges_or_ne_corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ne_vertex_uniform_gradient_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.traceless_hessian_schwarz_lemma_and_eigenvalue_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ne_quarter_disk_continuation_radius_ge_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ne_quarter_disk_diagonal_eigenvalue_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch4_onset_upper_bound_from_ne_disk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_cap_competitor_strict_boundary_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_upper_wall_contact_lemma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_open_product_unique_interior_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_diagonal_limit_and_initial_positive_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.saturatedEastHeight_mono_measurable_and_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.signed_measure_localization_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.holomorphic_quarter_turn_kills_second_and_third_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_first_exit_forces_neMaxRadius_ge_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.dihedral_even_symm_kills_mod4_nonzero_modes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.hessian_op_bound_three_segment_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.diagonal_second_deriv_from_ne_eigenvalue_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.weyl_lemma_harmonicOnNhd_of_weak_harmonic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.neFoldedH_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.neFoldedH_weakHarmonicOnDisk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.Ch45PublishedMRZInputsWithoutWeyl.exists_holomorphic_fold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.Ch45PublishedMRZInputsWithoutWeyl.toInputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4.ch45_onset_upper_bound_without_hWeylDisk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.liftAffine_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.isSubgrad2D_linfty_bound_of_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.concrete_affine_lift_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.concrete_boundary_length_le_two_vol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_instantiate_gaussGreenInterface": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_sharp_quadratic_growth_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_of_ch2OriginalModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.pullback_convexOn_openQuadrant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.pullback_aboveObstacle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.reflectedMinimizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_convexOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_lipschitzOnSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort2_convexOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort2_lipschitzOnSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort2_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort2_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.exists_sphere_maximizer_of_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_axial_flux_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_transverse_dirichlet_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_transverse_flux_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_energy_le_of_classical1D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort2_energy_le_of_classical1D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.polyaSzegoSliceRearrangement_of_classical1D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_hUpperSlope_of_classical1D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.dirichletEnergyD_le_first_variation_of_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.rotated_slice_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_minimality_of_classical1D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.liftSection_rotated_slice_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_squareFTCAndSliceAnalysis_of_generic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_sharp_of_classical_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_on_convex_set_of_classical_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.affineLift_open_section_pos_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound_of_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflected_east_upper_normal_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflected_north_upper_normal_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch2_rochet_chone_evenReflect_convex_and_obstacle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.integral_mul_sq_le_mul_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.horizontal_slice_energy_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.affineLift_convex_obstacle_and_support_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.quadraticSupport_implies_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.quadraticSupport_implies_grad_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflected_upper_boundary_normal_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_quadratic_growth_implies_hasQuadraticSupportAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_and_neumann_without_hQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_and_neumann_from_gauss_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_energy_minimality_of_rcMinimizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.unitFlipHomeo_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.unitFlip_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.unitFlip_preimage_unitOpenSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.unitFlip_preimage_unitClosedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.integral_coordSum_unitOpenSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.inwardTransform_energy_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_minkowski_fiber_inclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.sliceSort1_preserves_affine_obstacle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_hUpperSlope_of_rearrangement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.signReflectHomeo_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.signReflect_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.signReflect_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.open_axes_measure_zero_in_reflectedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.reflectedEnergyD_eq_sum_four_quadrants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_real_integral_minimality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_aboveObstacle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_neg_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.evenReflect_neg_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.reflection_grad_dist_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.fourfold_energy_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.symmetrize4_convex_obstacle_even_and_jensen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.reflected_quadrant_integrand_eq_rcIntegrand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.half_dilation_distance_and_concavity_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_quadratic_growth_from_gauss_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch4_4.ch44_upper_boundary_local_c11_and_neumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_cutoff_equation_and_triangle_mu_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_upper_edge_contact_geometric_containment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.rcProfit_eq_firstBest_sub_rochetChoneJ_and_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_zeroSet_disjoint_upperEdges_and_mu_mass_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_l2_grad_lipschitz_and_profit_envelope_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_triangle_mu_integrals_and_exact_marginal_profit_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_quantitative_marginal_profit_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.ch6_onset_iff_triangular_zeroSet_and_marginal_profit_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.pro_diagBundle_envelope_integral_eq_marginal_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.pro_diff_premium_integral_eq_one_over_54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.pro_zeroArea_le_oneThird_of_muMassOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6.pro_exclusion_intercept_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.zeroSet_interior_pos_of_squareSymmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.zeroGradient_on_zeroSet_of_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.lowerLeftTriangle_subset_of_westEdge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.half_le_volume_lowerLeftTriangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.westClosedEdge_not_subset_of_area_le_one_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.westIntercept_mem_Ioo_and_zeroBelow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.positiveAreaOneEndedBunching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.zeroAllocation_iff_zeroUtility_on_closedSquare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.Ioo_eq_iUnion_Icc_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.measurableSet_image_openEdge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.measurable_singleEdgeFluxFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.singleEdgeFluxFactor_eq_on_paidOpenEdge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.boundaryFlux_ae_zero_of_noTwoEdgeOverlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.westEdge_contradiction_of_ae_zeroFlux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.zeroPushforward_of_fiberConstantDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.zeroUtility_of_zeroAllocation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch6_4.edgeFlux_constant_on_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_cutoff_area_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_diagonal_band_density_integral_eq_area_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_welfare_decomposition_and_euler_profit_eq_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_supercritical_exact_continuation_and_universal_Z_generator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_supercritical_marginal_welfare_of_rochet_chone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_supercritical_primitives_and_asymptotics": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_band_birth_three_scaling_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_seam_one_ended_bunching_positive_area": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Ch7.ch7_exact_nonlinear_tariff_equal_quantity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_sufficient_bound_a_ge_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_exclusion_boundary_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_exclusion_boundary_strict_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_diagonal_hessian_trace_and_det_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_threshold_map_strict_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_pointwise_pos_part_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "F06FormalEconLab.Foundations.f06_post_onset_welfare_and_lower_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": [
+    {
+      "rel_path": "F06FormalEconLab/Audits/TiltedSectionScalingObstruction.lean",
+      "module": "F06FormalEconLab.Audits.TiltedSectionScalingObstruction",
+      "wave": "wave22_additive",
+      "sha256": "6905b5329a779167ad0badbfa74a7bd1333c9ac739c09258fc76416c5fd3f2e3",
+      "lines": 212,
+      "public_theorems": [
+        "F06FormalEconLab.Audits.tiltedPlane_slab_and_height_blowup",
+        "F06FormalEconLab.Audits.untiltedPlane_slab_and_height_uniform",
+        "F06FormalEconLab.Audits.ch64_uniform_lipschitz_extension_on_closedSquare"
+      ],
+      "all_theorem_count": 4
+    },
+    {
+      "rel_path": "F06FormalEconLab/Bridges/Ch2Ch44ToCh4NEDiskBridge.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2Ch44ToCh4NEDiskBridge",
+      "wave": "wave22_additive",
+      "sha256": "eec138051a62323fe51c1d3c9233887b792cc544e0dec6bfe3aafb3085679bca",
+      "lines": 109,
+      "public_theorems": [
+        "F06FormalEconLab.Bridges.ch4_onset_upper_bound_of_rochet_chone",
+        "F06FormalEconLab.Bridges.ch4_ne_vertex_uniform_limit_of_rochet_chone"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Bridges/Ch2ToCh3ProjectionBridge.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2ToCh3ProjectionBridge",
+      "wave": "wave22_additive",
+      "sha256": "01ceb256d45905092751b63621ea797aedca95a112d1332ce780d75b1a58fca8",
+      "lines": 59,
+      "public_theorems": [
+        "F06FormalEconLab.Bridges.ch2_rochet_chone_threshold_transfers_ch3_bracket",
+        "F06FormalEconLab.Bridges.ch2_rochet_chone_moreau_and_cutTrace_bundle"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Bridges/Ch2ToCh64Bridge.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2ToCh64Bridge",
+      "wave": "v7_untouched",
+      "sha256": "13469656d10ec7977ba191be2d46e3a762eadad4cd9db20285ac0a453f05ed31",
+      "lines": 257,
+      "public_theorems": [
+        "F06FormalEconLab.Bridges.collinear_of_convex_empty_interior",
+        "F06FormalEconLab.Bridges.noPaidTwoEdgeOverlap_of_noPaidTwoEndedChord",
+        "F06FormalEconLab.Bridges.positiveAreaOneEndedBunching_below_ch2_threshold"
+      ],
+      "all_theorem_count": 3
+    },
+    {
+      "rel_path": "F06FormalEconLab/Bridges/Ch2ToCh64BridgeDefs.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2ToCh64BridgeDefs",
+      "wave": "v7_untouched",
+      "sha256": "f6b88e91ede9a9d9e57d79036a714099996fc8a947bb6ec23d9c9889bf93d053",
+      "lines": 70,
+      "public_theorems": [
+        "F06FormalEconLab.Bridges.sub_mem_unitClosedSquare",
+        "F06FormalEconLab.Bridges.add_mem_closedSquare"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Bridges/Ch45NortheastDiskBridgeClosure.lean",
+      "module": "F06FormalEconLab.Bridges.Ch45NortheastDiskBridgeClosure",
+      "wave": "wave24_additive",
+      "sha256": "7a056c841b659b34757959adc9114d92555bddfec9a3c8c1645efe8b4c6b1dc3",
+      "lines": 134,
+      "public_theorems": [
+        "F06FormalEconLab.Bridges.ch45DiagG1_endpoints",
+        "F06FormalEconLab.Bridges.ch45_onset_upper_bound_from_concrete_neMaxRadius"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/CleanMRZThresholdClosure.lean",
+      "module": "F06FormalEconLab.Ch2.CleanMRZThresholdClosure",
+      "wave": "wave25_additive",
+      "sha256": "6ea1a9c4495878acda4e977ac2dfb1a1b62ad4aa9668162848634e7ca40f5668",
+      "lines": 499,
+      "public_theorems": [
+        "F06FormalEconLab.Ch2.clean_symm_of_unique_minimizer",
+        "F06FormalEconLab.Ch2.clean_zeroDiagNbhd_of_mrz_thm1_1_1",
+        "F06FormalEconLab.Ch2.clean_diag_leaf_structure_two_points",
+        "F06FormalEconLab.Ch2.clean_diagSecondDerivBound",
+        "F06FormalEconLab.Ch2.unique_critical_threshold_of_clean_mrz"
+      ],
+      "all_theorem_count": 12
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/ContinuationMinimality.lean",
+      "module": "F06FormalEconLab.Ch2.ContinuationMinimality",
+      "wave": "v7_untouched",
+      "sha256": "152437a4f3dddabf041d9500c057c702402d2dd7dceffb74c9342ac7acc30a71",
+      "lines": 408,
+      "public_theorems": [
+        "F06FormalEconLab.Ch2.chord_hermite_hadamard_nonneg",
+        "F06FormalEconLab.Ch2.chord_hermite_hadamard_eq_zero_of_coordSum",
+        "F06FormalEconLab.Ch2.innerFirstVariation_nonneg_and_zero_on_profile",
+        "F06FormalEconLab.Ch2.slope_formula_and_cutoff_bounds_of_cutBalance",
+        "F06FormalEconLab.Ch2.corner_triangle_quadratic_exclusion",
+        "F06FormalEconLab.Ch2.continuationProfile_continuousOn",
+        "F06FormalEconLab.Ch2.inner_triangle_uniqueness_of_variational_split",
+        "F06FormalEconLab.Ch2.exact_continuation_minimality",
+        "F06FormalEconLab.Ch2.unique_critical_threshold_of_primitive"
+      ],
+      "all_theorem_count": 15
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/MRZCoreClosure.lean",
+      "module": "F06FormalEconLab.Ch2.MRZCoreClosure",
+      "wave": "v7_untouched",
+      "sha256": "83da6a9a9fb0872b9bd34f45ebdcd8fa0b82a3a912714f80b3e59abfdb8463a5",
+      "lines": 813,
+      "public_theorems": [
+        "F06FormalEconLab.Ch2.paid_chord_contact_eq_segment_and_line_inter",
+        "F06FormalEconLab.Ch2.symmetric_diag_fderiv_and_supporting_slope",
+        "F06FormalEconLab.Ch2.corner_triangle_exclusion_of_split",
+        "F06FormalEconLab.Ch2.paidTwoEndedChord_classified_as_swChord",
+        "F06FormalEconLab.Ch2.smallBarrierH_convex_deriv_and_flux",
+        "F06FormalEconLab.Ch2.small_parameter_lower_barrier_of_chord",
+        "F06FormalEconLab.Ch2.nePerturb_convex_deriv_and_flux",
+        "F06FormalEconLab.Ch2.ne_corner_slope_ge_a_add_one",
+        "F06FormalEconLab.Ch2.large_parameter_has_paid_chord",
+        "F06FormalEconLab.Ch2.unique_critical_threshold_of_mrz_core"
+      ],
+      "all_theorem_count": 16
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/MRZCoreDefs.lean",
+      "module": "F06FormalEconLab.Ch2.MRZCoreDefs",
+      "wave": "v7_untouched",
+      "sha256": "b78fffbaa4ece19d40f5b78ac966fee62ee1b8d3aaf08d62afb09f7d18ffea1f",
+      "lines": 144,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/RochetChoneVariational.lean",
+      "module": "F06FormalEconLab.Ch2.RochetChoneVariational",
+      "wave": "v7_untouched",
+      "sha256": "83165178696f4baff97631537eb6f40b2454e5831d0129fea453b41922f4a03b",
+      "lines": 198,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/ThresholdDefs.lean",
+      "module": "F06FormalEconLab.Ch2.ThresholdDefs",
+      "wave": "v7_untouched",
+      "sha256": "0854061fa7b034574d5672940af5565a5e7202fa953366205f0904105667b3b3",
+      "lines": 124,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/ThresholdMain.lean",
+      "module": "F06FormalEconLab.Ch2.ThresholdMain",
+      "wave": "v7_untouched",
+      "sha256": "e3c58d9bd6776b183f9eaeb8b730102a1c4ce971639b99efe8ae8044fbcd1c97",
+      "lines": 847,
+      "public_theorems": [
+        "F06FormalEconLab.Ch2.no_supporting_face_crosses_paid_chord",
+        "F06FormalEconLab.Ch2.paidSWChordAt_implies_paidTwoEndedChord",
+        "F06FormalEconLab.Ch2.exclCutoff_spec_and_kappa_inv",
+        "F06FormalEconLab.Ch2.innerProfile_hasDerivAt_and_convex",
+        "F06FormalEconLab.Ch2.continuationProfile_convex_nonneg_and_zeroSet",
+        "F06FormalEconLab.Ch2.lowerBarrierB_pos_on_Icc",
+        "F06FormalEconLab.Ch2.paidChordParams_eq_iUnion_Ioi_kappa",
+        "F06FormalEconLab.Ch2.unique_critical_threshold",
+        "F06FormalEconLab.Ch2.maximal_chord_attained_above_threshold",
+        "F06FormalEconLab.Ch2.critical_zeroSet_eq_swTriangle"
+      ],
+      "all_theorem_count": 21
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/VariationalDefs.lean",
+      "module": "F06FormalEconLab.Ch2.VariationalDefs",
+      "wave": "v7_untouched",
+      "sha256": "b731a81e0d582279aa5fa75d10d6af67bc1b13fb85c1386dc5b3f64ff00985be",
+      "lines": 87,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch2/VariationalGrounding.lean",
+      "module": "F06FormalEconLab.Ch2.VariationalGrounding",
+      "wave": "v7_untouched",
+      "sha256": "c44e6b3803141ed5c88f5b734886818550ee6fd4cc6770fa868cc9b89f469ede",
+      "lines": 1706,
+      "public_theorems": [
+        "F06FormalEconLab.Ch2.rcEnergyOn_bregman_identities",
+        "F06FormalEconLab.Ch2.volume_swChord_zero_and_triangle_area",
+        "F06FormalEconLab.Ch2.innerProfile_pde_and_cutFlux_invariance",
+        "F06FormalEconLab.Ch2.cornerQuadratic_pde_and_edge_flux",
+        "F06FormalEconLab.Ch2.swChord_cutMassBalance_and_slope_le_a",
+        "F06FormalEconLab.Ch2.derived_corner_variational_identity",
+        "F06FormalEconLab.Ch2.derived_inner_triangle_uniqueness_of_rochet_chone",
+        "F06FormalEconLab.Ch2.derived_exact_continuation_minimality_of_rochet_chone",
+        "F06FormalEconLab.Ch2.derived_small_barrier_and_ne_slope_of_rochet_chone",
+        "F06FormalEconLab.Ch2.derived_diagSecondDerivBound",
+        "F06FormalEconLab.Ch2.unique_critical_threshold_of_rochet_chone"
+      ],
+      "all_theorem_count": 30
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3/ConvexGradientProjectionGrounding.lean",
+      "module": "F06FormalEconLab.Ch3.ConvexGradientProjectionGrounding",
+      "wave": "wave25_refactored",
+      "sha256": "04598f1f4c449445cf742466c137f42d7a947b0e783bc96dc033ca769a20615e",
+      "lines": 1573,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3.toEuclid2_apply_zero",
+        "F06FormalEconLab.Ch3.toEuclid2_apply_one",
+        "F06FormalEconLab.Ch3.toEuclid2_zero",
+        "F06FormalEconLab.Ch3.toEuclid2_add",
+        "F06FormalEconLab.Ch3.toEuclid2_smul",
+        "F06FormalEconLab.Ch3.toEuclid2_sub",
+        "F06FormalEconLab.Ch3.toEuclid2_inner",
+        "F06FormalEconLab.Ch3.toEuclid2_norm_sq",
+        "F06FormalEconLab.Ch3.ch3TargetField_kappa_eq_shifted",
+        "F06FormalEconLab.Ch3.ch3FieldF_outer_wall_zero_flux_and_div_one",
+        "F06FormalEconLab.Ch3.ch3FreeConvexGradConeLip_isConvexCone",
+        "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_isClosed",
+        "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_isConvexCone",
+        "F06FormalEconLab.Ch3.ch3FreeConvexGradConeLip_nonempty",
+        "F06FormalEconLab.Ch3.ch3FreeConvexGradCone_nonempty",
+        "F06FormalEconLab.Ch3.ch3ZeroTraceClampedGradCone_isConvexCone",
+        "F06FormalEconLab.Ch3.ch3ZeroTraceClampedGradCone_subset_free",
+        "F06FormalEconLab.Ch3.exists_unique_isConeProjection_of_isClosed_convex",
+        "F06FormalEconLab.Ch3.exists_unique_isConeProjection_ch3FreeConvexGradCone",
+        "F06FormalEconLab.Ch3.isMeasurable_pentagonDomain",
+        "F06FormalEconLab.Ch3.pentagonDomain_eq_swOpenExterior",
+        "F06FormalEconLab.Ch3.isFiniteMeasure_pentagonDomain",
+        "F06FormalEconLab.Ch3.volume_pentagonDomain",
+        "F06FormalEconLab.Ch3.ch3_negCoordSum_mem_free_not_clamped",
+        "F06FormalEconLab.Ch3.ch3FieldFL2_memLp",
+        "F06FormalEconLab.Ch3.grad2D_memLp_pentagon",
+        "F06FormalEconLab.Ch3.grad2DToPentagonL2_mem_freeCone",
+        "F06FormalEconLab.Ch3.ch3_cutFlux_at_kappa",
+        "F06FormalEconLab.Ch3.ch3ExteriorPotentialEnergy_shift_eq",
+        "F06FormalEconLab.Ch3.ch3_cutFirstVar_eq_l2_inner_of_div",
+        "F06FormalEconLab.Ch3.swChord_supporting_slope_eq_sub_kappa",
+        "F06FormalEconLab.Ch3.ch3_economicU_minimizes_exteriorEnergy_and_isConeProjection",
+        "F06FormalEconLab.Ch3.ch3_reference_cut_fifth_is_paidSWChord",
+        "F06FormalEconLab.Ch3.ch3_reference_cut_fifth_economicU_isConeProjection"
+      ],
+      "all_theorem_count": 41
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3/ProjectionCertCore.lean",
+      "module": "F06FormalEconLab.Ch3.ProjectionCertCore",
+      "wave": "v7_untouched",
+      "sha256": "164a1e2d605d11721b24ffa9c791aff52354519b4ed56867c32de643f0ee7bd0",
+      "lines": 884,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3.ch3FieldF_properties_and_cutFlux",
+        "F06FormalEconLab.Ch3.coneProjection_orthogonality_and_moreau_gap",
+        "F06FormalEconLab.Ch3.pairedCert_exact_identity_and_soundness",
+        "F06FormalEconLab.Ch3.pairedCert_fixed_primal_obstruction",
+        "F06FormalEconLab.Ch3.boundaryEnergy_orthogonal_cert_soundness",
+        "F06FormalEconLab.Ch3.secant_mean_and_debit_lower_bound",
+        "F06FormalEconLab.Ch3.barycentric_bubble_poisson_debit",
+        "F06FormalEconLab.Ch3.ch3_diagonal_B_unique_maximizer",
+        "F06FormalEconLab.Ch3.ch3_point_value_lower_and_upper_tests",
+        "F06FormalEconLab.Ch3.ch3_bracket_transfer_to_aStar_and_cutTraceMoment_nonneg"
+      ],
+      "all_theorem_count": 16
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3/ProjectionCertDefs.lean",
+      "module": "F06FormalEconLab.Ch3.ProjectionCertDefs",
+      "wave": "v7_untouched",
+      "sha256": "9f2318e762e0d0ada55721fb4f5502bbf5253ce62ae65e0e58c7655d5b06cb5d",
+      "lines": 79,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3_6/ActualStage8AndPeelingCerts.lean",
+      "module": "F06FormalEconLab.Ch3_6.ActualStage8AndPeelingCerts",
+      "wave": "wave26_updated",
+      "sha256": "2e5ca3a51fdfb6d76c166c2add5279c79b072e70288644d982228924c079ad9e",
+      "lines": 180,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3_6.dec6_1917_ch23_baseline_bracket_verified",
+        "F06FormalEconLab.Ch3_6.paid_prefix_peeling_three_steps_margin_verified",
+        "F06FormalEconLab.Ch3_6.paid_prefix_peeling_ch45_bracket_verified",
+        "F06FormalEconLab.Ch3_6.pro_cubic_ne_disk_ch45_bracket_verified"
+      ],
+      "all_theorem_count": 4
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3_6/CertificateLegalityKernel.lean",
+      "module": "F06FormalEconLab.Ch3_6.CertificateLegalityKernel",
+      "wave": "wave26_updated",
+      "sha256": "217e9fa818f82e3159784b7d1c2f9d6c34148b3e015cf97bb955fc5ca2739df0",
+      "lines": 119,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3_6.evalMaxAffine_convex",
+        "F06FormalEconLab.Ch3_6.checkEdgeNormalSlopeJumpQ_sound",
+        "F06FormalEconLab.Ch3_6.checkFixedWallZeroTractionQ_sound",
+        "F06FormalEconLab.Ch3_6.poisson_orthogonal_debit_sound",
+        "F06FormalEconLab.Ch3_6.stage8_actual_trial_cut_signs_verified",
+        "F06FormalEconLab.Ch3_6.stage8_repaired_hinge_norm_trial_cut_signs_verified"
+      ],
+      "all_theorem_count": 7
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3_6/PolygonCoverageAndEndpointKernel.lean",
+      "module": "F06FormalEconLab.Ch3_6.PolygonCoverageAndEndpointKernel",
+      "wave": "wave23_additive",
+      "sha256": "136604dc4e8863f4dcff6af2e683e0af3909cf8ea2b46d6f43df0a22d086302d",
+      "lines": 123,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3_6.polarCone_antitone",
+        "F06FormalEconLab.Ch3_6.free_vs_clamped_polar_counterexample",
+        "F06FormalEconLab.Ch3_6.free_cone_moreau_vs_clamped_paired_bundle",
+        "F06FormalEconLab.Ch3_6.checkPolygonAreaCoverQ_sound",
+        "F06FormalEconLab.Ch3_6.outward_decimal_enclosure_sound"
+      ],
+      "all_theorem_count": 6
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3_6/RationalCertKernel.lean",
+      "module": "F06FormalEconLab.Ch3_6.RationalCertKernel",
+      "wave": "wave22_additive",
+      "sha256": "7cffcc1e612b2a494c79fb1aaa222b826df7bcfa3f2010bfbab599b0c734c23e",
+      "lines": 158,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3_6.checkSymm2x2PSDQ_sound",
+        "F06FormalEconLab.Ch3_6.checkOrientPosQ_sound",
+        "F06FormalEconLab.Ch3_6.checkOutwardEnclosureQ_sound",
+        "F06FormalEconLab.Ch3_6.checkSignedMarginPosQ_sound",
+        "F06FormalEconLab.Ch3_6.peeling_cs_radius_monotonicity",
+        "F06FormalEconLab.Ch3_6.checkBracketTransferQ_sound"
+      ],
+      "all_theorem_count": 6
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch3_6/Stage8BracketDemo.lean",
+      "module": "F06FormalEconLab.Ch3_6.Stage8BracketDemo",
+      "wave": "v7_untouched",
+      "sha256": "8068957dd05ce702423fedab0d3fdc77b697d2e91988e8c4197b22e68ada377b",
+      "lines": 193,
+      "public_theorems": [
+        "F06FormalEconLab.Ch3_6.moreau_midpoint_ball_exact_radius_identity",
+        "F06FormalEconLab.Ch3_6.stage8_ch23_bracket_transfer_and_width",
+        "F06FormalEconLab.Ch3_6.stage8_enhanced_ch45_bracket_transfer_and_width",
+        "F06FormalEconLab.Ch3_6.stage8_supercritical_and_subcritical_regime_demo"
+      ],
+      "all_theorem_count": 4
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4/NortheastDiskCore.lean",
+      "module": "F06FormalEconLab.Ch4.NortheastDiskCore",
+      "wave": "v7_untouched",
+      "sha256": "207d3df21239238b84ad7ec30329aae683a258e51588ae07b4445805725ac99d",
+      "lines": 657,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4.openProductSquare_boundary_flux_neg_and_interior_contact",
+        "F06FormalEconLab.Ch4.hessian_det_bound_and_dual_monge_ampere",
+        "F06FormalEconLab.Ch4.no_paid_leaf_hits_upper_edges_or_ne_corner",
+        "F06FormalEconLab.Ch4.ne_vertex_uniform_gradient_limit",
+        "F06FormalEconLab.Ch4.traceless_hessian_schwarz_lemma_and_eigenvalue_bound",
+        "F06FormalEconLab.Ch4.ne_quarter_disk_continuation_radius_ge_half",
+        "F06FormalEconLab.Ch4.ne_quarter_disk_diagonal_eigenvalue_integral",
+        "F06FormalEconLab.Ch4.ch4_onset_upper_bound_from_ne_disk"
+      ],
+      "all_theorem_count": 8
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4/NortheastDiskDefs.lean",
+      "module": "F06FormalEconLab.Ch4.NortheastDiskDefs",
+      "wave": "v7_untouched",
+      "sha256": "f33b4f2cf457aa677fc6823125c4b2a4914a179d3386c0e317064e77525d2837",
+      "lines": 45,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4/NortheastPoissonDiskClosure.lean",
+      "module": "F06FormalEconLab.Ch4.NortheastPoissonDiskClosure",
+      "wave": "wave24_additive",
+      "sha256": "2f8a0a67dfdd5cc6ad68272c7fb22a905d647c54e92fa894d01c1268ccd73ceb",
+      "lines": 1385,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4.ch45_cap_competitor_strict_boundary_flux",
+        "F06FormalEconLab.Ch4.ch45_upper_wall_contact_lemma",
+        "F06FormalEconLab.Ch4.ch45_open_product_unique_interior_singleton",
+        "F06FormalEconLab.Ch4.ch45_diagonal_limit_and_initial_positive_radius",
+        "F06FormalEconLab.Ch4.saturatedEastHeight_mono_measurable_and_contact",
+        "F06FormalEconLab.Ch4.signed_measure_localization_zero",
+        "F06FormalEconLab.Ch4.holomorphic_quarter_turn_kills_second_and_third_deriv",
+        "F06FormalEconLab.Ch4.ch45_first_exit_forces_neMaxRadius_ge_half"
+      ],
+      "all_theorem_count": 13
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4/ProOpen2NEDiskClosures.lean",
+      "module": "F06FormalEconLab.Ch4.ProOpen2NEDiskClosures",
+      "wave": "wave23_additive",
+      "sha256": "6012e5984dfe6671a5d562dbee97d4bfd65617a3da481d37adb4c32b133c559c",
+      "lines": 112,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4.dihedral_even_symm_kills_mod4_nonzero_modes",
+        "F06FormalEconLab.Ch4.hessian_op_bound_three_segment_margin",
+        "F06FormalEconLab.Ch4.diagonal_second_deriv_from_ne_eigenvalue_bound"
+      ],
+      "all_theorem_count": 3
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4/WeylHarmonicDiskClosure.lean",
+      "module": "F06FormalEconLab.Ch4.WeylHarmonicDiskClosure",
+      "wave": "wave25_additive",
+      "sha256": "1746845cf42064cbf209af8941b49adf9ca44095e8b213d9ad4e9fbfe6d2e6c0",
+      "lines": 872,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4.weyl_lemma_harmonicOnNhd_of_weak_harmonic",
+        "F06FormalEconLab.Ch4.neFoldedH_continuousOn",
+        "F06FormalEconLab.Ch4.neFoldedH_weakHarmonicOnDisk",
+        "F06FormalEconLab.Ch4.Ch45PublishedMRZInputsWithoutWeyl.exists_holomorphic_fold",
+        "F06FormalEconLab.Ch4.Ch45PublishedMRZInputsWithoutWeyl.toInputs",
+        "F06FormalEconLab.Ch4.ch45_onset_upper_bound_without_hWeylDisk"
+      ],
+      "all_theorem_count": 36
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/ConcreteAffineLiftAndC11Closure.lean",
+      "module": "F06FormalEconLab.Ch4_4.ConcreteAffineLiftAndC11Closure",
+      "wave": "wave26_updated",
+      "sha256": "075758ba28633f1338acd8f03193da3f8861bb4f0409f31d81e52e25b135b971",
+      "lines": 1215,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.liftAffine_continuous",
+        "F06FormalEconLab.Ch4_4.isSubgrad2D_linfty_bound_of_lipschitz",
+        "F06FormalEconLab.Ch4_4.concrete_affine_lift_witness",
+        "F06FormalEconLab.Ch4_4.concrete_boundary_length_le_two_vol",
+        "F06FormalEconLab.Ch4_4.ch44_instantiate_gaussGreenInterface",
+        "F06FormalEconLab.Ch4_4.ch44_sharp_quadratic_growth_128",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_sharp",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_of_ch2OriginalModel"
+      ],
+      "all_theorem_count": 15
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/Defs.lean",
+      "module": "F06FormalEconLab.Ch4_4.Defs",
+      "wave": "v7_untouched",
+      "sha256": "adadcc385d78469ee95077575d9eb0bc46b2f90c898add1113b5bd43730b6c66",
+      "lines": 45,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/FourfoldTransfer.lean",
+      "module": "F06FormalEconLab.Ch4_4.FourfoldTransfer",
+      "wave": "v7_untouched",
+      "sha256": "ce9ef44bbd852f34e17f5afc1acbd0a259141adf327fdba0c2e032ac407d8f2c",
+      "lines": 85,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.pullback_convexOn_openQuadrant",
+        "F06FormalEconLab.Ch4_4.pullback_aboveObstacle",
+        "F06FormalEconLab.Ch4_4.reflectedMinimizer"
+      ],
+      "all_theorem_count": 3
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/FullRearrangementAndSliceClosure.lean",
+      "module": "F06FormalEconLab.Ch4_4.FullRearrangementAndSliceClosure",
+      "wave": "wave26_updated",
+      "sha256": "fd6375df2bf373480ba186dc15def4e3889d77774b15db93de8b19948a48da83",
+      "lines": 1867,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.sliceSort1_convexOn",
+        "F06FormalEconLab.Ch4_4.sliceSort1_nonneg",
+        "F06FormalEconLab.Ch4_4.sliceSort1_lipschitzOnSquare",
+        "F06FormalEconLab.Ch4_4.sliceSort1_continuousOn",
+        "F06FormalEconLab.Ch4_4.sliceSort2_convexOn",
+        "F06FormalEconLab.Ch4_4.sliceSort2_lipschitzOnSquare",
+        "F06FormalEconLab.Ch4_4.sliceSort2_continuousOn",
+        "F06FormalEconLab.Ch4_4.sliceSort2_nonneg",
+        "F06FormalEconLab.Ch4_4.exists_sphere_maximizer_of_support",
+        "F06FormalEconLab.Ch4_4.sliceSort1_axial_flux_le",
+        "F06FormalEconLab.Ch4_4.sliceSort1_transverse_dirichlet_le",
+        "F06FormalEconLab.Ch4_4.sliceSort1_transverse_flux_eq",
+        "F06FormalEconLab.Ch4_4.sliceSort1_energy_le_of_classical1D",
+        "F06FormalEconLab.Ch4_4.sliceSort2_energy_le_of_classical1D",
+        "F06FormalEconLab.Ch4_4.polyaSzegoSliceRearrangement_of_classical1D",
+        "F06FormalEconLab.Ch4_4.ch44_hUpperSlope_of_classical1D",
+        "F06FormalEconLab.Ch4_4.dirichletEnergyD_le_first_variation_of_lift",
+        "F06FormalEconLab.Ch4_4.rotated_slice_energy_bound",
+        "F06FormalEconLab.Ch4_4.evenReflect_minimality_of_classical1D",
+        "F06FormalEconLab.Ch4_4.liftSection_rotated_slice_bound",
+        "F06FormalEconLab.Ch4_4.ch44_squareFTCAndSliceAnalysis_of_generic",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_fderiv_sharp_of_classical_inputs",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_on_convex_set_of_classical_inputs"
+      ],
+      "all_theorem_count": 81
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/LocalC11Closures.lean",
+      "module": "F06FormalEconLab.Ch4_4.LocalC11Closures",
+      "wave": "wave22_additive",
+      "sha256": "e709c5e1ef59578b7b1c9f4e2397e8ee0094cdbdf1e980ab89bf8dba89311d0e",
+      "lines": 194,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.affineLift_open_section_pos_measure",
+        "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound_of_continuous",
+        "F06FormalEconLab.Ch4_4.evenReflected_east_upper_normal_deriv",
+        "F06FormalEconLab.Ch4_4.evenReflected_north_upper_normal_deriv",
+        "F06FormalEconLab.Ch4_4.ch2_rochet_chone_evenReflect_convex_and_obstacle"
+      ],
+      "all_theorem_count": 5
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/LocalC11Core.lean",
+      "module": "F06FormalEconLab.Ch4_4.LocalC11Core",
+      "wave": "v7_untouched",
+      "sha256": "41260be810474f0f30c65bdd143c299122701151cf009a9cb71d857b7adf7fb8",
+      "lines": 475,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.integral_mul_sq_le_mul_sq",
+        "F06FormalEconLab.Ch4_4.horizontal_slice_energy_lower_bound",
+        "F06FormalEconLab.Ch4_4.affineLift_convex_obstacle_and_support_bounds",
+        "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound",
+        "F06FormalEconLab.Ch4_4.quadraticSupport_implies_hasFDerivAt",
+        "F06FormalEconLab.Ch4_4.quadraticSupport_implies_grad_lipschitz",
+        "F06FormalEconLab.Ch4_4.evenReflected_upper_boundary_normal_deriv"
+      ],
+      "all_theorem_count": 7
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/LocalC11Defs.lean",
+      "module": "F06FormalEconLab.Ch4_4.LocalC11Defs",
+      "wave": "v7_untouched",
+      "sha256": "c0e822351b245f8b02e2a8ccbf8f1ed22741a0881c809f0c152ca8b005eb0832",
+      "lines": 39,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/ProOpen1Closures.lean",
+      "module": "F06FormalEconLab.Ch4_4.ProOpen1Closures",
+      "wave": "wave23_additive",
+      "sha256": "9b1bf129762fd6c8606dcfe75f4819ebce9a3d623aa60c920f82a8c57e8c3f9c",
+      "lines": 412,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.ch44_quadratic_growth_implies_hasQuadraticSupportAt",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_and_neumann_without_hQuad",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_c11_and_neumann_from_gauss_green",
+        "F06FormalEconLab.Ch4_4.evenReflect_energy_minimality_of_rcMinimizer"
+      ],
+      "all_theorem_count": 4
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/RearrangementAndIntegralClosure.lean",
+      "module": "F06FormalEconLab.Ch4_4.RearrangementAndIntegralClosure",
+      "wave": "wave24_additive",
+      "sha256": "932babe46c89347369b6609302a0bd5abef9a2c6be23f7e0b27de440e02b980a",
+      "lines": 879,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.unitFlipHomeo_apply",
+        "F06FormalEconLab.Ch4_4.unitFlip_measurePreserving",
+        "F06FormalEconLab.Ch4_4.unitFlip_preimage_unitOpenSquare",
+        "F06FormalEconLab.Ch4_4.unitFlip_preimage_unitClosedSquare",
+        "F06FormalEconLab.Ch4_4.integral_coordSum_unitOpenSquare",
+        "F06FormalEconLab.Ch4_4.inwardTransform_energy_eq",
+        "F06FormalEconLab.Ch4_4.sliceSort1_mono",
+        "F06FormalEconLab.Ch4_4.sliceSort1_minkowski_fiber_inclusion",
+        "F06FormalEconLab.Ch4_4.sliceSort1_preserves_affine_obstacle",
+        "F06FormalEconLab.Ch4_4.ch44_hUpperSlope_of_rearrangement",
+        "F06FormalEconLab.Ch4_4.signReflectHomeo_apply",
+        "F06FormalEconLab.Ch4_4.signReflect_hasFDerivAt",
+        "F06FormalEconLab.Ch4_4.signReflect_measurePreserving",
+        "F06FormalEconLab.Ch4_4.open_axes_measure_zero_in_reflectedSquare",
+        "F06FormalEconLab.Ch4_4.reflectedEnergyD_eq_sum_four_quadrants",
+        "F06FormalEconLab.Ch4_4.evenReflect_real_integral_minimality"
+      ],
+      "all_theorem_count": 20
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/Reflection.lean",
+      "module": "F06FormalEconLab.Ch4_4.Reflection",
+      "wave": "v7_untouched",
+      "sha256": "45bbaf2099e4ac96e3268acedf19c213cf6fcd78c275734a6f4fc330d9e49052",
+      "lines": 80,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.evenReflect_convex",
+        "F06FormalEconLab.Ch4_4.evenReflect_aboveObstacle",
+        "F06FormalEconLab.Ch4_4.evenReflect_neg_fst",
+        "F06FormalEconLab.Ch4_4.evenReflect_neg_snd",
+        "F06FormalEconLab.Ch4_4.reflection_grad_dist_sq",
+        "F06FormalEconLab.Ch4_4.fourfold_energy_transfer"
+      ],
+      "all_theorem_count": 6
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch4_4/VariationalMinimalityClosure.lean",
+      "module": "F06FormalEconLab.Ch4_4.VariationalMinimalityClosure",
+      "wave": "wave22_additive",
+      "sha256": "68edc200c5b81bc0ab35469054375916dfc9d531d9c57c73c05327d96d0a0ae3",
+      "lines": 287,
+      "public_theorems": [
+        "F06FormalEconLab.Ch4_4.symmetrize4_convex_obstacle_even_and_jensen",
+        "F06FormalEconLab.Ch4_4.reflected_quadrant_integrand_eq_rcIntegrand",
+        "F06FormalEconLab.Ch4_4.half_dilation_distance_and_concavity_bound",
+        "F06FormalEconLab.Ch4_4.ch44_quadratic_growth_from_gauss_green",
+        "F06FormalEconLab.Ch4_4.ch44_upper_boundary_local_c11_and_neumann"
+      ],
+      "all_theorem_count": 5
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6/MarginalProfitClosures.lean",
+      "module": "F06FormalEconLab.Ch6.MarginalProfitClosures",
+      "wave": "wave22_additive",
+      "sha256": "76fc2adaa3fe0bb47864c80baa2addb76fc127b56d4e92331d103d5b2d9023ab",
+      "lines": 42,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6.ch6_cutoff_equation_and_triangle_mu_moment",
+        "F06FormalEconLab.Ch6.ch6_upper_edge_contact_geometric_containment"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6/MarginalProfitCore.lean",
+      "module": "F06FormalEconLab.Ch6.MarginalProfitCore",
+      "wave": "v7_untouched",
+      "sha256": "bf259986a90cdaced7a737aeab8ae42b6fa93aed6d188048cddbc400ffa92f4c",
+      "lines": 1578,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6.rcProfit_eq_firstBest_sub_rochetChoneJ_and_max",
+        "F06FormalEconLab.Ch6.ch6_zeroSet_disjoint_upperEdges_and_mu_mass_eq_one",
+        "F06FormalEconLab.Ch6.ch6_l2_grad_lipschitz_and_profit_envelope_deriv",
+        "F06FormalEconLab.Ch6.ch6_triangle_mu_integrals_and_exact_marginal_profit_identity",
+        "F06FormalEconLab.Ch6.ch6_quantitative_marginal_profit_stability",
+        "F06FormalEconLab.Ch6.ch6_onset_iff_triangular_zeroSet_and_marginal_profit_excess"
+      ],
+      "all_theorem_count": 40
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6/MarginalProfitDefs.lean",
+      "module": "F06FormalEconLab.Ch6.MarginalProfitDefs",
+      "wave": "v7_untouched",
+      "sha256": "8ddef207964a77d80e5dcf888307ea1fe066c6e7ba006b7b19efd8bbbe1270df",
+      "lines": 80,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6/ProSquareClosures.lean",
+      "module": "F06FormalEconLab.Ch6.ProSquareClosures",
+      "wave": "wave23_additive",
+      "sha256": "14778cb7c075f6767372bc6740b5122689f448447ac7dd3f1cb7176d441f3932",
+      "lines": 202,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6.pro_diagBundle_envelope_integral_eq_marginal_lower_bound",
+        "F06FormalEconLab.Ch6.pro_diff_premium_integral_eq_one_over_54",
+        "F06FormalEconLab.Ch6.pro_zeroArea_le_oneThird_of_muMassOne",
+        "F06FormalEconLab.Ch6.pro_exclusion_intercept_stability"
+      ],
+      "all_theorem_count": 4
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6_4/Ch64Main.lean",
+      "module": "F06FormalEconLab.Ch6_4.Ch64Main",
+      "wave": "v7_untouched",
+      "sha256": "c20782ebd502b1da1cdb0b8c5d18c05766fc1fd02eadaaa23ee8981f39717efb",
+      "lines": 271,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6_4.zeroSet_interior_pos_of_squareSymmetry",
+        "F06FormalEconLab.Ch6_4.zeroGradient_on_zeroSet_of_continuousOn",
+        "F06FormalEconLab.Ch6_4.lowerLeftTriangle_subset_of_westEdge",
+        "F06FormalEconLab.Ch6_4.half_le_volume_lowerLeftTriangle",
+        "F06FormalEconLab.Ch6_4.westClosedEdge_not_subset_of_area_le_one_third",
+        "F06FormalEconLab.Ch6_4.westIntercept_mem_Ioo_and_zeroBelow",
+        "F06FormalEconLab.Ch6_4.positiveAreaOneEndedBunching",
+        "F06FormalEconLab.Ch6_4.zeroAllocation_iff_zeroUtility_on_closedSquare"
+      ],
+      "all_theorem_count": 8
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6_4/Ch64MainDefs.lean",
+      "module": "F06FormalEconLab.Ch6_4.Ch64MainDefs",
+      "wave": "v7_untouched",
+      "sha256": "e919f5fae2e219c244160a820b0cf0ef322efe273901fb100cf4ad6174f44df8",
+      "lines": 113,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6_4/OpenEdgeDefs.lean",
+      "module": "F06FormalEconLab.Ch6_4.OpenEdgeDefs",
+      "wave": "v7_untouched",
+      "sha256": "1485eaf13598047557c2ebfefc8ab78d74ae5d96eb4a2c6acf441e9e0cac36be",
+      "lines": 54,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6_4/OpenEdgeFlux.lean",
+      "module": "F06FormalEconLab.Ch6_4.OpenEdgeFlux",
+      "wave": "v7_untouched",
+      "sha256": "adf8c572c9230921d65c6350d29a0e378462e6cba5ad4749ad1067edbc5b1653",
+      "lines": 150,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6_4.Ioo_eq_iUnion_Icc_inv",
+        "F06FormalEconLab.Ch6_4.measurableSet_image_openEdge",
+        "F06FormalEconLab.Ch6_4.measurable_singleEdgeFluxFactor",
+        "F06FormalEconLab.Ch6_4.singleEdgeFluxFactor_eq_on_paidOpenEdge",
+        "F06FormalEconLab.Ch6_4.boundaryFlux_ae_zero_of_noTwoEdgeOverlap",
+        "F06FormalEconLab.Ch6_4.westEdge_contradiction_of_ae_zeroFlux"
+      ],
+      "all_theorem_count": 6
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch6_4/Pushforward.lean",
+      "module": "F06FormalEconLab.Ch6_4.Pushforward",
+      "wave": "v7_untouched",
+      "sha256": "878514deddc28036c34cd43d8c352a3fe0eaaede7258433c0f76f2537814a296",
+      "lines": 55,
+      "public_theorems": [
+        "F06FormalEconLab.Ch6_4.zeroPushforward_of_fiberConstantDensity",
+        "F06FormalEconLab.Ch6_4.zeroUtility_of_zeroAllocation",
+        "F06FormalEconLab.Ch6_4.edgeFlux_constant_on_fiber"
+      ],
+      "all_theorem_count": 3
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch7/WelfareClosures.lean",
+      "module": "F06FormalEconLab.Ch7.WelfareClosures",
+      "wave": "wave22_additive",
+      "sha256": "98aa8ba8f43b5ed53b6f2e8a1800b8f2042803aa6a9edb03ae0bc3fc5e80c8bf",
+      "lines": 99,
+      "public_theorems": [
+        "F06FormalEconLab.Ch7.ch7_cutoff_area_hasDerivAt",
+        "F06FormalEconLab.Ch7.ch7_diagonal_band_density_integral_eq_area_diff"
+      ],
+      "all_theorem_count": 2
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch7/WelfarePhaseTransitionCore.lean",
+      "module": "F06FormalEconLab.Ch7.WelfarePhaseTransitionCore",
+      "wave": "v7_untouched",
+      "sha256": "0938772cd3f67b1655c635d02dd9b2f4cfb60962688feb2715071d3c3deaed21",
+      "lines": 2227,
+      "public_theorems": [
+        "F06FormalEconLab.Ch7.ch7_welfare_decomposition_and_euler_profit_eq_cost",
+        "F06FormalEconLab.Ch7.ch7_supercritical_exact_continuation_and_universal_Z_generator",
+        "F06FormalEconLab.Ch7.ch7_supercritical_marginal_welfare_of_rochet_chone",
+        "F06FormalEconLab.Ch7.ch7_supercritical_primitives_and_asymptotics",
+        "F06FormalEconLab.Ch7.ch7_band_birth_three_scaling_powers",
+        "F06FormalEconLab.Ch7.ch7_seam_one_ended_bunching_positive_area",
+        "F06FormalEconLab.Ch7.ch7_exact_nonlinear_tariff_equal_quantity"
+      ],
+      "all_theorem_count": 41
+    },
+    {
+      "rel_path": "F06FormalEconLab/Ch7/WelfarePhaseTransitionDefs.lean",
+      "module": "F06FormalEconLab.Ch7.WelfarePhaseTransitionDefs",
+      "wave": "v7_untouched",
+      "sha256": "1b8259964a31cd011cd216c82c1f5c307059a5d2dadc69e15b561d311d285116",
+      "lines": 129,
+      "public_theorems": [],
+      "all_theorem_count": 0
+    },
+    {
+      "rel_path": "F06FormalEconLab/Foundations/M1ThresholdAndWelfare.lean",
+      "module": "F06FormalEconLab.Foundations.M1ThresholdAndWelfare",
+      "wave": "v7_untouched",
+      "sha256": "7acdb6e55789bc44cd28935f99f1d13f0d3363c270ad8b454b23c5c5ad1d5512",
+      "lines": 158,
+      "public_theorems": [
+        "F06FormalEconLab.Foundations.f06_sufficient_bound_a_ge_9",
+        "F06FormalEconLab.Foundations.f06_exclusion_boundary_identity",
+        "F06FormalEconLab.Foundations.f06_exclusion_boundary_strict_antitone",
+        "F06FormalEconLab.Foundations.f06_diagonal_hessian_trace_and_det_bound",
+        "F06FormalEconLab.Foundations.f06_threshold_map_strict_antitone",
+        "F06FormalEconLab.Foundations.f06_pointwise_pos_part_ineq",
+        "F06FormalEconLab.Foundations.f06_post_onset_welfare_and_lower_cert"
+      ],
+      "all_theorem_count": 7
+    }
+  ],
+  "scientific_acceptance": "NOT_GRANTED"
+}

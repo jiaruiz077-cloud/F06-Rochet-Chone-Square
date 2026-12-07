@@ -1,0 +1,232 @@
+{
+  "target_width": 0.01,
+  "non_rigorous_heuristic_estimate": 0.405,
+  "notes": "Also logged at 2026-12-06 14:51 UTC in sec36_wedge_latest.md L137: Ch. 2-3 micro-refinement S_* > 0.57628009 (displayed decimals; exact rational numerator preserved in source replay zip).",
+  "certificates": [
+    {
+      "stage": "Round 1 (Base Ch2-3)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "43/80",
+        "31/50"
+      ],
+      "a_interval_exact": [
+        "2117/6200",
+        "7253/13760"
+      ],
+      "a_width_approx": 0.18565594523630907,
+      "source_artifact": "F06-连续域认证.md + F06-reproducible.zip"
+    },
+    {
+      "stage": "Round 2 (Piecewise Quadratic Stress)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28273/50000",
+        "3/5"
+      ],
+      "a_interval_exact": [
+        "23/60",
+        "2601912413/5654600000"
+      ],
+      "a_width_approx": 0.07680751005081408,
+      "source_artifact": "F06-P2-续研.md"
+    },
+    {
+      "stage": "Round 3 (Local Secant & Cut Flux)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28487/50000",
+        "1197/2000"
+      ],
+      "a_interval_exact": [
+        "3701573/9576000",
+        "2565472493/5697400000"
+      ],
+      "a_width_approx": 0.0637414001130651,
+      "source_artifact": "F06-局部见证与切口通量.md"
+    },
+    {
+      "stage": "Round 4 (Strip & Directional Certs)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28497/50000",
+        "239399/400000"
+      ],
+      "a_interval_exact": [
+        "148064356397/383038400000",
+        "2563762973/5699400000"
+      ],
+      "a_width_approx": 0.06327807556347094,
+      "source_artifact": "F06-条带与定向连续证书.md + F06-第四轮严格证书复现.zip"
+    },
+    {
+      "stage": "Radial Cut Extension (Dec 6)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28497/50000",
+        "29923/50000"
+      ],
+      "a_interval_exact": [
+        "2313842213/5984600000",
+        "2563762973/5699400000"
+      ],
+      "a_width_approx": 0.06319760211634937,
+      "source_artifact": "F06_RADIAL_FLUX_CERTIFICATE_20261206.zip"
+    },
+    {
+      "stage": "Piola Bernstein Straight-Edge",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28497/50000",
+        "5983/10000"
+      ],
+      "a_interval_exact": [
+        "92611133/239320000",
+        "2563762973/5699400000"
+      ],
+      "a_width_approx": 0.06285417501257834,
+      "source_artifact": "F06_PIOLA_BERNSTEIN_CERTIFICATE_20261206.zip"
+    },
+    {
+      "stage": "Joint Primal Hinge Unfreeze",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28497/50000",
+        "1187/2000"
+      ],
+      "a_interval_exact": [
+        "3773093/9496000",
+        "2563762973/5699400000"
+      ],
+      "a_width_approx": 0.05249534512936951,
+      "source_artifact": "F06_JOINT_PRIMAL_HINGE_CERTIFICATE_20261206.zip"
+    },
+    {
+      "stage": "Tensor Secant & Mean Elim",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "2861/5000",
+        "1187/2000"
+      ],
+      "a_interval_exact": [
+        "3773093/9496000",
+        "25444037/57220000"
+      ],
+      "a_width_approx": 0.04733535938677394,
+      "source_artifact": "F06_LOWER_END_TENSOR_SECANT_CERTIFICATE_20261206.zip"
+    },
+    {
+      "stage": "Stage 5 Core (Ch2-3)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "14248647/25000000",
+        "11866691/20000000"
+      ],
+      "a_interval_exact": [
+        "377544934131557/949335280000000",
+        "640928176008173/1424864700000000"
+      ],
+      "a_width_approx": 0.052122878814558495,
+      "source_artifact": "F06-第五阶段严格证书复现.zip"
+    },
+    {
+      "stage": "Stage 5 Poisson (§4.5)",
+      "analytical_dependency": "Ch2-3 + §4.5",
+      "S_interval_exact": [
+        "11401399/20000000",
+        "11866691/20000000"
+      ],
+      "a_interval_exact": [
+        "377544934131557/949335280000000",
+        "410024302528397/912111920000000"
+      ],
+      "a_width_approx": 0.051838895942324076,
+      "source_artifact": "F06-第五阶段严格证书复现.zip"
+    },
+    {
+      "stage": "Stage 6 Merged Core (Ch2-3)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "57563/100000",
+        "2371931/4000000"
+      ],
+      "a_interval_exact": [
+        "15121829993717/37950896000000",
+        "10059503093/23025200000"
+      ],
+      "a_width_approx": 0.03843323318405717,
+      "source_artifact": "F06-第六阶段Codex上端复现.zip"
+    },
+    {
+      "stage": "Stage 6 Merged Poisson (§4.5)",
+      "analytical_dependency": "Ch2-3 + §4.5",
+      "S_interval_exact": [
+        "14393/25000",
+        "2964903/5000000"
+      ],
+      "a_interval_exact": [
+        "23628050601773/59298060000000",
+        "628524653/1439300000"
+      ],
+      "a_width_approx": 0.03822527659963152,
+      "source_artifact": "F06-第六阶段Codex上端复现.zip"
+    },
+    {
+      "stage": "Stage 8 Merged Core (Ch2-3, Lean Stage 10C demo)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "28789/50000",
+        "59239703/100000000"
+      ],
+      "a_interval_exact": [
+        "9471972765415373/23695881200000000",
+        "2513580437/5757800000"
+      ],
+      "a_width_approx": 0.036821464293297544,
+      "source_artifact": "F06-第八阶段Codex上端复现.zip"
+    },
+    {
+      "stage": "Stage 8 Merged Poisson (§4.5, Lean Stage 10C demo)",
+      "analytical_dependency": "Ch2-3 + §4.5",
+      "S_interval_exact": [
+        "57587/100000",
+        "29619683/50000000"
+      ],
+      "a_interval_exact": [
+        "2368023136938533/5923936600000000",
+        "10051212293/23034800000"
+      ],
+      "a_width_approx": 0.0366109191613828,
+      "source_artifact": "F06-第八阶段Codex上端复现.zip"
+    },
+    {
+      "stage": "2026-12-06 19:17 Local Convex Hull Slopes (Ch2-3)",
+      "analytical_dependency": "Ch2-3",
+      "S_interval_exact": [
+        "57622/100000",
+        "59239703/100000000"
+      ],
+      "a_interval_exact": [
+        "9471972765415373/23695881200000000",
+        "2509778837/5762200000"
+      ],
+      "a_width_approx": 0.0358283662027366,
+      "source_artifact": "sec36_wedge_latest.md L118 + Stage 8 Ch2-3 upper"
+    },
+    {
+      "stage": "2026-12-06 23:36 Paid-Prefix Peeling (§4.5)",
+      "analytical_dependency": "Ch2-3 + §4.5",
+      "S_interval_exact": [
+        "11527107/20000000",
+        "29619683/50000000"
+      ],
+      "a_interval_exact": [
+        "2368023136938533/5923936600000000",
+        "401377412631653/922168560000000"
+      ],
+      "a_width_approx": 0.03551575031338803,
+      "source_artifact": "F06_STAGE6_PAID_PREFIX_PEELING_20261206.zip + Stage 8 §4.5 upper"
+    }
+  ],
+  "scientific_acceptance": "NOT_GRANTED"
+}

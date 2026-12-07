@@ -1,0 +1,28 @@
+\section{Recovering exclusion from profit responses to production costs}
+Translation experiments reveal a point in the exclusion region and impose bounds on its mass. Two other experiments distinguish what can be identified from aggregate profits if the available cost variation is richer. Both keep the type law and the incentive constraints fixed. They require knowledge of optimal counterfactual profits.
+
+\begin{theorem}[A per-sale cost identifies exclusion]\label{thm:sale}
+At a fixed market let $q_0$ be its baseline optimal allocation, $p_0=\mathbb P(q_0=0)$, and $V(h)$ optimal profit (a supremum) after adding $h\mathbf1_{\{q\ne0\}}$ to the production cost per buyer. For $h>0$,
+\[
+ \mathbb E\min\{1,|q_0|^2/(2h)\}\le\frac{V(0)-V(h)}h\le1-p_0 .
+\]
+Thus $V'_+(0)=-(1-p_0)$. For unrestricted products $V(h)=V(0)-h$ for $h<0$. The jump in slope at zero is exactly $p_0$. The finite positive-fee error in the sales fraction is bounded by $\mathbb P(0<|q_0|<\sqrt{2h})$.
+\end{theorem}
+\begin{proof}
+For every feasible $u$, the baseline variational inequality and quadratic expansion imply
+$L_b(u)\le V(0)-\frac12\mathbb E|\nabla u-q_0|^2$. Pointwise, the sum of this squared penalty and $h\mathbf1_{\{\nabla u\ne0\}}$ is at least $\min\{h,|q_0|^2/2\}$. Taking the supremum gives the first bound. Retaining the baseline menu proves the second. Dominated convergence gives the right derivative. For $h<0$ the gain is at most $-h$, since at most unit mass can qualify. Tilt the optimum by $v_0+\xi\cdot y-\min_K(v_0+\xi\cdot y)$. Choose $\xi\to0$ with $-\xi$ avoiding the at most countable atoms of the baseline allocation distribution. All buyers except a null set then receive a nonzero product, and baseline profits converge to $V(0)$. This attains the upper bound in the supremum. A subsidized optimum itself need not exist.
+\end{proof}
+For the square, area equals exclusion probability. At $a>0$ the measured kink recovers the lower-edge intercept $c=(1-3p_0)/(2a)$. In particular $p_0=t_a^2/2$ characterizes $a\ge a_*$: the mass formula then gives $c=t_a$, convexity gives $T_c\subset Z$, and equality of areas gives equality of closed sets. At $a=0$ the area equation is always $3p_0=1$ and supplies no intercept. An equilibrium in which some qualities are discrete or have a positive minimum size would require reconsidering the subsidy argument. A per-sale charge here is a cost borne by the seller on each nonzero allocation, distinct from a fee to introduce each distinct item in the menu.
+
+\begin{proposition}[Recovery from product-dependent cost perturbations]\label{prop:probes}
+Let $k$ be bounded Lipschitz with $k(0)=0$, $L=\operatorname{Lip}(k)$, and $V_k(h)$ the value with additional cost $hk(q)$. Then
+\[
+ 0\le V_k(h)-V_k(0)+h\mathbb E k(q_0)\le h^2 L^2/2 .
+\]
+In particular the derivatives at zero for smooth compactly supported $k$ vanishing at zero determine the entire allocation law. With known absolutely continuous type law they determine the allocation map almost everywhere.
+\end{proposition}
+\begin{proof}
+Testing the baseline optimizer gives the left inequality. Apply the preceding baseline quadratic bound and
+$|\mathbb E k(q)-\mathbb E k(q_0)|\le L\|q-q_0\|_2$; maximize the scalar expression $|h|Lr-r^2/2$. Smooth probes supported away from zero determine the law on the punctured product space. Subtraction from known total mass recovers its atom at zero. In the baseline model $q_0$ is a gradient of a convex function, thus it realizes quadratic optimal transport. For an absolutely continuous source the optimal map is unique almost everywhere (Brenier's theorem). If the density is positive and the zero-utility set has interior, its closure is recovered from the full-dimensional zero-product region. For a smooth probe with bounded Hessian, small perturbations of either sign retain convex production cost.
+\end{proof}
+These experiments give an identification statement under controlled perturbations. Aryal and Zincenko \cite{AZ} address a different observation model, in which choices and payments of individual consumers in a market provide data for recovering preferences and costs. The present argument gives no claim of identification from a single unperturbed profit level.

@@ -1,0 +1,98 @@
+{
+  "schema_version": "f06-wave26-certificates-receipt-v1",
+  "status": "PASS",
+  "pure_stdlib_runtime": true,
+  "direct_hinges_repair": {
+    "hinge_count": 19,
+    "cut": "2961/5000",
+    "domain_area": "41232479/50000000",
+    "stored_norm_upper": "696227520604087563174539/500000000000000000000000000000",
+    "stored_norm_upper_decimal": "1.392455041208175e-06",
+    "exact_centered_norm_sq": "11007003904304891625873805253041366710913166496903572327/7904741222458080000000000000000000000000000000000000000000000",
+    "exact_centered_norm_sq_decimal": "1.392455944418902e-06",
+    "half_overstatement": "7139647065215950549162870065060673166496903572327/15809482444916160000000000000000000000000000000000000000000000",
+    "half_overstatement_decimal": "4.516053634324911e-13",
+    "conservative_score_shift": "225803/500000000000000000",
+    "two_method_agreement": true
+  },
+  "stage8_repaired_margins": {
+    "rows_checked": 28,
+    "core_winning_cut": "59239703/100000000",
+    "core_old_margin_decimal": "3.0116538419671e-12",
+    "core_repaired_exact_margin": "50983523741920488818309587815889703421160012368130389098142609084391444447599311/19915061831604002378052583280634120286076712000000000000000000000000000000000000000000000000",
+    "core_repaired_exact_margin_decimal": "2.560048478534609e-12",
+    "core_repaired_conservative_margin_decimal": "2.5600478419671e-12",
+    "poisson_winning_cut": "29619683/50000000",
+    "poisson_old_margin_decimal": "5.639233150160609e-12",
+    "poisson_repaired_exact_margin": "51655670208031468383296016999704658909055641806470502941609391030061070642336571/9957474269874545656806612857317712782210632000000000000000000000000000000000000000000000000",
+    "poisson_repaired_exact_margin_decimal": "5.187627786728117e-12",
+    "poisson_repaired_conservative_margin_decimal": "5.187627150160608e-12",
+    "all_negative_controls_remain_negative": true
+  },
+  "stage8_open_cut_neg_1_neg_1_control": {
+    "cut": "2961/5000",
+    "faces": 55867,
+    "area": "41232479/50000000",
+    "pairing_with_neg_1_neg_1": "433209708038074293530733450451/3000000000000000000000000000000000000",
+    "pairing_decimal": "1.444032360126914e-07",
+    "falsifies_free_polar_membership": true
+  },
+  "pro_interior_cubic_ne_disk": {
+    "disk_triangle_count": 160370,
+    "debit_cubic_exact": "144333/10737418240000",
+    "debit_cubic_decimal": "1.344205811619759e-08",
+    "S_lower": "5763/10000",
+    "directed_margin_decimal": "2.474207188876738e-07",
+    "dependency": "Section 4.5 interior Laplacian Delta U = 3 on B_{1/2}(1,1) only (zero boundary test trace)"
+  },
+  "brackets": {
+    "core_ch23_unconditional": {
+      "S_interval": [
+        "28811/50000",
+        "59239703/100000000"
+      ],
+      "a_interval_exact": [
+        "9471972765415373/23695881200000000",
+        "2509778837/5762200000"
+      ],
+      "a_outward_8dec": [
+        "0.39973076",
+        "0.43555914"
+      ],
+      "width_exact": "24460098454748510497/682702033253200000000",
+      "width_decimal": "0.0358283662027"
+    },
+    "sec45_enhanced_peeling": {
+      "S_interval": [
+        "11527107/20000000",
+        "29619683/50000000"
+      ],
+      "a_interval_exact": [
+        "2368023136938533/5923936600000000",
+        "401377412631653/922168560000000"
+      ],
+      "a_outward_8dec": [
+        "0.39973809",
+        "0.43525385"
+      ],
+      "width_exact": "4850446471616543501933/136571702098832400000000",
+      "width_decimal": "0.0355157503134"
+    },
+    "pro_interior_cubic_ne_disk": {
+      "S_interval": [
+        "5763/10000",
+        "29619683/50000000"
+      ],
+      "a_interval_exact": [
+        "2368023136938533/5923936600000000",
+        "100363493/230520000"
+      ],
+      "a_outward_8dec": [
+        "0.39973809",
+        "0.43537868"
+      ],
+      "width_exact": "1216756898986829321/34139646625800000000",
+      "width_decimal": "0.0356405827021"
+    }
+  }
+}

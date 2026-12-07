@@ -1,0 +1,47 @@
+\section{The exact profit benchmark is an implementable product line}\label{sec:diagonal-menu}
+
+Consider the same uniform square at shift $a\ge0$, and a seller restricted to equal-quantity products $(p,p)$, $p\ge0$. Denote this seller's optimal profit by $\Pi_{\mathrm{diag}}(a)$. The multidimensional monopolist can implement any such menu. The following result gives the corrected profit a level as well as a slope.
+
+\begin{theorem}[Value of product differentiation]\label{thm:diagonal-benchmark}
+For every $a\ge0$,
+\[
+ \Pi_{\mathrm{diag}}(a)=\int_0^2 (a+m(s))_+^2 h(s)\,ds,\qquad
+ \Pi_{\mathrm{diag}}'(a)=2a+a t_a^2+t_a^3,
+\]
+where $h(s)=\min(s,2-s)$ on $(0,2)$, $t_a$ solves $3t_a^2/2+2at_a=1$, and
+\[
+ m(s)=
+ \begin{cases}
+ 3s/4-1/(2s),&0<s\le1,\\
+ 3s/4-1/2,&1\le s<2.
+ \end{cases}
+\]
+Consequently the excess marginal profit in Chapter 6 measures the growth of the dollar value $\Pi(a)-\Pi_{\mathrm{diag}}(a)$ of permitting unequal product proportions. Subject to the square equality characterization, this premium increases strictly up to onset and is exactly constant thereafter. For all $a$ the premium is at least $1/54$ in the manuscript's square normalization.
+\end{theorem}
+
+\begin{proof}
+A contract $(p,p)$ gives gross utility $(2a+s)p$, $s=y_1+y_2$, at production cost $p^2$. Incentive compatibility reduces to a nondecreasing quality $p(s)$ with utility $U(s)=\int_0^s p(r)dr$ after optimally setting the lowest type's rent to zero. If $F$ denotes the distribution function of $s$, Fubini gives profit
+\[
+ \int_0^2 \left[\left(2a+s-\frac{1-F(s)}{h(s)}\right)p(s)-p(s)^2\right]h(s)\,ds .
+\]
+The virtual valuation is $2(a+m(s))$, since $F(s)=s^2/2$ below one and $1-F(s)=(2-s)^2/2$ above one. Its positive part divided by two is nondecreasing across the join and therefore implements the pointwise maximizer. Its cutoff is $t_a$, and its profit is the claimed integral. Since $2\int m h=\mathbb E s-\int_0^2(1-F)=0$ and $m$ is integrable, differentiation gives
+\[
+ \Pi_{\mathrm{diag}}'
+ = 2a-\int_0^{t_a}(2a+3s/2-1/s)s\,ds
+ = 2a+t_a-a t_a^2-t_a^3/2
+ = 2a+a t_a^2+t_a^3.
+\]
+The last equality multiplies the defining cutoff equation by $t_a$. Differentiation is justified by dominated convergence, locally in $a$, and includes the right derivative at zero. Subtracting from the full-model identity gives the assertion about the premium. In particular finite differences of corrected profit have the exact economic interpretation of changes in the value of differentiated product proportions.
+
+For the quantitative bound let $d=y_1-y_2$. Starting from the optimal $U(s)$ above, add a nonnegative even convex function $W(d)$ with $W(0)=0$. The sum is an admissible utility for the manuscript's unconstrained-product functional. As $(1,1)$ and $(1,-1)$ are orthogonal, the incremental profit has no cross term:
+\[
+ \mathbb E[d W'(d)-W'(d)^2-W(d)].
+\]
+The marginal density of $d$ is $1-|d|$ on $[-1,1]$. Put $k(d)=W'(d)$ for $0<d<1$. By evenness and Fubini the displayed gain is
+\[
+ 2\int_0^1\left[\tfrac{3d-1}{2}\, k(d)-k(d)^2\right](1-d)\,dd .
+\]
+The pointwise optimum $k(d)=(3d-1)_+/4$ is nonnegative and nondecreasing, so it defines an admissible $W$. The resulting gain is
+$2\int_{1/3}^1 (3d-1)^2(1-d)\,dd/16=1/54$.
+The constructed comparison menu can use signed component quantities; the computed value bound is for the variational model stated in the manuscript. It transfers to the orthant-constrained optimum whenever equivalence of the two optimal values has separately been proved.
+\end{proof}

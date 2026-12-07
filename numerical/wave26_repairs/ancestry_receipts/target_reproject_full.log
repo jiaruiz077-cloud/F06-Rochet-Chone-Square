@@ -1,0 +1,3 @@
+validated polar and exact F/norm change 37482 [-9.018135503811874e-07, -9.018135503811874e-07]
+exact crease pairing change [3.232517149360443e-08, 3.232517149360443e-08] {'segments': 206055, 'intervals': 418073}
+strict S> 5757/10000 raw gain 0.00010538963289536901 strict margin 8.143370483754648e-08 Poisson 57579/100000

@@ -1,0 +1,19 @@
+# Heavy numerical datasets hosted in the companion Zenodo software deposit (excluded from lightweight GitHub repo)
+numerical/round1/
+numerical/stage8_bundle/
+numerical/peeling_clean/
+numerical/historical_recovery/
+numerical/round4_anchor/
+MANIFEST_SHA256.json
+
+# Build / LaTeX / Python transient caches
+formal/.lake/
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+.DS_Store

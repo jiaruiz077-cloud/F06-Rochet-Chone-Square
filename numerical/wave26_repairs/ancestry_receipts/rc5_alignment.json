@@ -1,0 +1,24 @@
+{
+  "rc5_sha256": "0550bdf93514c1fe0f7291fe560d25f558b23185db3ac1c29beac1cde45f9578",
+  "matching_inputs": {
+    "r4/certificates/primal.json": "49fcf9d5f1b86b238eca0500052a5eb41a9e63b2cc037d54dcb7e9faf10bbe1e",
+    "secant_tensor_bootstrap_57071.json": "bf07291cfa21e5033a77e73c17e8ff47c29e8b3335ccc7d336cd974e43d56d50",
+    "secant_tensor_bootstrap_57071_strict.json": "14c6e7e238c28a24b3560e1304f1bfd772b682a4690a966ffb58764141dcd39a",
+    "secant_tensor_bootstrap_57071_strict_centered.json": "9b530fae98b1f2bf1a9a567826289c69a5c58bea7e962bf6eafb24978e7f5139",
+    "secant_tensor_stream_exact.py": "242b3fd9153502158ce578514ed99e74cdd0ff7d11161bad8d80439e69694bf5",
+    "stage6_review/dual_stream_controls.json": "7abfd527f8d92d1db7ad0f154e1bc8c943a643d342b3e49ad681a8c1ce2dab8d",
+    "stage6_review/envelope_certified_second_patch.json": "48fca0ef66872d98a3d120ed98958e2aa15bb4e1015d4afa9ee2355c59ee9845",
+    "stage6_review/high_exterior_curl_bubbles.json": "659f5a43a88f0fc5b44db163cf1fbfc69c412a5cab942e70fb352e155efebf48",
+    "stage6_review/signed_primal_radial_mix_result.json": "97750a55ca500312b274ecf69a82c04d4053488036dc45336657fc34498beb76",
+    "stage6_review/target_reproject_candidate.json": "41cee689fbcd205f58fcbf0684b8c275b20b5dd172a7738ac8cea76145c56657",
+    "stage6_review/target_signed_lower.py": "7395ffc0f90f15f1c3c14f667d0cda07837b6a90c7e96da08710680ee09651a4"
+  },
+  "raw_rc5_peeling_output_sha256": "5a89d4118d7fd7477050cc49364e3015375658d244699dc7a2987b5b50108237",
+  "direct_hinges_sha256": "313bf5adeb4c1f93531cf453a58c89292af4009253fb4f60b1928f6557d132a5",
+  "hinges": 19,
+  "hinge_area": "41232479/50000000",
+  "stored_norm_upper": "696227520604087563174539/500000000000000000000000000000",
+  "true_norm_sq": "11007003904304891625873805253041366710913166496903572327/7904741222458080000000000000000000000000000000000000000000000",
+  "half_overstatement": "7139647065215950549162870065060673166496903572327/15809482444916160000000000000000000000000000000000000000000000",
+  "proven_comparison": "computed exact norm exceeds frozen norm_upper; bounded in independent audit correction"
+}

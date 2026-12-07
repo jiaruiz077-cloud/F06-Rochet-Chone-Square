@@ -1,0 +1,11 @@
+{
+  "raw_primal_sha256": "49fcf9d5f1b86b238eca0500052a5eb41a9e63b2cc037d54dcb7e9faf10bbe1e",
+  "c1": "-13663/100000",
+  "inside_box_side": "17/80",
+  "seam_upper_margin": "-1/100000000000",
+  "corner_value": "220307689696612727/419430400000000000",
+  "retained_faces": 512233,
+  "core_poisson_square_side": "13/160",
+  "positive_core_margin": "1172647465931127/419430400000000000",
+  "hessian_min_on_box": "108154179/80000000"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "f06-wave26-round4-anchor-receipt-v1",
+  "status": "PASS",
+  "legacy_strict_S_lower": "28487/50000",
+  "legacy_strict_S_upper": "1197/2000",
+  "round4_core_S_lower": "28497/50000",
+  "round4_core_S_lower_decimal": "0.56994",
+  "verified_inputs_sha256": {
+    "certificates/replay-plan.json": "d4cefcb0aadf8cea474c09a033af1230eeba456509def7ec13f4cf3df7ff212c",
+    "results/strip.json": "87ce086af341d4f2dcb8c70cff344ac6a9215d7d1ccf4b944fe1db5d37796e30",
+    "results/secant-directed.json": "a46afdde9ae00185ba1948ffa6f7713fc6992c9c4290bc3f4c4793ff8ad0f838",
+    "certificates/primal.json": "49fcf9d5f1b86b238eca0500052a5eb41a9e63b2cc037d54dcb7e9faf10bbe1e",
+    "certificates/polar-base.json": "88d324213c8736e5ad41a9c2aaf4c7c233bf865bc3d8a178aaae51473a149730",
+    "certificates/nearhalf-open.json": "83cb38e45a6e05f6e78e7e74a97a7f65e65e3bfb2d0dd2fa29a4fc61e0a720ff",
+    "results/gram.json": "0fec85915bd4fd252bb32b4cafee20c2cc396bfb71f1cf57ab85b3d52984ce0b",
+    "results/secant-adapted.json": "adc89639e02e8284fe27ed83df4344df9b61ac4321eb210819d16132de5edea3"
+  }
+}

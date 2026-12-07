@@ -1,0 +1,123 @@
+\section{An exclusion point identified by aggregate profit}
+
+Let $K\subset\mathbb R^n$ be a compact convex body, let $Y$ have an absolutely continuous probability law on $K$ of full support, and let $b+Y$ be the valuation vector. Products range over $\mathbb R^n$, costs are $|q|^2/2$, and the outside option is $(0,0)$. For a convex utility $v$ put $q=\nabla v$ and
+\[
+ L_b(v)=\mathbb E[(b+Y)\cdot q(Y)-|q(Y)|^2/2-v(Y)],\qquad
+ \Pi(b)=\sup_{v\ge0}L_b(v).
+\]
+Write $v_b$ for an optimizer normalized by $\min_K v_b=0$, $Z_b=\{v_b=0\}$, $q_b=\nabla v_b$, and $P(b)=\Pi(b)-|b|^2/2$. The conventions in this section allow translations in every direction. A constraint on admissible products requires a separate argument.
+
+The optimization may be performed with Lipschitz utilities. The pointwise margin bound and the resulting Lipschitz constant appear for the uniform problem in \cite[Lemma~A.1]{MRZ}; the menu argument below works for the present buyer law. To see why, put $R=\max_K|b+y|$. At a differentiability point a supporting contract has price $T=(b+y)\cdot q-v(y)$. Delete contracts with $T<|q|^2/2$, retain the free outside option, and take the closure of the retained supporting contracts. Each retained contract has $|q|\le2R$ and $0\le T\le2R^2$. The resulting compact menu has a $2R$-Lipschitz utility. Almost every buyer previously generating nonnegative margin retains her contract, and at points of differentiability of the new utility her allocation is the original one. All other buyers now generate nonnegative margin. Hence deletion weakly increases profit. For a maximizing sequence of such menus the induced utilities are uniformly bounded and Lipschitz. A uniformly convergent subsequence has gradients converging at almost every point of differentiability of the convex limit, so dominated convergence gives existence. Lowering an everywhere strictly positive utility by its minimum improves profit. Strict concavity in $q$ gives uniqueness of the optimal gradient almost everywhere for the buyer law. Under a strictly positive density this identifies the normalized utility everywhere by convexity and continuity. With merely full support one may use any maximizing Lipschitz representative below.
+
+\begin{theorem}[An identified exclusion point and a participation counterfactual]\label{thm:anchor}
+For each $b$, the vector $z_b=\mathbb E q_b-b$ belongs to $Z_b$ and equals $\nabla P(b)$. Define on $K$
+\[
+ G(z)=\sup_{w\ {\rm convex\ Lipschitz}}\{L_0(w)+w(z)\},
+\]
+and extend it by $+\infty$ outside $K$. Then $G$ is proper and lower semicontinuous, $G(z)-|z|^2/2$ is convex, and
+\[
+ P(b)=\min_{z\in K}\{G(z)+b\cdot z\},\qquad
+ G(z)=\sup_{b\in\mathbb R^n}\{P(b)-b\cdot z\}.
+\]
+The minimum has the unique solution $z_b$. Thus aggregate profit under all translations identifies the optimum attainable in the Lipschitz convex class when only the type $z$ is guaranteed participation: at $b=0$ this counterfactual has value $G(z)$, possibly infinite. Equivalently this is the supremum over all finite menus or their Lipschitz closures with compulsory participation for the other types. At shift $b$ the value of this relaxation is $|b|^2/2+b\cdot z+G(z)$.
+\end{theorem}
+
+\begin{proof}
+For $h\in\mathbb R^n$ test optimality against $v_b+t h\cdot y-\min_K(v_b+t h\cdot y)$. Compactness and continuity give the right derivative of the minimum as $\min_{Z_b}h\cdot y$ (take minimizers along $t\downarrow0$ and pass to a subsequence). Differentiating the profit inequality gives $h\cdot z_b\ge\min_{Z_b}h\cdot y$ for all $h$. Separation and convexity give $z_b\in Z_b$.
+
+The first-variation functional
+\[
+ \Lambda_b(\phi)=\mathbb E[(q_b-b-Y)\cdot\nabla\phi+\phi]
+\]
+is nonnegative on nonnegative convex tests by feasible addition. Scaling $v_b$ in both directions gives $\Lambda_b(v_b)=0$. It equals $\ell(z_b)$ on every affine $\ell$. Subtracting a supporting affine minorant of a Lipschitz convex $\phi$ at $z_b$ therefore gives $\Lambda_b(\phi)\ge\phi(z_b)$. At a boundary point take limits of interior supporting slopes, which are bounded by the Lipschitz constant. Expanding the quadratic,
+\[
+ L_b(\phi)+\phi(z_b)-L_b(v_b)
+ =-\Lambda_b(\phi-v_b)+\phi(z_b)-\tfrac12\mathbb E|\nabla\phi-q_b|^2\le0.
+\]
+This proves optimality with only pointwise participation at $z_b$. More generally adding $\phi(z)$ to profit is equivalent, by subtracting that constant from $\phi$, to imposing $\phi(z)=0$. Writing $\phi=w+b\cdot y$ gives $L_b(\phi)+\phi(z)=|b|^2/2+b\cdot z+L_0(w)+w(z)$. Every $z$ thus gives an upper bound on global-participation profit, with equality at $z_b$.
+
+The substitution $w=\psi+z\cdot y$ gives
+\[
+ G(z)-|z|^2/2=\sup_{\psi}\{L_0(\psi)+\psi(z)-z\cdot\mathbb E\nabla\psi\},
+\]
+a supremum of continuous convex functions on $K$. Properness follows from equality at any $z_b$ and the constant test. Strong convexity gives uniqueness of the minimizer, and Fenchel--Moreau gives the inverse formula. Piecewise affine convex approximations of a Lipschitz convex utility can be obtained from finite families of its supporting planes with uniformly bounded slopes. They converge uniformly and their gradients converge almost everywhere. This verifies the finite-menu interpretation.
+
+Pairing the variational inequalities for $b,c$ yields
+\[
+ \mathbb E|q_b-q_c|^2\le (b-c)\cdot\mathbb E(q_b-q_c).
+\]
+Testing the two optimizers in each other's objective sandwiches the profit increment between $(c-b)\cdot\mathbb E q_b$ and $(c-b)\cdot\mathbb E q_c$. This gives differentiability of $\Pi$ with gradient $\mathbb E q_b$. By the minimum representation $P$ is concave. The same variational inequality and Jensen imply
+\[
+ |z_b-z_c|^2\le -(b-c)\cdot(z_b-z_c).
+\]
+In particular its gradient is $1$-Lipschitz.
+\end{proof}
+
+\begin{corollary}[Identification of the type domain]\label{cor:domain}
+Suppose additionally that the density is bounded above and bounded below by a positive constant on $K$. Then
+$\operatorname{int}K\subset\{\nabla\Pi(b)-b:b\in\mathbb R^n\}\subset K$.
+Thus the closure of the observed exclusion points identifies the full domain under unrestricted vector translations.
+\end{corollary}
+
+\begin{proof}
+For $z\in\operatorname{int}K$ choose a ball $B\subset K$ centered at $z$. Jensen's inequality gives $w(z)\le |B|^{-1}\int_B w$. Subtract the unweighted mean of $w$ on $K$ from both averages. Cauchy--Schwarz, the Poincar\'e inequality on a bounded convex domain, and equivalence of the weighted and unweighted $L^2$ norms give $w(z)-\mathbb Ew\le C_z\|\nabla w\|_{L^2(\rho)}$. The quadratic penalty makes $G(z)$ finite. Every such $z$ has a subgradient of $G$. For $b$ equal to its negative, strong convexity gives $z=z_b$.
+\end{proof}
+
+Under observation of $b=te$ for a single vector $e$, the function $P(te)$ determines only the one-dimensional contracted value $\inf_{e\cdot z=s}G(z)$ if all $t\in\mathbb R$ are available. The infimum is closed convex as a function of $s$ by compactness of $K$ and lower semicontinuity. A restricted translation range gives only the conjugate information supported by that range. The identified point generally supplies less information than the entire exclusion region at a fixed market. A binding product constraint also matters: in dimension one with the sole feasible product $q=0$, $K=[0,1]$, and $b>0$, the formula $\mathbb E q-b=-b$ gives a point outside $K$.
+
+\section{Signed localization for general type densities}
+
+The differential weight below already occurs in the relaxed solution of Rochet and Chon\'e, Section~4.3.1, equation~(4.14) \cite{RC}. Their sign assertion is made in that relaxed analysis. Here the variational inequality enforces the full convex incentive constraint. The proof permits a signed localized measure and establishes a type-specific centroid identified from the translation response. It uses the martingale principle underlying Appendix~A of \cite{MRZ} and the classical theorem of Strassen \cite{Strassen}.
+
+\begin{theorem}[Mass and centroid of a full-dimensional exclusion set]\label{thm:weighted}
+In the model of Theorem~\ref{thm:anchor}, suppose the density $f$ is positive and $C^1$ on the closed body $K$ (an extension to a neighborhood suffices). Suppose $Z=Z_b$ has nonempty interior. Write $n_K$ for the almost-everywhere outer unit normal, $dS$ for boundary surface measure, and set
+\[
+ d\mu=\big((n+1)f+(b+y)\cdot\nabla f\big)\,dy
+       - f(b+y)\cdot n_K\,dS.
+\]
+Then
+\[
+ \mu(Z)=1,\qquad \int_Z y\,d\mu(y)=z_b,\qquad
+ \int_Z\phi\,d\mu\ge\phi(z_b)\quad(\phi\ \text{continuous convex}).
+\]
+All three claims allow a signed measure. In particular, for any translation direction $e$, the slope $D_e\Pi(b)$ equals $e\cdot b+\int_Z e\cdot y\,d\mu$. No independence, smooth free boundary, or prescribed form of exclusion is required.
+\end{theorem}
+
+\begin{proof}
+Use the Lipschitz optimizer above and write $q=\nabla v_b$. Its distributional Hessian is a positive semidefinite matrix measure locally in $\operatorname{int}K$, so its variation is bounded by a dimensional multiple of the trace measure $\Delta v_b$. The latter has finite total mass: test against Lipschitz cutoffs tending to one that drop to zero within an inner boundary layer of width $\epsilon$, with gradient $O(1/\epsilon)$. The layer has volume $O(\epsilon)$ in a bounded convex body. This gives a uniform bound from $\|q\|_\infty$ by integration by parts. Consequently $q\in BV(\operatorname{int}K)$ and has a boundary trace. The BV Gauss--Green formula represents $\Lambda_b$ by the finite signed measure
+\[
+ d\sigma=\big((n+1)f+(b+y-q)\cdot\nabla f\big)dy-f\,d\Delta v_b
+       +f(\operatorname{Tr}q-b-y)\cdot n_K\,dS.
+\]
+Here the boundary integral is over $\partial K$ and the Laplacian is inside $K$. In particular the positive part of $\sigma$ inside $K$ is absolutely continuous with respect to volume.
+
+Let $\eta=\sigma-\delta_{z_b}$. The proof of Theorem~\ref{thm:anchor} shows that $\eta$ annihilates affine functions, integrates convex Lipschitz functions nonnegatively, and integrates $v_b$ to zero. The same order holds for restrictions of continuous convex tests from $\mathbb R^n$ by local Lipschitzness. Strassen's convex-order theorem now gives a martingale coupling from $\eta^-$ to $\eta^+$, normalizing their equal masses if nonzero. Write its points as $(X,Y')$. The conditional Jensen gap for $v_b$ vanishes: $v_b(X)=\mathbb E[v_b(Y')\mid X]$. Thus a supporting plane at a source touches at almost every conditional endpoint. This statement also holds at boundary sources by the supporting-slope argument above.
+
+Describe the possible endpoints inside $Z$. Except on an $\eta^+$-null set, these are either in $\operatorname{int} Z$, or on $\partial K\cap Z$ at a regular boundary point of both convex bodies. Indeed the interior positive measure has a volume density, and the boundary positive measure has a surface density. The nonregular points on either convex boundary have zero $(n-1)$-dimensional Hausdorff measure. At a common regular point the outer normals agree by inclusion, hence $N_Z(Y')=N_K(Y')$, where $N$ denotes the outer normal cone. The two bodies have the same tangent halfspace there, giving relative volume density one for $Z$ in $K$. Since $q=0$ in $\operatorname{int} Z$ and $q$ is bounded, the BV trace of $q$ vanishes at almost every such point.
+
+A source in $Z$ sends only to $Z$ because $v_b\ge0$. Conversely, if a supporting plane $\ell$ touches at one of the described endpoints in $Z$, its slope belongs to $N_Z(Y')$ since $\ell\le v_b=0$ on $Z$. This slope is zero at an interior endpoint and lies in $N_K(Y')$ at a regular boundary endpoint. In both cases $\ell\le0$ throughout $K$. It cannot touch a source outside $Z$. The martingale therefore restricts to $Z$ on both sides, proving its mass and first-moment balances as well as convex order within $Z$.
+
+It remains to check that the displayed $\mu$ is the actual restriction of $\sigma$, including the interior free boundary. A source $x\in\partial Z\cap\operatorname{int}K$ would send only to $Z$ and, by the mean constraint, only to a supporting hyperplane of $Z$ through $x$. No admissible endpoint described above lies on that plane. An interior endpoint cannot be on a supporting plane. At a regular fixed-boundary endpoint the plane would support $K$, impossible since it contains $x\in\operatorname{int}K$. Thus $\eta^-$ has no mass on this free boundary, and $\eta^+$ has none there by volume absolute continuity. On this set $\sigma=\delta_{z_b}$ by the first assertion, while $\sigma=-f\,\Delta v_b\le0$ by its explicit formula. Both restrictions vanish. In $\operatorname{int}Z$ the gradient and Hessian vanish, and the physical-boundary trace on $Z$ was checked above. This gives $\sigma|_Z=\mu|_Z$. Restricting the martingale identities previously obtained proves the theorem. Jensen on the restricted coupling works for every continuous convex test on $K$.
+\end{proof}
+
+\paragraph{What a failure of the assumptions looks like.}
+For the uniform interval $K=[0,1]$ with translation $b>1$, the optimizer is $q(y)=b+2y-1$, $v(y)=(b-1)y+y^2$. Here $Z=\{0\}$, the minimum buyer receives strictly positive quality, and $\mu(Z)=b$ although $z_b=0$. To verify optimality when products are unrestricted, observe that on the left of any minimizer negative qualities give nonpositive profit since valuations are positive. Replacing utility there by zero preserves convexity and weakly improves profit. For the remaining nondecreasing utility $v(y)=\int_0^y q$, Fubini gives the pointwise profit objective $(b+2y-1)q-q^2/2$, with the stated maximizer. This example distinguishes binding participation from a zero product.
+
+Even with a positive-length excluded interval the localized density can change sign. On $[0,1]$, take $b=0$ and
+\[
+ f(y)=1-\tfrac1{10}\psi(200(y-1/4)),\qquad
+ \psi(t)= t\exp\big(1-1/(1-t^2)\big)\quad(|t|<1),
+\]
+with $\psi=0$ elsewhere. This smooth density is normalized by oddness and takes values in $[0.9,1.1]$. At $y=1/4$, $2f+yf'=-3$. With distribution function $F$, the same Fubini argument gives the pointwise virtual valuation $y-(1-F)/f$ for $q\ge0$. Outside the bump it equals $2y-1$. On the bump $y\le0.255$ and $F\le1.1(0.255)$, giving a negative virtual valuation. Its nonnegative part is the feasible nondecreasing allocation $(2y-1)_+$. Hence $Z=[0,1/2]$ and the signed density is strictly negative on an open subset of the actual exclusion interval.
+
+\paragraph{Stability for signed weights.}
+On any known measurable container $U\supset Z$, restrict $\mu$ to $U$. Let $\nu=|\mu|$, let $N$ be a negative Hahn set, and put $s=e\cdot y$. For $A\subset U$ the involution $B(A)=A\mathbin{\triangle}N$ gives
+\[
+ \mu(A)=\nu(B(A))-\nu(N),\qquad
+ \int_A s\,d\mu=\int_{B(A)}s\,d\nu-\int_N s\,d\nu.
+\]
+Choose a lower level set $H$ of $s$ with $\nu(H)=1+\nu(N)$, splitting threshold ties at $s=t$ when necessary. Such a threshold exists from $\mu(Z)=1$; if an atom cannot be split as a set, use a fractional tie selector or take the product with an independent uniform tie-breaking coordinate. With $A_*=H\mathbin{\triangle}N$, subtraction of the common mass at level $t$ gives the exact identity
+\[
+ e\cdot z_b-\int_{A_*}s\,d\mu=\int_{Z\mathbin{\triangle}A_*}|s-t|\,d\nu.
+\]
+Whenever $s_\#\nu$ has density bounded by $M$, the right side is at least $\nu(Z\mathbin{\triangle}A_*)^2/(4M)$. Indeed after the involution each side exchanges half that mass, and at most $Mh$ of either side lies within $h$ of $t$; integration over $h$ gives the bound. With threshold atoms the identity prices only off-level disagreements. For a positive measure this specializes to ordinary lower-cap rearrangement. In the signed case the extremizer includes negative-weight points above the threshold and need not be a feasible convex exclusion region. Geometric equality here has no automatic implication for paid bunching.

@@ -1,0 +1,5 @@
+rc5 raw-byte alignment:  11  files
+direct-hinges.json norm_upper 1.3924550412081752e-06
+exact centered hinge norm^2 1.3924559444189019e-06
+half overstatement 4.5160536343249113e-13
+no evidence lineage: this error belongs to the opposite Stage 8 endpoint pipeline; neither recovery checker consumes this file

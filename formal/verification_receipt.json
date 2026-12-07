@@ -1,0 +1,1869 @@
+{
+  "compile_steps": [
+    {
+      "elapsed_s": 8.582,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4_4/Defs.lean",
+      "module": "F06FormalEconLab.Ch4_4.Defs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 12.48,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6_4/OpenEdgeDefs.lean",
+      "module": "F06FormalEconLab.Ch6_4.OpenEdgeDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 15.1,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6_4/Pushforward.lean",
+      "module": "F06FormalEconLab.Ch6_4.Pushforward",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 15.575,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Foundations/M1ThresholdAndWelfare.lean",
+      "module": "F06FormalEconLab.Foundations.M1ThresholdAndWelfare",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 11.021,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4_4/FourfoldTransfer.lean",
+      "module": "F06FormalEconLab.Ch4_4.FourfoldTransfer",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 13.502,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4_4/Reflection.lean",
+      "module": "F06FormalEconLab.Ch4_4.Reflection",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 19.385,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6_4/Ch64MainDefs.lean",
+      "module": "F06FormalEconLab.Ch6_4.Ch64MainDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 20.938,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6_4/OpenEdgeFlux.lean",
+      "module": "F06FormalEconLab.Ch6_4.OpenEdgeFlux",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 17.52,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/ThresholdDefs.lean",
+      "module": "F06FormalEconLab.Ch2.ThresholdDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 17.983,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4_4/LocalC11Defs.lean",
+      "module": "F06FormalEconLab.Ch4_4.LocalC11Defs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 23.836,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6_4/Ch64Main.lean",
+      "module": "F06FormalEconLab.Ch6_4.Ch64Main",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 24.445,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/ThresholdMain.lean",
+      "module": "F06FormalEconLab.Ch2.ThresholdMain",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 19.263,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4_4/LocalC11Core.lean",
+      "module": "F06FormalEconLab.Ch4_4.LocalC11Core",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 9.152,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/VariationalDefs.lean",
+      "module": "F06FormalEconLab.Ch2.VariationalDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 14.329,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch3/ProjectionCertDefs.lean",
+      "module": "F06FormalEconLab.Ch3.ProjectionCertDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 19.807,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4/NortheastDiskDefs.lean",
+      "module": "F06FormalEconLab.Ch4.NortheastDiskDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 22.401,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/ContinuationMinimality.lean",
+      "module": "F06FormalEconLab.Ch2.ContinuationMinimality",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 35.846,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch3/ProjectionCertCore.lean",
+      "module": "F06FormalEconLab.Ch3.ProjectionCertCore",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 54.953,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch4/NortheastDiskCore.lean",
+      "module": "F06FormalEconLab.Ch4.NortheastDiskCore",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 22.641,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/MRZCoreDefs.lean",
+      "module": "F06FormalEconLab.Ch2.MRZCoreDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 25.624,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/MRZCoreClosure.lean",
+      "module": "F06FormalEconLab.Ch2.MRZCoreClosure",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 8.935,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/RochetChoneVariational.lean",
+      "module": "F06FormalEconLab.Ch2.RochetChoneVariational",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 20.522,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch2/VariationalGrounding.lean",
+      "module": "F06FormalEconLab.Ch2.VariationalGrounding",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 16.143,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Bridges/Ch2ToCh64BridgeDefs.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2ToCh64BridgeDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 13.692,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6/MarginalProfitDefs.lean",
+      "module": "F06FormalEconLab.Ch6.MarginalProfitDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 26.278,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Bridges/Ch2ToCh64Bridge.lean",
+      "module": "F06FormalEconLab.Bridges.Ch2ToCh64Bridge",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 31.333,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch6/MarginalProfitCore.lean",
+      "module": "F06FormalEconLab.Ch6.MarginalProfitCore",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 17.162,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch7/WelfarePhaseTransitionDefs.lean",
+      "module": "F06FormalEconLab.Ch7.WelfarePhaseTransitionDefs",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 68.183,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch7/WelfarePhaseTransitionCore.lean",
+      "module": "F06FormalEconLab.Ch7.WelfarePhaseTransitionCore",
+      "timed_out": false
+    },
+    {
+      "elapsed_s": 24.541,
+      "exit_code": 0,
+      "file": "F06FormalEconLab/Ch3_6/Stage8BracketDemo.lean",
+      "module": "F06FormalEconLab.Ch3_6.Stage8BracketDemo",
+      "timed_out": false
+    }
+  ],
+  "declared_external_axioms": [],
+  "declared_external_used": [],
+  "elapsed_s": 670.741,
+  "model_calls": 0,
+  "module_order": [
+    "F06FormalEconLab.Ch4_4.Defs",
+    "F06FormalEconLab.Ch6_4.OpenEdgeDefs",
+    "F06FormalEconLab.Ch6_4.Pushforward",
+    "F06FormalEconLab.Foundations.M1ThresholdAndWelfare",
+    "F06FormalEconLab.Ch4_4.FourfoldTransfer",
+    "F06FormalEconLab.Ch4_4.Reflection",
+    "F06FormalEconLab.Ch6_4.Ch64MainDefs",
+    "F06FormalEconLab.Ch6_4.OpenEdgeFlux",
+    "F06FormalEconLab.Ch2.ThresholdDefs",
+    "F06FormalEconLab.Ch4_4.LocalC11Defs",
+    "F06FormalEconLab.Ch6_4.Ch64Main",
+    "F06FormalEconLab.Ch2.ThresholdMain",
+    "F06FormalEconLab.Ch4_4.LocalC11Core",
+    "F06FormalEconLab.Ch2.VariationalDefs",
+    "F06FormalEconLab.Ch3.ProjectionCertDefs",
+    "F06FormalEconLab.Ch4.NortheastDiskDefs",
+    "F06FormalEconLab.Ch2.ContinuationMinimality",
+    "F06FormalEconLab.Ch3.ProjectionCertCore",
+    "F06FormalEconLab.Ch4.NortheastDiskCore",
+    "F06FormalEconLab.Ch2.MRZCoreDefs",
+    "F06FormalEconLab.Ch2.MRZCoreClosure",
+    "F06FormalEconLab.Ch2.RochetChoneVariational",
+    "F06FormalEconLab.Ch2.VariationalGrounding",
+    "F06FormalEconLab.Bridges.Ch2ToCh64BridgeDefs",
+    "F06FormalEconLab.Ch6.MarginalProfitDefs",
+    "F06FormalEconLab.Bridges.Ch2ToCh64Bridge",
+    "F06FormalEconLab.Ch6.MarginalProfitCore",
+    "F06FormalEconLab.Ch7.WelfarePhaseTransitionDefs",
+    "F06FormalEconLab.Ch7.WelfarePhaseTransitionCore",
+    "F06FormalEconLab.Ch3_6.Stage8BracketDemo"
+  ],
+  "network_requests": 0,
+  "passed": true,
+  "result_code": "LEAN_VERIFIED_PASSED",
+  "schema_version": "econlab-formal-project-verifier-1.0",
+  "scientific_acceptance": "NOT_GRANTED",
+  "source_bundle_sha256": "76f600ef6238d6ce67a291017bfd951cd33f08c4a5187fffd4c2ddfaa8106c7c",
+  "source_sha256_map": {
+    "F06FormalEconLab/Bridges/Ch2ToCh64Bridge.lean": "13469656d10ec7977ba191be2d46e3a762eadad4cd9db20285ac0a453f05ed31",
+    "F06FormalEconLab/Bridges/Ch2ToCh64BridgeDefs.lean": "f6b88e91ede9a9d9e57d79036a714099996fc8a947bb6ec23d9c9889bf93d053",
+    "F06FormalEconLab/Ch2/ContinuationMinimality.lean": "152437a4f3dddabf041d9500c057c702402d2dd7dceffb74c9342ac7acc30a71",
+    "F06FormalEconLab/Ch2/MRZCoreClosure.lean": "83da6a9a9fb0872b9bd34f45ebdcd8fa0b82a3a912714f80b3e59abfdb8463a5",
+    "F06FormalEconLab/Ch2/MRZCoreDefs.lean": "b78fffbaa4ece19d40f5b78ac966fee62ee1b8d3aaf08d62afb09f7d18ffea1f",
+    "F06FormalEconLab/Ch2/RochetChoneVariational.lean": "83165178696f4baff97631537eb6f40b2454e5831d0129fea453b41922f4a03b",
+    "F06FormalEconLab/Ch2/ThresholdDefs.lean": "0854061fa7b034574d5672940af5565a5e7202fa953366205f0904105667b3b3",
+    "F06FormalEconLab/Ch2/ThresholdMain.lean": "e3c58d9bd6776b183f9eaeb8b730102a1c4ce971639b99efe8ae8044fbcd1c97",
+    "F06FormalEconLab/Ch2/VariationalDefs.lean": "b731a81e0d582279aa5fa75d10d6af67bc1b13fb85c1386dc5b3f64ff00985be",
+    "F06FormalEconLab/Ch2/VariationalGrounding.lean": "c44e6b3803141ed5c88f5b734886818550ee6fd4cc6770fa868cc9b89f469ede",
+    "F06FormalEconLab/Ch3/ProjectionCertCore.lean": "164a1e2d605d11721b24ffa9c791aff52354519b4ed56867c32de643f0ee7bd0",
+    "F06FormalEconLab/Ch3/ProjectionCertDefs.lean": "9f2318e762e0d0ada55721fb4f5502bbf5253ce62ae65e0e58c7655d5b06cb5d",
+    "F06FormalEconLab/Ch3_6/Stage8BracketDemo.lean": "8068957dd05ce702423fedab0d3fdc77b697d2e91988e8c4197b22e68ada377b",
+    "F06FormalEconLab/Ch4/NortheastDiskCore.lean": "207d3df21239238b84ad7ec30329aae683a258e51588ae07b4445805725ac99d",
+    "F06FormalEconLab/Ch4/NortheastDiskDefs.lean": "f33b4f2cf457aa677fc6823125c4b2a4914a179d3386c0e317064e77525d2837",
+    "F06FormalEconLab/Ch4_4/Defs.lean": "adadcc385d78469ee95077575d9eb0bc46b2f90c898add1113b5bd43730b6c66",
+    "F06FormalEconLab/Ch4_4/FourfoldTransfer.lean": "ce9ef44bbd852f34e17f5afc1acbd0a259141adf327fdba0c2e032ac407d8f2c",
+    "F06FormalEconLab/Ch4_4/LocalC11Core.lean": "41260be810474f0f30c65bdd143c299122701151cf009a9cb71d857b7adf7fb8",
+    "F06FormalEconLab/Ch4_4/LocalC11Defs.lean": "c0e822351b245f8b02e2a8ccbf8f1ed22741a0881c809f0c152ca8b005eb0832",
+    "F06FormalEconLab/Ch4_4/Reflection.lean": "45bbaf2099e4ac96e3268acedf19c213cf6fcd78c275734a6f4fc330d9e49052",
+    "F06FormalEconLab/Ch6/MarginalProfitCore.lean": "bf259986a90cdaced7a737aeab8ae42b6fa93aed6d188048cddbc400ffa92f4c",
+    "F06FormalEconLab/Ch6/MarginalProfitDefs.lean": "8ddef207964a77d80e5dcf888307ea1fe066c6e7ba006b7b19efd8bbbe1270df",
+    "F06FormalEconLab/Ch6_4/Ch64Main.lean": "c20782ebd502b1da1cdb0b8c5d18c05766fc1fd02eadaaa23ee8981f39717efb",
+    "F06FormalEconLab/Ch6_4/Ch64MainDefs.lean": "e919f5fae2e219c244160a820b0cf0ef322efe273901fb100cf4ad6174f44df8",
+    "F06FormalEconLab/Ch6_4/OpenEdgeDefs.lean": "1485eaf13598047557c2ebfefc8ab78d74ae5d96eb4a2c6acf441e9e0cac36be",
+    "F06FormalEconLab/Ch6_4/OpenEdgeFlux.lean": "adf8c572c9230921d65c6350d29a0e378462e6cba5ad4749ad1067edbc5b1653",
+    "F06FormalEconLab/Ch6_4/Pushforward.lean": "878514deddc28036c34cd43d8c352a3fe0eaaede7258433c0f76f2537814a296",
+    "F06FormalEconLab/Ch7/WelfarePhaseTransitionCore.lean": "0938772cd3f67b1655c635d02dd9b2f4cfb60962688feb2715071d3c3deaed21",
+    "F06FormalEconLab/Ch7/WelfarePhaseTransitionDefs.lean": "1b8259964a31cd011cd216c82c1f5c307059a5d2dadc69e15b561d311d285116",
+    "F06FormalEconLab/Foundations/M1ThresholdAndWelfare.lean": "7acdb6e55789bc44cd28935f99f1d13f0d3363c270ad8b454b23c5c5ad1d5512"
+  },
+  "statement_freeze_verified": false,
+  "stderr_bytes": 1691,
+  "stderr_log": "<redacted_local_log>",
+  "stderr_sha256": "70c8586b373db2ff28628a4792c7f2429ad95bea79bd1b1bcf631461d51540e6",
+  "stdout_bytes": 110034,
+  "stdout_log": "<redacted_local_log>",
+  "stdout_sha256": "e0cba9550cfeae939ec951ee841d4a5731fdedf1cea6a4bdc0a74a345a2196c1",
+  "theorem_count": 120,
+  "theorems": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.zeroPushforward_of_fiberConstantDensity {X : Type u_1} {P : Type u_2}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.zeroPushforward_of_fiberConstantDensity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.zeroUtility_of_zeroAllocation {\u03a9bar : Set (\u211d \u00d7 \u211d)} {u : \u211d \u00d7 \u211d \u2192 \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.zeroUtility_of_zeroAllocation",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.edgeFlux_constant_on_fiber {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d} {n x y : \u211d \u00d7 \u211d} (hSameFiber : F x = F y)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.edgeFlux_constant_on_fiber",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_sufficient_bound_a_ge_9 (a : \u211d) (ha : 9 \u2264 a) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_sufficient_bound_a_ge_9",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_exclusion_boundary_identity (a L : \u211d) (ha : 0 \u2264 a) (hL : 0 < L)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_exclusion_boundary_identity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_exclusion_boundary_strict_antitone (a\u2081 a\u2082 L\u2081 L\u2082 : \u211d) (ha\u2081 : 0 \u2264 a\u2081) (ha : a\u2081 < a\u2082)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_exclusion_boundary_strict_antitone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_diagonal_hessian_trace_and_det_bound (\u03b1 \u03b2 : \u211d) (htrace : 2 * \u03b1 = 3)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_diagonal_hessian_trace_and_det_bound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_threshold_map_strict_antitone (s\u2081 s\u2082 : \u211d) (hs\u2081 : 0 < s\u2081) (hs : s\u2081 < s\u2082)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_threshold_map_strict_antitone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_pointwise_pos_part_ineq (X Y : \u211d) (hX : 0 \u2264 X) (hY : 0 < Y) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_pointwise_pos_part_ineq",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Foundations.f06_post_onset_welfare_and_lower_cert (a \u03b6 : \u211d) (ha : 1 \u2264 a) (h\u03b6 : 0 < \u03b6)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Foundations.f06_post_onset_welfare_and_lower_cert",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.pullback_convexOn_openQuadrant {V : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.pullback_convexOn_openQuadrant",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.pullback_aboveObstacle {V : \u211d \u00d7 \u211d \u2192 \u211d} {A : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.pullback_aboveObstacle",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.reflectedMinimizer {U W : \u211d \u00d7 \u211d \u2192 \u211d} (QuadrantFeasible FullDomainFeasible : (\u211d \u00d7 \u211d \u2192 \u211d) \u2192 Prop)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.reflectedMinimizer",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.evenReflect_convex {U : \u211d \u00d7 \u211d \u2192 \u211d} (hUconv : ConvexOn \u211d F06FormalEconLab.Ch4_4.quadrant U)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.evenReflect_convex",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.evenReflect_aboveObstacle {U : \u211d \u00d7 \u211d \u2192 \u211d} {A : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.evenReflect_aboveObstacle",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.evenReflect_neg_fst (U : \u211d \u00d7 \u211d \u2192 \u211d) (x : \u211d \u00d7 \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.evenReflect_neg_fst",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.evenReflect_neg_snd (U : \u211d \u00d7 \u211d \u2192 \u211d) (x : \u211d \u00d7 \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.evenReflect_neg_snd",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.reflection_grad_dist_sq (\u03b5\u2081 \u03b5\u2082 g\u2081 g\u2082 t\u2081 t\u2082 : \u211d) (h1 : \u03b5\u2081 ^ 2 = 1) (h2 : \u03b5\u2082 ^ 2 = 1) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.reflection_grad_dist_sq",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.fourfold_energy_transfer (E_U E_W E_V E_pp E_pm E_mp E_mm : \u211d) (hW : E_W = 4 * E_U)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.fourfold_energy_transfer",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.Ioo_eq_iUnion_Icc_inv (a : \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.Ioo_eq_iUnion_Icc_inv",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.measurableSet_image_openEdge {a : \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.measurableSet_image_openEdge",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.measurable_singleEdgeFluxFactor {a : \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.measurable_singleEdgeFluxFactor",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.singleEdgeFluxFactor_eq_on_paidOpenEdge {a : \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.singleEdgeFluxFactor_eq_on_paidOpenEdge",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.boundaryFlux_ae_zero_of_noTwoEdgeOverlap {a : \u211d} (\u03bc : MeasureTheory.Measure (\u211d \u00d7 \u211d))",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.boundaryFlux_ae_zero_of_noTwoEdgeOverlap",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.westEdge_contradiction_of_ae_zeroFlux {a c : \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d} (ha : 0 < a) (hc0 : 0 < c)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.westEdge_contradiction_of_ae_zeroFlux",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.zeroSet_interior_pos_of_squareSymmetry {a : \u211d} {Z : Set (\u211d \u00d7 \u211d)}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.zeroSet_interior_pos_of_squareSymmetry",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.zeroGradient_on_zeroSet_of_continuousOn {a : \u211d} {Z : Set (\u211d \u00d7 \u211d)} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.zeroGradient_on_zeroSet_of_continuousOn",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.lowerLeftTriangle_subset_of_westEdge {a : \u211d} {Z : Set (\u211d \u00d7 \u211d)} (hConv : Convex \u211d Z)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.lowerLeftTriangle_subset_of_westEdge",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.half_le_volume_lowerLeftTriangle (a : \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.half_le_volume_lowerLeftTriangle",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.westClosedEdge_not_subset_of_area_le_one_third {a : \u211d} {Z : Set (\u211d \u00d7 \u211d)} (hConv : Convex \u211d Z)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.westClosedEdge_not_subset_of_area_le_one_third",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.westIntercept_mem_Ioo_and_zeroBelow {a : \u211d} {u : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.westIntercept_mem_Ioo_and_zeroBelow",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.positiveAreaOneEndedBunching {a : \u211d} (ha : 0 < a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.positiveAreaOneEndedBunching",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6_4.zeroAllocation_iff_zeroUtility_on_closedSquare {a : \u211d} {u : \u211d \u00d7 \u211d \u2192 \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6_4.zeroAllocation_iff_zeroUtility_on_closedSquare",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.no_supporting_face_crosses_paid_chord {v : \u211d \u00d7 \u211d \u2192 \u211d} {c\u2080 : \u211d} {p n : \u211d \u00d7 \u211d} {\u03b1 : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.no_supporting_face_crosses_paid_chord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.paidSWChordAt_implies_paidTwoEndedChord {v : \u211d \u00d7 \u211d \u2192 \u211d} {S : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.paidSWChordAt_implies_paidTwoEndedChord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.exclCutoff_spec_and_kappa_inv {a : \u211d} (ha : 0 \u2264 a) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.exclCutoff_spec_and_kappa_inv",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.innerProfile_hasDerivAt_and_convex {b : \u211d} (hb : 0 \u2264 b) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.innerProfile_hasDerivAt_and_convex",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.continuationProfile_convex_nonneg_and_zeroSet {a b S : \u211d} {v_a : \u211d \u00d7 \u211d \u2192 \u211d} (ha : 0 \u2264 a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.continuationProfile_convex_nonneg_and_zeroSet",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.lowerBarrierB_pos_on_Icc :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.lowerBarrierB_pos_on_Icc",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.paidChordParams_eq_iUnion_Ioi_kappa (M : F06FormalEconLab.Ch2.Ch2VariationalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.paidChordParams_eq_iUnion_Ioi_kappa",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.unique_critical_threshold (M : F06FormalEconLab.Ch2.Ch2VariationalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.unique_critical_threshold",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.maximal_chord_attained_above_threshold (M : F06FormalEconLab.Ch2.Ch2VariationalModel) {A : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.maximal_chord_attained_above_threshold",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.critical_zeroSet_eq_swTriangle (M : F06FormalEconLab.Ch2.Ch2VariationalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.critical_zeroSet_eq_swTriangle",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.integral_mul_sq_le_mul_sq {g h : \u211d \u2192 \u211d} {a b : \u211d} (hab : a \u2264 b)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.integral_mul_sq_le_mul_sq",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.horizontal_slice_energy_lower_bound {g g' : \u211d \u2192 \u211d} {h r x\u2080 : \u211d} (hh : 0 < h) (hr : 0 < r)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.horizontal_slice_energy_lower_bound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.affineLift_convex_obstacle_and_support_bounds {D : Set (\u211d \u00d7 \u211d)} {W \u03c8 : \u211d \u00d7 \u211d \u2192 \u211d} {p q : \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.affineLift_convex_obstacle_and_support_bounds",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound {h r d M sVol perimE E : \u211d} (hh : 0 < h) (hr : 0 < r)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.affineLift_quadratic_error_bound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.quadraticSupport_implies_hasFDerivAt {D : Set (\u211d \u00d7 \u211d)} {W : \u211d \u00d7 \u211d \u2192 \u211d} {C \u03b4 : \u211d} {x p : \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.quadraticSupport_implies_hasFDerivAt",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.quadraticSupport_implies_grad_lipschitz {D K : Set (\u211d \u00d7 \u211d)} {W : \u211d \u00d7 \u211d \u2192 \u211d} {p : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.quadraticSupport_implies_grad_lipschitz",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4_4.evenReflected_upper_boundary_normal_deriv {U v : \u211d \u00d7 \u211d \u2192 \u211d} {A t\u2081 t\u2082 : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4_4.evenReflected_upper_boundary_normal_deriv",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.chord_hermite_hadamard_nonneg {\u03c6 : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.chord_hermite_hadamard_nonneg",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.chord_hermite_hadamard_eq_zero_of_coordSum (f : \u211d \u2192 \u211d) {s : \u211d} (hs : s \u2260 0) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.chord_hermite_hadamard_eq_zero_of_coordSum",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.innerFirstVariation_nonneg_and_zero_on_profile {b S : \u211d} (hb : 0 \u2264 b)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.innerFirstVariation_nonneg_and_zero_on_profile",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.slope_formula_and_cutoff_bounds_of_cutBalance {a S h p : \u211d} (hS0 : 0 < S) (hp0 : 0 < p)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.slope_formula_and_cutoff_bounds_of_cutBalance",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.corner_triangle_quadratic_exclusion (a : \u211d) (c : \u211d \u00d7 \u211d) {x y : \u211d \u00d7 \u211d} (hxy : x \u2260 y) {v : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.corner_triangle_quadratic_exclusion",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.continuationProfile_continuousOn {a b S : \u211d} {v_a : \u211d \u00d7 \u211d \u2192 \u211d} (hS0 : 0 < S)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.continuationProfile_continuousOn",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.inner_triangle_uniqueness_of_variational_split (M : F06FormalEconLab.Ch2.Ch2PrimitiveModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.inner_triangle_uniqueness_of_variational_split",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.exact_continuation_minimality (M : F06FormalEconLab.Ch2.Ch2PrimitiveModel) {a b S : \u211d} (ha : 0 < a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.exact_continuation_minimality",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.unique_critical_threshold_of_primitive (M : F06FormalEconLab.Ch2.Ch2PrimitiveModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.unique_critical_threshold_of_primitive",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.ch3FieldF_properties_and_cutFlux :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.ch3FieldF_properties_and_cutFlux",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.coneProjection_orthogonality_and_moreau_gap {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.coneProjection_orthogonality_and_moreau_gap",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.pairedCert_exact_identity_and_soundness {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.pairedCert_exact_identity_and_soundness",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.pairedCert_fixed_primal_obstruction {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.pairedCert_fixed_primal_obstruction",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.boundaryEnergy_orthogonal_cert_soundness {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.boundaryEnergy_orthogonal_cert_soundness",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.secant_mean_and_debit_lower_bound {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.secant_mean_and_debit_lower_bound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.barycentric_bubble_poisson_debit (v\u2080 v\u2081 v\u2082 : \u211d \u00d7 \u211d) (div_m curl_m : \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.barycentric_bubble_poisson_debit",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.ch3_diagonal_B_unique_maximizer {r SStar : \u211d} {U : \u211d \u00d7 \u211d \u2192 \u211d} {G G' G'' : \u211d \u2192 \u211d} (hr : 0 < r)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.ch3_diagonal_B_unique_maximizer",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.ch3_point_value_lower_and_upper_tests {r SStar : \u211d} (hr : 0 < r) (hrS : r < SStar) (hS : SStar < 2)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.ch3_point_value_lower_and_upper_tests",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3.ch3_bracket_transfer_to_aStar_and_cutTraceMoment_nonneg :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3.ch3_bracket_transfer_to_aStar_and_cutTraceMoment_nonneg",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.openProductSquare_boundary_flux_neg_and_interior_contact {a : \u211d} {p : \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.openProductSquare_boundary_flux_neg_and_interior_contact",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.hessian_det_bound_and_dual_monge_ampere {h\u2081\u2081 h\u2081\u2082 h\u2082\u2082 : \u211d} (hTr : h\u2081\u2081 + h\u2082\u2082 = 3)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.hessian_det_bound_and_dual_monge_ampere",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.no_paid_leaf_hits_upper_edges_or_ne_corner {a : \u211d} {p : \u211d \u00d7 \u211d} (hp\u20810 : 0 \u2264 p.1)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.no_paid_leaf_hits_upper_edges_or_ne_corner",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.ne_vertex_uniform_gradient_limit {U : \u211d \u00d7 \u211d \u2192 \u211d} (hZero : U (0, 0) = 0)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.ne_vertex_uniform_gradient_limit",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.traceless_hessian_schwarz_lemma_and_eigenvalue_bound :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.traceless_hessian_schwarz_lemma_and_eigenvalue_bound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.ne_quarter_disk_continuation_radius_ge_half :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.ne_quarter_disk_continuation_radius_ge_half",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.ne_quarter_disk_diagonal_eigenvalue_integral :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.ne_quarter_disk_diagonal_eigenvalue_integral",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch4.ch4_onset_upper_bound_from_ne_disk {S aStar : \u211d} {g' g'' : \u211d \u2192 \u211d} (hS0 : 0 < S)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch4.ch4_onset_upper_bound_from_ne_disk",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.paid_chord_contact_eq_segment_and_line_inter {v : \u211d \u00d7 \u211d \u2192 \u211d} {c\u2080 : \u211d} {p x\u2080 d w b\u2081 b\u2082 : \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.paid_chord_contact_eq_segment_and_line_inter",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.symmetric_diag_fderiv_and_supporting_slope {v : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.symmetric_diag_fderiv_and_supporting_slope",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.corner_triangle_exclusion_of_split (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) {a : \u211d} (ha : 0 < a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.corner_triangle_exclusion_of_split",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.paidTwoEndedChord_classified_as_swChord (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) {a c\u2080 : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.paidTwoEndedChord_classified_as_swChord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.smallBarrierH_convex_deriv_and_flux {a : \u211d} (ha0 : 0 \u2264 a) (ha2 : a \u2264 2) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.smallBarrierH_convex_deriv_and_flux",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.small_parameter_lower_barrier_of_chord (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) {a : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.small_parameter_lower_barrier_of_chord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.nePerturb_convex_deriv_and_flux {a h p \u03b5 : \u211d} (h\u03b50 : 0 < \u03b5) (h\u03b51 : \u03b5 \u2264 1)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.nePerturb_convex_deriv_and_flux",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.ne_corner_slope_ge_a_add_one (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) {a h p : \u211d} (ha : 0 < a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.ne_corner_slope_ge_a_add_one",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.large_parameter_has_paid_chord (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) {a : \u211d} (ha : 2 \u2264 a) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.large_parameter_has_paid_chord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.unique_critical_threshold_of_mrz_core (M : F06FormalEconLab.Ch2.Ch2MRZCoreModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.unique_critical_threshold_of_mrz_core",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.rcEnergyOn_bregman_identities {D : Set (\u211d \u00d7 \u211d)} {a : \u211d} {u \u03c6 : \u211d \u00d7 \u211d \u2192 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.rcEnergyOn_bregman_identities",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.volume_swChord_zero_and_triangle_area {S : \u211d} (hS0 : 0 < S) (hS1 : S < 1) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.volume_swChord_zero_and_triangle_area",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.innerProfile_pde_and_cutFlux_invariance {b s S : \u211d} (hb : 0 \u2264 b)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.innerProfile_pde_and_cutFlux_invariance",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.cornerQuadratic_pde_and_edge_flux (a : \u211d) (c : \u211d \u00d7 \u211d) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.cornerQuadratic_pde_and_edge_flux",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.swChord_cutMassBalance_and_slope_le_a (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a S h p : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.swChord_cutMassBalance_and_slope_le_a",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.derived_corner_variational_identity (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.derived_corner_variational_identity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.derived_inner_triangle_uniqueness_of_rochet_chone (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.derived_inner_triangle_uniqueness_of_rochet_chone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.derived_exact_continuation_minimality_of_rochet_chone (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.derived_exact_continuation_minimality_of_rochet_chone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.derived_small_barrier_and_ne_slope_of_rochet_chone (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.derived_small_barrier_and_ne_slope_of_rochet_chone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.derived_diagSecondDerivBound (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d} (ha : 0 < a)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.derived_diagSecondDerivBound",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch2.unique_critical_threshold_of_rochet_chone (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch2.unique_critical_threshold_of_rochet_chone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Bridges.sub_mem_unitClosedSquare {a : \u211d} {x : \u211d \u00d7 \u211d} (hx : x \u2208 F06FormalEconLab.Ch6_4.closedSquare a) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Bridges.sub_mem_unitClosedSquare",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Bridges.add_mem_closedSquare {a : \u211d} {y : \u211d \u00d7 \u211d} (hy : y \u2208 F06FormalEconLab.Ch2.unitClosedSquare) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Bridges.add_mem_closedSquare",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Bridges.collinear_of_convex_empty_interior {C : Set (\u211d \u00d7 \u211d)} (hConv : Convex \u211d C)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Bridges.collinear_of_convex_empty_interior",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Bridges.noPaidTwoEdgeOverlap_of_noPaidTwoEndedChord {a : \u211d} {v : \u211d \u00d7 \u211d \u2192 \u211d} {F : \u211d \u00d7 \u211d \u2192 \u211d \u00d7 \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Bridges.noPaidTwoEdgeOverlap_of_noPaidTwoEndedChord",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Bridges.positiveAreaOneEndedBunching_below_ch2_threshold (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Bridges.positiveAreaOneEndedBunching_below_ch2_threshold",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.rcProfit_eq_firstBest_sub_rochetChoneJ_and_max (M : F06FormalEconLab.Ch2.Ch2OriginalModel) (a : \u211d)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.rcProfit_eq_firstBest_sub_rochetChoneJ_and_max",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.ch6_zeroSet_disjoint_upperEdges_and_mu_mass_eq_one (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.ch6_zeroSet_disjoint_upperEdges_and_mu_mass_eq_one",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.ch6_l2_grad_lipschitz_and_profit_envelope_deriv (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.ch6_l2_grad_lipschitz_and_profit_envelope_deriv",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.ch6_triangle_mu_integrals_and_exact_marginal_profit_identity (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d} (ha : 0 < a) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.ch6_triangle_mu_integrals_and_exact_marginal_profit_identity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.ch6_quantitative_marginal_profit_stability (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.ch6_quantitative_marginal_profit_stability",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch6.ch6_onset_iff_triangular_zeroSet_and_marginal_profit_excess (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch6.ch6_onset_iff_triangular_zeroSet_and_marginal_profit_excess",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_welfare_decomposition_and_euler_profit_eq_cost (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_welfare_decomposition_and_euler_profit_eq_cost",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_supercritical_exact_continuation_and_universal_Z_generator (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_supercritical_exact_continuation_and_universal_Z_generator",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_supercritical_marginal_welfare_of_rochet_chone (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_supercritical_marginal_welfare_of_rochet_chone",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_supercritical_primitives_and_asymptotics (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_supercritical_primitives_and_asymptotics",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_band_birth_three_scaling_powers (M : F06FormalEconLab.Ch2.Ch2OriginalModel) :",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_band_birth_three_scaling_powers",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_seam_one_ended_bunching_positive_area (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_seam_one_ended_bunching_positive_area",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch7.ch7_exact_nonlinear_tariff_equal_quantity (M : F06FormalEconLab.Ch2.Ch2OriginalModel) {a : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch7.ch7_exact_nonlinear_tariff_equal_quantity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3_6.moreau_midpoint_ball_exact_radius_identity {E : Type u_1} [NormedAddCommGroup E]",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3_6.moreau_midpoint_ball_exact_radius_identity",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3_6.stage8_ch23_bracket_transfer_and_width {SStar aStar : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3_6.stage8_ch23_bracket_transfer_and_width",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3_6.stage8_enhanced_ch45_bracket_transfer_and_width {SStar aStar : \u211d}",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3_6.stage8_enhanced_ch45_bracket_transfer_and_width",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "check_statement": "F06FormalEconLab.Ch3_6.stage8_supercritical_and_subcritical_regime_demo (M : F06FormalEconLab.Ch2.Ch2OriginalModel)",
+      "external_axioms_used": [],
+      "name": "F06FormalEconLab.Ch3_6.stage8_supercritical_and_subcritical_regime_demo",
+      "nonstandard_axioms": [],
+      "status": "VERIFIED",
+      "theorem_matches": true
+    }
+  ],
+  "toolchain": {
+    "lean_bin": "<redacted_local_path>",
+    "mathlib_packages_root": "<redacted_local_path>",
+    "readonly_path_count": 8
+  },
+  "unconditional_verified": true,
+  "undeclared_axioms": [],
+  "verdict": "CERTIFIED_SOLVED",
+  "verification_status": "VERIFIED",
+  "verified_utc": "2026-12-06T15:28:57+00:00",
+  "workspace_dir": "<F06_ROOT>"
+}

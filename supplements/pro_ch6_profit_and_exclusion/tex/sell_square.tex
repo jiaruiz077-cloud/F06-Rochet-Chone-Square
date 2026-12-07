@@ -1,0 +1,93 @@
+\section{Profit, allocation distributions, and the seller's market}
+
+\subsection{The normalization in O'Brien's monotonicity formula}
+
+Let the base law $\mu$ be a probability, let $\tau$ be a unit vector, and use $r$ for the length of the translation. Write $\Pi_\tau(r)$ for optimal profit and $q_r(y)$ for the allocation to type $y+r\tau$. Set $m=\min_{\bar\Omega}\tau\cdot y$. In O'Brien \cite{OB}, Proposition 2.3 identifies the uniform limit of the rescaled utility as $\tau\cdot y-m$, and proves locally uniform convergence of its gradient to $\tau$. Theorem 3.1 fixes $0\in\partial\Omega$ with $-\tau$ in its outward normal cone, hence $m=0$. With this normalization the paper proves that $\Xi(r)=(\Pi_\tau(r)-r^2/2)/r$ decreases to zero, bounds deadweight loss by $r\Xi(r)$, and gives vanishing exclusion. Its assumptions are a bounded open convex domain and a Lipschitz density bounded below by a positive constant. Its extra log-concavity hypothesis is for a centered utility estimate.
+
+Two details of the preprint affect comparisons. Equation (5) omits the factor $1/2$ on the first-best quadratic term that is present on page 1 and used in Lemma 4.1. Throughout we use the economic profit $\frac12\int|y+r\tau|^2\,d\mu-\min\Phi_r$. Also, the statement of Theorem 1.1 omits the support normalization used in the proof of Theorem 3.1. For example, the feasible utility $u(y)=r(\tau\cdot y-m)$ has profit $r^2/2+rm$, so a zero limit of $(\Pi_\tau(r)-r^2/2)/r$ for $m>0$ is impossible. The appropriate remainder on an arbitrary base domain is
+\[
+ X(r)=\frac{\Pi_\tau(r)-r^2/2}{r}-m.
+\]
+For measures of mass $M$, the two deterministic profit terms are $Mr^2/2$ and $Mmr$.
+
+There is an elementary route to O'Brien's derivative formula. For any fixed translation vector $b$, write $\Pi(b)$ for profit and $q_b$ for the optimal allocation in base coordinates. Scaling the optimizer $u$ to $(1+h)u$ for $h$ of either sign gives
+\[
+ \int [(y+b)\cdot q_b-u]\,d\mu=\int |q_b|^2\,d\mu,
+ \qquad 2\Pi(b)=\int|q_b|^2\,d\mu.
+\]
+The translation envelope gives $\nabla_b\Pi(b)=\int q_b\,d\mu$. Consequently
+\begin{equation}
+ \operatorname{tr}\operatorname{Cov}_{\mu}(q_b)
+   =2\Pi(b)-|\nabla_b\Pi(b)|^2,\qquad
+ -2r^2 X'(r)=\int |q_r-r\tau|^2\,d\mu.
+ \label{eq:seller-variance}
+\end{equation}
+The second identity follows by differentiating $X$ and expanding the square. It holds independently of whether $m=0$. The first identity says that profit and its directional responses identify total allocation variance. In particular, for $2\Pi(b)>0$, Cauchy--Schwarz on the participating types gives the finite-parameter bound
+\[
+ \mu\{q_b=0\}\le 1-\frac{|\nabla_b\Pi(b)|^2}{2\Pi(b)}.
+\]
+The bound retains validity with the squared derivative in any one unit translation direction in the numerator. In the symmetric square only the diagonal response is needed for the full vector, by symmetry.
+
+\subsection{Sharp square constants and a transport limit}
+
+Return to the uniform square with $e=(1,1)$, coordinate shift $a$ and translation length $r=\sqrt{2}a$, so $\tau=e/\sqrt{2}$ and $m=0$. Denote the exclusion intercept by $h_a=2/(\sqrt{4a^2+6}+2a)$. In the triangular regime the excluded probability is
+\begin{equation}
+ p_0(a)=\frac{h_a^2}{2}
+       =\frac{1}{8a^2}+O(a^{-4})
+       =\frac{1}{4r^2}+O(r^{-4}).
+ \label{eq:seller-area}
+\end{equation}
+O'Brien, Remark 4.5, prints the same side length $h_a$ and the correct initial area $h_a^2/2$, but the next displayed algebra loses the factor $1/2$ and gives $1/(4a^2)$ using the coordinate $a$. Equation \eqref{eq:seller-area} differentiates the two conventions. The remark's square lower bound for $\Xi$ inferred from that coefficient should not be used with its printed constant.
+
+The next deductions use the supercritical continuation of F06 \cite[Chapters 2 and 7]{F06}. They do not use the numerical location of $a_*$. Chapter 7 gives, in coordinate units,
+\[
+ \Pi'(a)=2a+a h_a^2+h_a^3,\qquad
+ D'(a)=a h_a^2+h_a^3/3,\qquad
+ D(a)=\tfrac12\int |q_a(y)-(ae+y)|^2dy .
+\]
+Since $h_a=(2a)^{-1}+O(a^{-3})$, integration gives constants $c_\Pi,c_D$ with
+\[
+ \Pi(a)=a^2+\tfrac14\log a+c_\Pi+O(a^{-2}),\qquad
+ D(a)=\tfrac14\log a+c_D+O(a^{-2}).
+\]
+Thus in O'Brien's units $X(r)=(\log r)/(4r)+O(r^{-1})$. Formula \eqref{eq:seller-variance}, evaluated using the exact profit derivative, gives
+\[
+ \int |q_a-r\tau|^2dy=\tfrac12\log r+O(1).
+\]
+The squared dispersion of the centered allocations diverges even as $q_a/r$ converges to $\tau$ in $L^2$. The contribution from excluded types to $D$ tends to $1/8$ because it is the integral of $|ae+y|^2/2$ over $y_1+y_2\le h_a$. The logarithmic part of the welfare loss therefore arises among participants.
+
+Write $\nu_a$ for the law of $q_a$ and $\mu_a$ for the law of $ae+y$. Their quadratic Wasserstein distance is exactly
+\begin{equation}
+ W_2^2(\mu_a,\nu_a)= 2D(a).
+ \label{eq:seller-first-best}
+\end{equation}
+Indeed $x\mapsto q_a(x-ae)$ is a gradient of a convex function. For any coupling, the integral of the dot product of its coordinates is bounded by the sum of the integrals of this convex potential and its conjugate; equality holds for the gradient coupling. The marginal second moments are fixed, so this coupling minimizes squared distance. Thus even optimally rematching customers with the observed products has cost $2D(a)$ in this metric.
+
+\begin{proposition}[Optimal transport to the centered product limit]
+There exists a unique weak limit $\rho$ of the centered allocation law $\rho_a=\operatorname{Law}(q_a-ae)$ as $a\to\infty$. For $1\le p<2$ and $a\ge a_*$ one has
+\[
+ W_p^p(\rho,\rho_a)
+ = 2^{p/2}p\int_a^\infty (z-a)^{p-1}\frac{h_z^2}{2}\,dz
+ \;\sim\;\frac{2^{p/2}\Gamma(p+1)\Gamma(2-p)}{8}\,a^{p-2}.
+\]
+The limiting law has infinite $p$th moment for $p\ge2$, and every coupling with $\rho_a$ then has infinite $p$-transport cost.
+\end{proposition}
+\begin{proof}
+F06 Chapter 7 represents $q_a-ae$ as the Euclidean projection of a vector $Z$ onto $C_a=[-a,\infty)^2$. To recall the inputs, let $S$ be the seam at onset, $s=y_1+y_2$, and $f(s)=3s/4-1/(2s)$. On $0<s\le S$, $Z=f(s)e$; on $s>S$, $Z=q_{a_*}-a_*e$ is bounded with both coordinates at least $-a_*$. The inner cutoff $f(h_z)=-z$ gives, for $z>a_*$,
+\[
+ \Pr(Z_i<-z)=\Pr(Z_1=Z_2<-z)=h_z^2/2.
+\]
+The upper tail is bounded. Pointwise projection converges to $Z$ almost surely, which proves weak convergence with $\rho=\operatorname{Law}(Z)$. Any coupling to a law supported on $C_a$ costs at least $\int\operatorname{dist}(z,C_a)^p\,d\rho(z)$. Projection attains the bound because its pushforward is precisely $\rho_a$. Only the diagonal tail contributes, and its distance to $C_a$ is $\sqrt{2}(-Z_1-a)_+$. Layer-cake integration proves the formula. Substituting $z=a(1+v)$ and using $h_z^2/2\sim1/(8z^2)$ gives the coefficient by dominated convergence and $p\int_0^\infty v^{p-1}(1+v)^{-2}dv=\Gamma(p+1)\Gamma(2-p)$. The same tail integral diverges at and above $p=2$.
+\end{proof}
+
+
+There is also a finite-parameter implication for the uncentered products. If $b\ge a\ge a_*$, $C_a\subset C_b$ and projection onto $C_a$ after projection onto $C_b$ equals direct projection onto $C_a$. The same-type coupling is therefore optimal between the centered laws $\rho_b$ and $\rho_a$ for every $p\ge1$. For quadratic cost, subtracting deterministic market-dependent vectors from the two marginals changes every coupling cost by the same constant. Hence
+\[
+ W_2^2(\nu_a,\nu_b)=\int|q_b(y)-q_a(y)|^2\,dy.
+\]
+In particular its squared metric speed as $b\downarrow a$ is $2(1-p_0(a))=\Pi''(a)$ (right derivative at onset). The clipping formula gives the difference quotients almost everywhere, bounded by $|e|$, and differentiating $\Pi'(a)=\int e\cdot q_a$ gives the last equality. Thus in the square's supercritical phase the response of aggregate profit records both participation and the speed at which the entire distribution of products changes.
+
+The square's exact tail, its $1/(8a^2)$ exclusion coefficient, and its logarithmic profit and deadweight-loss terms already occur in the manuscript. The optimal projection coupling, its exact Wasserstein rates, and the conversion to $X(r)$ extend those formulas. The trace identity uses only quadratic costs, the scaling variation and the translation envelope.
+
+
+The same asymptotic identifies a singular participation counterfactual from Theorem~\ref{thm:anchor}. With a vector shift $ae$ the identified type is $(u,u)$, where $u=(a h_a^2+h_a^3)/2=h_a/4+h_a^3/8$. Thus $u\sim1/(8a)$ and $G(u,u)=\Pi(a)-a^2-2au$. This expression gives $G(u,u)=\tfrac14\log(1/u)+O(1)$ along the entire diagonal interval tending to zero, since $u(a)$ is continuous and strictly decreasing there. Moreover $G(0,0)=+\infty$, since it is at least $\Pi(a)-a^2$ for every $a$. Forcing participation of all other buyers while guaranteeing rent only at the limiting corner can therefore give an unbounded supremum, even though each original market has finite profit.

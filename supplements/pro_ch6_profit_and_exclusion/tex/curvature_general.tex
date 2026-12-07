@@ -1,0 +1,14 @@
+\subsection{Curvature as an upper bound on nonparticipation}
+For a line $b=b_0+r u$ with $|u|=1$, write $p(r)=\Pi(b)$ and $A(r)=\mathbb P(q_r=0)$. Without assuming sign restrictions on individual products, for almost every $r$ one has
+\[
+ 0\le\|\dot q_r\|_2^2\le p''(r)\le1-A(r),\qquad
+ \|\dot q_r-u\mathbf1_{q_r\ne0}\|_2^2\le 1-A(r)-p''(r).
+\]
+Indeed the paired variational inequality gives the first two inequalities and $p''=\mathbb E[u\cdot\dot q_r]$. Locally the Lipschitz curve $q_r$ belongs to the Hilbert-valued Sobolev space $W^{1,2}$. By Fubini its pointwise representatives are absolutely continuous in $r$ for almost every type, with derivative the Bochner derivative. Each scalar component has derivative zero almost everywhere on its zero level. Fubini back gives $\dot q_r=0$ on $\{q_r=0\}$ for almost every $r$. Cauchy--Schwarz on its complement gives the upper bound, and expansion of the squared norm proves the last inequality. These bounds require convex admissibility and the translation envelope. They require neither a positive-volume zero set nor a spatial derivative of the density.
+
+They also give a stronger integrated exclusion estimate than direct integration of Theorem~\ref{thm:face}. Along the ray in that theorem, $A(t)\le-R''(t)$ almost everywhere. Concavity and $R(t)\ge0$ on an infinite half-line imply $R'(t)\ge0$. Integrating by parts, for $T\ge1$,
+\[
+ \int_1^T t A(t)\,dt\le R(T)-T R'(T)+R'(1)-R(1)
+ \le C\big(1+H_d(T)\big).
+\]
+For a planar vertex the logarithmic-time average of $t^2 A(t)$ is bounded. For a flat minimizing facet the integral of $t A(t)$ over the whole tail is finite. These estimates leave the general pointwise planar-vertex logarithmic factor open.

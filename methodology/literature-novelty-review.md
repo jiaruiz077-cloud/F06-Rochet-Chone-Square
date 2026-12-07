@@ -1,0 +1,46 @@
+# Literature & Item-by-Item Novelty Review: F06 vs. Multidimensional Screening & Free-Boundary Literature
+
+> **Audit Date**: 2026-12-07 | **Baseline Literature Verified Directly from arXiv/Journals**: 12 Core References (through `2609.24011v1`, Oct/Nov 2026 revisions)  
+> **Non-Claim Rule**: Novelty is **not** inferred from absent keyword hits; every claim below distinguishes prior results, direct corollaries of known profiles, genuine F06 derivations, and open/unconfirmed claims. `scientific_acceptance: NOT_GRANTED`.
+
+---
+
+## 1. Verified Reference Baseline Anchors
+
+1. **Armstrong (1996)**, *"Multiproduct Nonlinear Pricing"*, *Econometrica* 64(1), 51–75 (`Arm96`).
+2. **Rochet & Choné (1998)**, *"Ironing, Sweeping, and Multidimensional Screening"*, *Econometrica* 66(4), 783–826 (`RC98`).
+3. **Carlier & Lachand-Robert (2001)**, *"Regularity of Solutions for Some Variational Problems Subject to a Convexity Constraint"*, *Comm. Pure Appl. Math.* 54(5), 583–594 (`CLR01`).
+4. **Manelli & Vincent (2006 / 2007)**, *"Bundling as an Optimal Selling Mechanism for a Multiple-Good Monopolist"*, *JET* 127(1), 1–35; *"Multidimensional Mechanism Design"*, *Econometrica* 75(5), 1255–1294 (`MV06/07`).
+5. **Figalli, Kim & McCann (2011)**, *"When is Multidimensional Screening a Convex Program?"*, *JET* 146(2), 454–478 (`FKM11`).
+6. **Daskalakis, Deckelbaum & Tzamos (2017)**, *"Strong Duality for a Multiple-Good Monopolist"*, *Econometrica* 85(3), 735–767 (`DDT17`).
+7. **Kleiner & Manelli (2019)**, *"Strong Duality in Monopoly Pricing"*, *Econometrica* 87(4), 1391–1396 (`KM19`).
+8. **McCann & Zhang (2024 / 2025)**, *"A Duality and Free Boundary Approach to Adverse Selection"*, *M3AS* 34(12), 2351–2394 (`MZ24`); *"Remark on Rochet and Choné's Square Screening Example"*, *J. Convex Anal.* 32(2), 579–584 (`MZ25`).
+9. **McCann, Rankin & Zhang (2025)**, *"$C^{1,1}$ Regularity for Principal-Agent Problems"*, *Advances in Mathematics* 478, 110396, `arXiv:2303.04937` (`MRZ-Reg`).
+10. **McCann, Rankin & Zhang (2024 / Oct 2026)**, *"The Monopolist's Free Boundary Problem in the Plane"*, `arXiv:2412.15505v4` (`MRZ-FB`).
+11. **Chen, Figalli & Zhang (Mar 2026)**, *"Global Regularity and Free Boundary Geometry in the Planar Choné–Rochet Model"*, `arXiv:2603.21196v1` (`CFZ26`).
+12. **McCann, O'Brien & Rankin (Mar 2026)**, *"On the Hausdorff Dimension and Singularities of the Monopolist's Free Boundary Curve"*, `arXiv:2603.14100v2` (`MOR26`).
+13. **O'Brien (Sep 2026)**, *"Monopolist Nonlinear Pricing in a Seller's Market"*, `arXiv:2609.24011v1` (`OB26`).
+
+---
+
+## 2. Explicit Epistemic Classification of F06 Claims
+
+| Classification Category | Specific Mathematical / Economic Content | Attribution & Evidence Basis |
+|---|---|---|
+| **A. Established Prior Results** | (1) Desirability of exclusion on strictly convex domains (`Arm96 Prop. 1`) & facet refinement (`FKM11 Thm 4.8`, `MRZ-FB Thm 1.1`).<br>(2) Interior $C^{1,1}_{\mathrm{loc}}$ regularity & `Lemma 9 / Theorem 6` untilted comparison (`CL06`, `MRZ-Reg 2303.04937`).<br>(3) Asymptotic vanishing of exclusion area as $a \to \infty$ on general convex $\Omega \subset \mathbb{R}^n$ via monotonicity formula `Ξ'(a)` (`OB26 Thm 1.1, Thm 3.1, Cor 4.4`: $\mathcal{H}^n(Du_a^{-1}\{0\}) \le \frac{2}{\lambda - o(a^{-1})}\frac{\Xi(a)}{a}$).<br>(4) Exact triangular exclusion leg $t_a = \frac{\sqrt{4a^2+6}-2a}{3}$ and area $t_a^2/2 = \frac{1}{8a^2} + O(a^{-4})$ ($= \frac{1}{4a_{\mathrm{OB}}^2}$ for $a_{\mathrm{OB}} = \sqrt{2}a$) for $a \ge \frac{11}{2}-\sqrt{2}$ (`MZ24 Lem 4.7`, `MRZ-FB Thm 1.5`, `OB26 Rem 4.5` p. 12). | Fully credited to prior literature. `MRZ-FB` square profile at large $a$ was conditional on $u \in C^{1,1}(\overline{Q})$ (`MRZ-FB` `Thm 1.5`). |
+| **B. Direct Corollaries of Known Profiles** | (1) Leading quadratic profit growth $\Pi(a) = a^2 + o(a^2)$ ($a^2 = \frac{1}{2}|\sqrt{2}a|^2$) as demand shifts uniformly by $ae$.<br>(2) Excluded-consumer-only deadweight loss contribution $a^2 t_a^2 / 2 + a t_a^3 / 3 + t_a^4 / 12 \to 1/8$ once the triangular exclusion formula $Z_a = T_{t_a}$ holds. | Direct algebraic consequences of quadratic shift and `MZ24` / `MRZ-FB` triangular zero set $T_{t_a}$. |
+| **C. Genuinely New F06 Contributions** | **(C1) Unconditional Single Threshold ($a_* = \frac{1}{2S_*} - \frac{3S_*}{4}$)**: Proves existence & uniqueness of exact threshold $a_* \in (0.03611, 1.10036)$ separating $(0,a_*]$ (no paid two-ended chord; positive-area one-ended bunching, Ch. 6.4) from $(a_*,\infty)$ (exact continued band $t_a < s < S_*$) **without assuming $u \in C^{1,1}(\overline{Q})$ or `MRZ-FB Thm 1.5`** (Ch. 2, addressing `MRZ-FB Rem 7.7`).<br>**(C2) Autonomous Pentagon $L^2$ Reduction & Rational Brackets**: Reduces $S_*$ to a fixed parameter-free $L^2$ projection + exposed flat-cut trace (`F06-stage2-mathematical-report`) and certifies exact rational intervals (`width < 0.03583` base Ch. 2–3; `< 0.03552` §4.5 peeling) alongside formal curl/wedge obstruction theorems (Ch. 3, §3.6).<br>**(C3) Unconditional Open Upper-Edge $C^{1,1}$, NE Disk ($R_{\max} \ge 1/2$) & Product Share ($[n/(n+1)]^n$)**: Structurally independent of MRZ v3's withdrawn `Thm 4.1` (modulo explicit PDE/Gauss--Green interfaces `PRO-OPEN-1..2`); solves open product cube share $\ge 4/9$ ($\to 1/e$ in $\mathbb{R}^n$), open north/east $C^{1,1}$ & Neumann trace by adapting `MRZ-Reg Thm 6 / Lem 9` to lower obstacle $A(|t_1|+|t_2|)$ across $(-1,1)^2$, and NE quarter-disk holomorphic Hessian bound (`§4.1–§4.7`, `Ch. 5`).<br>**(C4) Exact Marginal-Profit Excess Identity (Ch. 6 Eq. (1))**: $\Pi'(a) - (2a+at_a^2+t_a^3) = \int_{Z_a \triangle T_{t_a}} |s-t_a|\,d\mu_a$, giving global weighted $L^1$ stability $m^2/(4(3+2a))$ and an exact profit characterization of $[a_*, \infty)$.<br>**(C5) Exact Welfare Primitives & O'Brien (2026) Remark 4.5 Comparison**: Derives closed-form $\Pi(a), C(a), D(a)$ for all $a > a_*$, proving $\Pi(a) = a^2 + \frac{1}{4}\log a + O(1)$ and $D(a) = \frac{1}{4}\log a + O(1)$. With O'Brien's parameterization $a_{\mathrm{OB}} = \sqrt{2}a$, F06 implies $a_{\mathrm{OB}}\,\Xi(a_{\mathrm{OB}}) = \Pi_a - a^2 = \frac{1}{4}\log a_{\mathrm{OB}} + O(1)$, so $\Xi(a_{\mathrm{OB}}) = \frac{\log a_{\mathrm{OB}}}{4 a_{\mathrm{OB}}} + O(a_{\mathrm{OB}}^{-1})$, directly addressing `OB26 Remark 4.5` on the square domain ($\Xi(a_{\mathrm{OB}}) \not\le C a_{\mathrm{OB}}^{-1}$: logarithmic DWL growth among *served* consumers creates a strictly slower $\frac{\log a}{a}$ decay than $a^{-1}$).<br>**(C6) Birth Exponents, Seam Bunching & Equal-Quantity Tariff**: Band mass/utility scaling $(\delta, \delta^2, \delta^3)$, positive-area one-ended bunching off $s=S_*$ (§7.4), and explicit tariff $P_a(p,p) = 2ap + \frac{3}{8}(t_{a-p}^2 - t_a^2) + \frac{1}{2}\log(t_{a-p}/t_a)$ (§7.5). | Verified directly against original proofs (`full_monograph.pdf`), arXiv sources, and Lean 4.36.0 mechanizations (`Ch2`, `Ch3`, `Ch3_6`, `Ch4`, `Ch4_4`, `Ch6`, `Ch6_4`, `Ch7`). |
+| **D. Open / Unconfirmed Claims** | (1) Heuristic decimal point estimate $a_* \approx 0.405$ (unverified finite-grid extrapolation).<br>(2) Certified interval width $< 0.01$ (`~0.03552` achieved).<br>(3) Global $C^{1,1}(\overline{Q})$ along the **west and south edges and NW/SE corners** for $a > 0$.<br>(4) Explicit global shape of the targeted-to-customized free boundary $\partial\Omega_1^\pm \cap \partial\Omega_2$ (CFZ `Thm 1.4` establishes local $C^1$ conditionally on $C^{1,1}(\overline{Q})$, which remains unclosed at west/south corners).<br>(5) General multidimensional extension of Ch. 6's profit-excess criterion (exploratory GPT-6 Pro track; outside v1.0 scope). | Explicitly preserved as open questions and release boundaries. |
+
+---
+
+## 3. Detailed Reconciliation with `OB26` (`arXiv:2609.24011v1`, Sept 2026)
+
+In `O'Brien (2026)`, types lie in $\Omega + a_{\mathrm{OB}}\tau$ with unit vector $|\tau| = 1$. For the translated square $[a, a+1]^2$, $\tau = \frac{1}{\sqrt{2}}(1,1)$ and shift length is $a_{\mathrm{OB}} = \sqrt{2}a$. Comparing `OB26 Theorem 1.1(1)` (`Π_{a_OB} = (a_OB^2 / 2) + a_OB Ξ(a_OB)`) directly with F06 Ch. 7 §7.2:
+- `a_OB^2 / 2 = (2 a^2) / 2 = a^2`, matching F06's leading profit term.
+- In F06 §7.2 (p. 25), exact supercritical differentiation and integration give
+  $$
+  \Pi(a) = a^2 + \frac{1}{4}\log a + O(1), \qquad D(a) = \frac{1}{4}\log a + O(1),
+  $$
+  hence $a_{\mathrm{OB}}\,\Xi(a_{\mathrm{OB}}) = \Pi(a) - a^2 = \frac{1}{4}\log a + O(1) = \frac{1}{4}\log a_{\mathrm{OB}} + O(1)$.
+- `OB26 Remark 4.5` (p. 12) used the triangular exclusion volume $\frac{1}{4 a_{\mathrm{OB}}^2}$ together with `Corollary 4.4` to obtain the lower bound $\Xi(a_{\mathrm{OB}}) \ge \frac{1}{4} a_{\mathrm{OB}}^{-1} + o(a_{\mathrm{OB}}^{-2})$, and wrote: *"it is natural to ask whether one can provide a corresponding upper bound $\Xi(a) \le C a^{-1} + o(a^{-1})$."* F06 proves unconditionally (above onset $a \ge a_*$) that the answer is **no**: $\Xi(a_{\mathrm{OB}})$ has exact asymptotic order $\frac{\log a_{\mathrm{OB}}}{4 a_{\mathrm{OB}}}$, driven by deadweight loss $\frac{1}{4}\log a$ accumulating among *served* (customized and targeted-bunching) buyers while the excluded set contributes only $1/8 + o(1)$.

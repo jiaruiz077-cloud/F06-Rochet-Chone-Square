@@ -1,0 +1,43 @@
+\section{Verification of the paid-band input}\label{sec:paidinput}
+We verify the part of the original threshold theorem used in Proposition~\ref{prop:square}. This is a reconstruction of the Chapter 2 argument, not a second novelty claim. The Appendix A localization, inner traces, square monotonicity, and positive-area exclusion have already been justified. We also use the unconditional content of MRZ Theorem 1.1: a full-dimensional affine leaf is a zero leaf, a nonsingleton one-dimensional interior leaf reaches the fixed boundary, and on the open singleton-leaf region $\Delta v=3$. All cuts below refer to a supporting plane's complete contact set.
+
+\paragraph{Separation along a paid chord.}
+Let $C$ be a paid two-ended chord, $P$ its supporting plane with slope $p_0$, and $D$ either complementary polygon. Write $n_D$ for the outward normal on $C$, $k=(p_0-ae-y)\cdot n_D$, constant along $C$. Then the functional
+\[
+ L_D^v(\phi)=\int_D[(\nabla v-ae-y)\cdot\nabla\phi+\phi]dy-k\int_C\phi\,dS
+\]
+satisfies $L_D^v(\phi)\ge\mathbf1_{z\in\bar D}\phi(z)$ on convex Lipschitz tests and has equality on affine functions and on $v$. Indeed an affine contact segment crossing $C$ would have $v-P$ affine and nonnegative along the segment and zero at an interior point. The segment would then belong to the contact plane $P$, contradicting the choice of its one-dimensional maximal contact set. This includes crossings at cut endpoints on a physical edge. Neither $|\sigma|$ nor $\delta_z$ charges $C$; $z$ is in the interior of the zero set. The two sides therefore separate the conditional measures exactly as in Section~\ref{sec:square}. Green's formula on the polygon gives the displayed cut functional. In particular $|D|-k|C|=\mathbf1_{z\in\bar D}$.
+
+A corner triangle $D$ away from $z$ cannot be cut off this way. Let $x_0$ be its square corner and $H$ its altitude to $C$. The constant test gives $k=H/2$. The strictly convex quadratic
+\[
+ u(y)=\tfrac34|y-x_0|^2+(ae+x_0)\cdot(y-x_0)
+\]
+has $\Delta u=3$ and $\nabla u-ae-y=(y-x_0)/2$. Its residual flux is zero on the two physical sides and $k$ on $C$. Thus $L_D^u$ with the same $k$ vanishes on every test. Using $L_D^v(u-v)\ge0$ and subtracting $L_D^u(u-v)=0$ gives $0\le-\int_D|\nabla u-\nabla v|^2$. Equality would make $v$ equal to a strictly convex quadratic plus a constant on $C$, contradicting its affine trace.
+
+The barycenter $z$ lies on the main diagonal by symmetry. A chord lying on one side of that diagonal, including one with a diagonal endpoint at a corner, cuts off a northwest or southeast corner triangle away from $z$. A chord through the southwest corner is also excluded by the zero neighborhood there. If a chord crosses the diagonal in the interior, differentiability makes its supporting plane symmetric, and its contact line must be the diagonal or perpendicular to it. The whole diagonal reaches the zero neighborhood and cannot be a paid affine leaf. A perpendicular chord $s=S\ge1$ cuts off the northeast triangle away from $z$ by monotonicity and positive utility on the chord. This leaves $s=S$ with $0<S<1$. Its slope is $pe$ with $p>0$ by monotonicity and minimality, and its trace is constant. The inner triangle contains $z$ since every point on or above $s=S$ is coordinatewise above some point on the positive chord. Applying the constant test on this triangle gives
+\[
+ p=a+3S/4-1/(2S).
+\]
+
+\paragraph{Endpoint bound and the forced inner solution.}
+Raise $P$ to $P_\epsilon=P+\tfrac32(\epsilon-y_1)_+^2$ and set $w=(P_\epsilon-v)_+$. Its lift $v+w$ is admissible, and $w$ is nonzero on a set of positive area by contact on the paid chord. For sufficiently small $\epsilon$, the positive lift meets the physical boundary only on the west side: throughout the strip $y_1<\epsilon$ the only limiting contact on the boundary is $(0,S)$, and away from that point the gap to $P$ is strictly positive on the compact edge portions in question. On $w>0$, $\Delta P_\epsilon=3$. Integration by parts yields
+\[
+ 0<\int_Q|\nabla w|^2\le
+ \int_Q[(\nabla(v+w)-ae-y)\cdot\nabla w+w]
+ =(a-p+3\epsilon)\int_W w\,dS .
+\]
+It follows that $p\le a$, hence $t_a<S\le\sqrt{2/3}$.
+
+Use the function $h=h_a$ from the gluing proof of Proposition~\ref{prop:square} up to $S$. It has the same slope at $S$ and the same flux $k$. On the inner triangle, its first variation minus that cut flux is the nonnegative three-term expression of that proof with upper limit $S$ and lower limit $t_a$; it vanishes on $h_a$. The localized functional for $v$ is also nonnegative on nonnegative convex tests and vanishes on $v$. Testing mutually and adding shows $\int_{T_S}|\nabla h_a-\nabla v|^2=0$. The constants agree because both utilities vanish at the southwest corner. The support of a positive-slope inner chord excludes all further zeros. Any paid two-ended chord therefore forces $Z_a=T_{t_a}$.
+
+Moreover a paid chord persists at some strictly smaller parameters. For $b$ on either side of $a$ with $t_b<S$, use $h_b$ below $S$ and
+\[
+ v+(b-a)(s-S)+h_b(S)-h_a(S)
+\]
+above. Exterior nonnegativity follows from its lower supporting plane $h_b(S)+h'_b(S)(s-S)$. The slopes agree, the exterior residual is unchanged, and the physical interior variation is precisely the same three-term expression up to $S$. This proves optimality by the two cut inequalities. The nonconstant derivative $h_b'$ gives paid two-ended contact sets for $t_b<s<S$; the full-dimensional paid alternative is excluded by MRZ. Because $t_a<S$, there are such $b<a$ whenever the chord exists.
+
+\paragraph{Both parameter regimes occur.}
+At $a=0$ the variational lift barrier in the finite-difference proof gives $c\le2/3<t_0$. Thus the zero set is nontriangular. At the other end, suppose no paid two-ended chord exists and put $g(x)=v(x,x)$. Symmetry makes a positive diagonal point with a nonsingleton leaf lie on a symmetric contact line. A perpendicular line reaching the physical boundary must reach it at both ends by reflection and would be paid. A collinear leaf reaching the boundary lies on a diagonal interval ending at a corner, with at most two such intervals because their interiors are disjoint. On those intervals $g''=0$; the same is true in the initial zero interval $[0,d_0]$ of positive length. At singleton points $g''=e^{\mathsf T}D^2v e\le 2\operatorname{tr}D^2v=6$ on their open region. This uses the smooth open-region PDE, so no restriction of an a.e. planar Hessian equation to a line is involved. Interior $C^{1,1}_{\rm loc}$ gives $g'\in AC_{\rm loc}$. Thus the limiting symmetric slope at the northeast corner satisfies $p=\lim_{x\uparrow1}g'(x)/2\le3(1-d_0)<3$; limits of the interior supporting planes give a support $P$ there with slope $pe$. If $p<a+1$, raise this plane to $P+3(s-2+\epsilon)_+^2/4$ and take its maximum with $v$. The lift is positive on a neighborhood of the corner, lies in the $\epsilon$-triangle and has Laplacian three wherever active. On both physical edges its outward residual is at most $p+3\epsilon/2-(a+1)<0$. The same variational comparison as above is impossible. Hence $p\ge a+1$ and absence of paid chords implies $a<2$.
+
+\paragraph{The endpoint.}
+Let $\mathcal T$ denote the triangular parameters. By \eqref{eq:marg} and continuity of $\Pi'-\beta$, this set is closed. Every element is followed by paid chords at every larger parameter by the triangle-to-band gluing proof, and every paid parameter is triangular by the preceding argument. Hence $\mathcal T$ is a closed upper ray with positive lower endpoint $a_*$, and the paid parameters include $(a_*,\infty)$. A chord at the endpoint would persist slightly below it and force triangularity there. This is impossible. Since $2$ is paid, $a_*<2$. This completes the link between the optimal-profit plateau and the actual geometric onset without any numerical threshold input or conditional square-boundary classification.

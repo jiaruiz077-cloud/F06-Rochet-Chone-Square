@@ -1,0 +1,13 @@
+core assembled, strict squared separation 7.5357028386938772e-12
+paid-side support planes inactive on all 18769 NE box nodes
+L0 0.57634876999999995
+M0 -0.013988589467834827
+R0 9.6768478384573977e-07
+N0 0.12352687787045405
+strict_squared_gap 9.9350341201646046e-14
+strict_margin_directed 1.4367843491234064e-10
+lambda 0.47507874282155421
+eta 0.043862788431218935
+exterior_P1_debit 1.0109936188016669e-17
+exterior_curl_debit 1.0627610378076662e-11
+Strong provenance check: exact fraction equality for all four rc5 start fields (not a peeling replay).

@@ -1,0 +1,46 @@
+\section{The Chapter 6 identity and its equality case}\label{sec:square}
+Take $Q=(0,1)^2$, $e=(1,1)$, $s=y_1+y_2$, and $a\ge0$. Types $ae+y$ are uniform, $v_a$ is nonnegative and convex, $q_a=\nabla v_a$, and $Z_a=\{v_a=0\}$ uses the continuous representative on the closed square. Profit is $\Pi(a)=\sup_v \int_Q[(ae+y)\cdot\nabla v-|\nabla v|^2/2-v]dy$. Completing the square gives $a^2+a+1/3-\min J_a$. Define
+\[
+ d\mu_a=3\,dy+a\,dS|_{W\cup S_0},\qquad T_t=\{y\in\bar Q:s\le t\},
+ \qquad \tfrac32t_a^2+2at_a=1
+\]
+where $W,S_0$ denote the west and south edges. Write $\beta(a)=2a+a t_a^2+t_a^3$. A paid two-ended leaf is a one-dimensional contact set through the open square with positive utility, nonzero allocation and both endpoints on the physical boundary.
+\begin{proposition}[Verification of Chapter 6]\label{prop:square}
+For all $a\ge0$, using a right derivative at zero,
+\begin{equation}\label{eq:marg}
+ \Pi'(a)-\beta(a)=\int_{Z_a\triangle T_{t_a}} |s-t_a|\,d\mu_a
+ \ \ge\ \frac{\mu_a(Z_a\triangle T_{t_a})^2}{4(3+2a)}.
+\end{equation}
+Equality $\Pi'(a)=\beta(a)$ holds precisely for triangular exclusion. With the paid-band input reconstructed in Section~\ref{sec:paidinput}, this is precisely $a\ge a_*$. At the first equality parameter the positive-width paid band has yet to appear.
+\end{proposition}
+\begin{proof}
+\emph{Square inputs.} Uniqueness gives symmetry. MRZ's full-dimensional-or-positive-boundary-measure alternative (Corollary A.7) and symmetry give $|Z_a|>0$: a positive-length convex subset confined to the square boundary lies on one edge, and its reflected image cannot stay on that edge. Coordinatewise monotonicity is also needed. For completeness, increasingly rearrange each horizontal slice on $[0,1]$. Its sublevel intervals are moved to the left; Minkowski inclusion for the original intervals implies concavity of their lengths on nonempty slices and hence convexity of the rearranged epigraph. Slice equimeasurability preserves utility integrals. Monotone coupling contracts $L^2$ distances between slices, so vertical difference quotients give no increase of vertical energy. On each slice the coarea formula, or piecewise linear approximation, gives no increase of horizontal Dirichlet energy: at a regular level the new slope is $(\sum |v_1|^{-1})^{-1}\le\sum|v_1|$. For the linear terms the vertical integral is preserved by slice means, and integration by parts horizontally gives $\int_0^1v-(a+1)v(1)+av(0)$, which decreases when the maximum goes right and the minimum left. Approximation may be taken by Lipschitz piecewise-affine convex utilities converging uniformly with bounded slopes and hence in $W^{1,2}$. Rearrangement is an $L^2$ contraction on each slice and the Dirichlet energy is lower semicontinuous. Uniqueness then gives horizontal monotonicity; exchange coordinates for vertical monotonicity.
+
+\emph{First-variation mass.} In base coordinates its signed measure is
+\[
+ \sigma=(3-\Delta v_a)dy+(D^-v_a-ae-y)\cdot n\,dS,
+ \qquad \int\phi\,d\sigma=\int_Q[(q_a-ae-y)\cdot\nabla\phi+\phi]dy.
+\]
+MRZ Theorem A.6 disintegrates $\sigma-\delta_z$ along common supporting contact sets in convex order, for some $z\in Z_a$; Corollary A.8 gives $(D^-v_a)_\#\sigma=\delta_{D^-v_a(z)}$. The inner gradient is zero on $Z_a$ up to area and edge-length null sets. In the interior this follows from differentiability and minimality. On a positive-length edge interval of $Z_a$, its relative interior has an inward neighborhood in $Z_a$, by taking the convex hull with an interior ball. Conversely a horizontal support at a point has minimum value. The Laplacian vanishes a.e. on $Z_a$ by interior $C^{1,1}_{\rm loc}$. MRZ Proposition 2.4 gives nonnegative inner normal flux on this top-dimensional leaf. Consequently $\sigma(Z_a)\ge3|Z_a|>0$, which forces $D^-v_a(z)=0$ and $\sigma(Z_a)=1$. If $Z_a$ met the north or east side, downward closure and symmetry would include the southwest, northwest and southeast vertices, giving area at least $1/2$. This contradicts $3|Z_a|\le1$. Thus on $Z_a$ one has $\sigma=\mu_a$ and $\mu_a(Z_a)=1$.
+
+Conditional affine moments on the zero fiber give $z=\int_{Z_a} y\,d\mu_a$. This follows by restricting the common-pushforward disintegration of $\sigma-\delta_z$ to allocation zero; if the restricted signed measure vanishes the equality is immediate as well. The global affine moments, tested against $y_i$, give $z_i=\int_Q q_{a,i}\,dy-a$. A supporting-line argument using the positive volume density puts the barycenter in $\operatorname{int} Z_a$. This proves both first-moment formulas with the normalized mass.
+
+\emph{Envelope and scalar comparison.} Pairing the variational inequalities at $a,b$ gives $\|q_b-q_a\|_2^2\le(b-a)\int e\cdot(q_b-q_a)$ and hence Lipschitz continuity with constant $\sqrt2$. Testing both optimizers in the other objective gives $\Pi'=\int e\cdot q_a=2a+\int_{Z_a}s\,d\mu_a$. For $t=t_a\le\sqrt{2/3}<1$, direct integration gives $\mu_a(T_t)=1$ and $\int_{T_t}s\,d\mu_a=t^3+at^2$. Subtract $t$ times the equal masses. Each side of the symmetric difference contributes its absolute distance from level $t$. The pushforward density is $3s+2a$ for $0<s<1$ and $3(2-s)$ for $1<s<2$. If the exchanged mass on each side is $m'/2$, the mass farther than $h$ is at least $(m'/2-(3+2a)h)_+$. Integrating on both sides proves \eqref{eq:marg}. The level has zero measure. Two closed convex sets with interior agreeing up to area zero agree exactly.
+
+\emph{From a triangle to a paid band.} This part verifies the potentially consequential exterior-cut interface in the v7 audit. Assume $Z_a=T_t$. On $D=Q\cap\{s>t\}$, let $C$ be the internal cut and $n_D=-e/\sqrt2$ its outward normal. Put $k=(-ae-y)\cdot n_D=(2a+t)/\sqrt2$ on $C$. There $q_a=0$ in the relative interior. The cut has zero $|\sigma|$-mass by interior regularity and absence of endpoint atoms. Conditional contact sets with allocations other than zero cannot straddle the cut: an affine nonnegative function vanishing at an interior point of the crossing segment vanishes on that segment, contrary to $Z_a=T_t$. The same argument handles a segment crossing a cut endpoint along a fixed edge. The distinguished atom lies strictly inside the triangle. Restrict MRZ A.6 to the exterior fibers and integrate by parts. It follows that
+\[
+ L_D(\phi)=\int_D[(q_a-ae-y)\cdot\nabla\phi+\phi]dy-k\int_C\phi\,dS\ge0
+\]
+for convex Lipschitz tests on $D$, with equality for affine functions and $v_a$ (affine on each fiber). Such a test extends by its bounded supporting slopes. The Green formula can be obtained on the cut polygon by bounded-variation traces or by trimming the two endpoints and passing to the limit.
+
+For $b>a$, put $H(s)=3s^2/8-\tfrac12\log s$. Let $h=0$ up to $t_b$ and $h=b(s-t_b)+H(s)-H(t_b)$ above. Use $h$ on $s\le t$ and $v_a+(b-a)(s-t)+h(t)$ on $D$. The functions match in value and common slope $(b-a)e$ along the interior cut, so the piecewise function is convex (restrict to crossing line segments) and nonnegative. The exterior variation equals $L_D$ plus its cut flux. After removing the opposite flux, the interior variation is
+\begin{align*}
+ 3\int_{T_{t_b}}\phi\,dy
+ &+b\int_0^{t_b}[\phi(s,0)+\phi(0,s)]\,ds\\
+ &+\int_{t_b}^{t}\left(\tfrac1{2s}-\tfrac{3s}{4}\right)
+ \left[\phi(s,0)+\phi(0,s)-\tfrac2s\int_0^s\phi(x,s-x)dx\right]ds .
+\end{align*}
+Indeed the edge flux above $t_b$ is $b-h'$, the bulk density is $3-2h''=-2(b-h')/s$, and $h'(t_b)=0$. The three terms are nonnegative for nonnegative convex tests since $t\le\sqrt{2/3}$, and vanish on $h$. Adding the exterior terms gives the global variational inequality and complementary equality at the candidate. Uniqueness proves that for every $b>a$ there is a positive-width paid band $t_b<s<t$.
+
+\emph{Identifying its first parameter.} The Chapter 2 argument reconstructed in Section~\ref{sec:paidinput} gives the paid set $(a_*,\infty)$ and its inner-band formula there. A positive-slope support plane within that band rules out any zero beyond its lower edge, so the exclusion set there is $T_{t_a}$. Pass $a\downarrow a_*$ via continuity of $\Pi'$ and \eqref{eq:marg} to obtain equality at $a_*$, without a free-boundary limit theorem. Conversely the gluing argument forces every parameter strictly above a triangular one into the paid regime. This is equivalent to the claimed half-closed equality set.
+\end{proof}

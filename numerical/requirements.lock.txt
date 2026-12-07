@@ -1,0 +1,9 @@
+# Pinned numerical runtime dependencies for F06 v1.0-rc6 replay scripts
+# Tested with Python 3.13.15
+# Pure stdlib (fractions.Fraction) is sufficient for exact rational certifiers
+# (round1/code/verify.py, wave26_repairs/verify_wave26_certificates.py,
+#  wave26_repairs/verify_round4_anchor.py, stage6_review/paid_prefix_peeling_exact.py exact path).
+# NumPy, SciPy, and Matplotlib are used by historical ancestry/helper/search scripts.
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2

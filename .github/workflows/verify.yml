@@ -1,0 +1,90 @@
+name: F06 Offline Verification CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      zenodo_archive_url:
+        description: "Optional HTTPS URL to the complete Zenodo archive zip for full hydrated numerical verification"
+        required: false
+        default: ""
+      zenodo_archive_sha256:
+        description: "Expected SHA-256 of the Zenodo archive zip when zenodo_archive_url is supplied"
+        required: false
+        default: ""
+
+jobs:
+  source-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run bare GitHub source-tier integrity, output-dir negative control & profit_code checks
+        run: python3 -B verify_all.py --mode source
+
+  lean-build-and-axiom-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Fetch Mathlib cache and build all 52 Lean modules
+        working-directory: formal
+        run: |
+          lake exe cache get
+          lake build
+      - name: Run verify_all --mode lean (275/275 public theorems #check & #print axioms)
+        run: python3 -B verify_all.py --mode lean
+
+  full-zenodo-numerical-replay:
+    if: github.event_name == 'workflow_dispatch' && inputs.zenodo_archive_url != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install locked Python dependencies
+        run: pip install -r numerical/requirements.lock.txt
+      - name: Download and hydrate numerical data trees from complete Zenodo deposit
+        env:
+          ZENODO_URL: ${{ inputs.zenodo_archive_url }}
+          ZENODO_SHA: ${{ inputs.zenodo_archive_sha256 }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, pathlib, shutil, tempfile, urllib.request, zipfile
+          url = os.environ["ZENODO_URL"].strip()
+          exp_sha = os.environ["ZENODO_SHA"].strip().lower()
+          assert url.startswith("https://"), "zenodo_archive_url must use https://"
+          assert len(exp_sha) == 64, "zenodo_archive_sha256 (64 hex chars) is required"
+          with tempfile.TemporaryDirectory() as td:
+              zpath = pathlib.Path(td) / "zenodo.zip"
+              urllib.request.urlretrieve(url, zpath)
+              got = hashlib.sha256(zpath.read_bytes()).hexdigest().lower()
+              assert got == exp_sha, f"Zenodo SHA-256 mismatch: {got} != {exp_sha}"
+              with zipfile.ZipFile(zpath) as zf:
+                  zf.extractall(td)
+              roots = [p for p in pathlib.Path(td).iterdir() if p.is_dir()]
+              src = roots[0] if len(roots) == 1 and (roots[0] / "MANIFEST_SHA256.json").is_file() else pathlib.Path(td)
+              for d in ("numerical/round1", "numerical/stage8_bundle", "numerical/peeling_clean", "numerical/historical_recovery", "numerical/round4_anchor"):
+                  dst = pathlib.Path(d)
+                  if dst.exists():
+                      shutil.rmtree(dst)
+                  shutil.copytree(src / d, dst)
+              shutil.copy2(src / "MANIFEST_SHA256.json", pathlib.Path("MANIFEST_SHA256.json"))
+          PY
+      - name: Verify hydrated historical_recovery SHA-256 manifest (149/149)
+        run: (cd numerical/historical_recovery && sha256sum -c PACKAGE_SHA256.txt)
+      - name: Run full hydrated fast & numerical replays (incl. full-ancestry & Round 4 anchor)
+        run: |
+          python3 -B verify_all.py --mode fast
+          python3 -B verify_all.py --mode numerical --full-ancestry --with-round4-anchor

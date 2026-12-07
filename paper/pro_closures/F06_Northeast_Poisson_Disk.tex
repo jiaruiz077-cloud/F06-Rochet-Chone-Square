@@ -1,0 +1,314 @@
+\pdfinfo{/Author () /Creator () /Producer ()}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=25mm,top=22mm,bottom=22mm]{geometry}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+
+\setlength{\headheight}{14pt}
+
+\definecolor{ink}{HTML}{193849}
+\allowdisplaybreaks
+\setlength{\emergencystretch}{2em}
+\pagestyle{plain}
+\newcommand{\R}{\mathbb R}
+\newcommand{\op}{\mathrm{op}}
+\hypersetup{pdftitle={The northeast Poisson disk in the Rochet--Chone square},pdfauthor={}}
+\begin{document}
+\noindent{\small\sffamily\color{ink} F06 \quad / \quad INDEPENDENT MATHEMATICAL INVESTIGATION \quad / \quad 7 DECEMBER 2026}\par
+\vspace{6pt}
+{\LARGE\bfseries\color{ink} The northeast Poisson disk\\[3pt] in the Rochet--Chon\'e square}\par
+\vspace{4pt}
+\noindent{\large The variational proof and the rc3 formalization interface}\par
+\vspace{12pt}
+\noindent\textbf{Result.} For every $a\ge0$ the actual economic minimizer has a northeast quarter disk of radius $1/2$ of individually customized, positive-utility types. A cap competitor gives the wall condition on precisely the portions needed for reflection. The proof works with the published interior regularity and inner trace. It is independent of the upper-edge $C^{1,1}$ theorem in F06 \S4.4. Its status is a proof in ordinary mathematics. The rc3 Lean statements are examined in Section~5.
+\section{Model, conclusion, and external inputs}
+Set $Q=(0,1)^2$, $e=(1,1)$, $A=a+1$, and $D_r=Q\cap B_r(e)$, using Euclidean balls. Let $v=v_a$ minimize, over nonnegative convex utilities,
+\[
+ J_a(u)=\int_Q\left\{\tfrac12|Du-ae-y|^2+u\right\}\,dy .
+\]
+Take its continuous representative on $\overline Q$. For a slope $p$, its contact set is the set of minimizers of $y\mapsto v(y)-p\cdot y$ on $\overline Q$. A singleton contact identifies one consumer for the given allocation. For $y\in D_{1/2}$ we prove
+\[
+ v(y)>0,\qquad a<v_i(y)<A,\qquad \Delta v(y)=3,\qquad
+ D^2v(y)\succeq\tfrac32(1-4|y-e|^2)I .
+\]
+For $x=y-e$, $z=x_1+ix_2$, there are real coefficients $c_k$ and a real analytic extension to $|x|<1/2$ with
+\[
+ v_{\rm ext}(e+x)=v(e)+A(x_1+x_2)+\tfrac34|x|^2
+                      +\sum_{k\ge1}c_k\Re z^{4k}.
+\]
+The extension gives $v_1=A$ on the east wall and $v_2=A$ on the north wall inside that ball, and $D^2v_{\rm ext}(e)=\tfrac32 I$.
+
+Translation by $ae$ identifies this functional with problem (1) of McCann, Rankin and Zhang (MRZ), version 4. We use their global Lipschitz and interior $C^{1,1}$ regularity, Theorem 1.1(1)--(3) (exclusion, boundary reach, and Poisson on the interior singleton locus), and Appendix A's variational measure, its inner gradient trace, and Corollary A.8 (product pushforward). The square satisfies their bounded-open-convex domain hypothesis. The literature's distinction between the inner trace $D^-v$ and other boundary supports matters below. The conditional square classification in MRZ \S7 and the withdrawn general boundary regularity assertion play no role. Uniqueness of the economic minimizer follows from strict convexity of the gradient energy and the affine dependence on additive constants: two minimizers have the same gradient and hence differ by a constant, whose integral must vanish. Coordinate interchange therefore preserves $v$.
+
+\section{Variational initialization}
+\paragraph{Non-strict coordinate slope bounds.} The only global slope input needed below is $0\le v_i\le A$. We give the sorting argument, including feasibility of the transformed obstacle. For $x=e-y$ put $U(x)=v(e-x)+A(x_1+x_2)$. Its minimization problem has target $x$ in the squared gradient, and obstacle $A(x_1+x_2)$, up to an additive constant in the energy. For each of $v$ and $U$, sort the values on each first-coordinate slice increasingly, keeping the transverse coordinate fixed. The original zero obstacle and the transformed affine obstacle are increasing on a slice. The quantile function of any admissible slice dominates that of its obstacle. Thus the sorted functions remain admissible for the obstacle.
+
+Here are the other details of this comparison. For a jointly convex function, the sublevel slice at a height $h$ and transverse coordinate $t$ is an interval, possibly empty. Interpolating any two nonempty intervals interpolates their points into the sublevel slice at the interpolated $(h,t)$. The resulting length is at least the corresponding convex combination of lengths. The sorted sublevel intervals, each starting at zero whenever the original interval is nonempty, therefore give a convex epigraph. The increasing quantile is understood with its continuous endpoint values. The longitudinal Dirichlet integral cannot increase. For a polygonal slice, on a regular level with nonzero slopes $m_j$ at its preimages the new slope is $(\sum_j|m_j|^{-1})^{-1}$. Its contribution per unit height is at most $\sum_j |m_j|$, the original contribution. Flat pieces contribute zero to the derivative energy. Piecewise linear interpolation of a Lipschitz convex slice, uniform convergence of the quantiles, and weak lower semicontinuity give the general inequality. Quantile rearrangement is an $L^2$ contraction (in one dimension increasing matching minimizes squared distance), so the transverse difference quotients give the corresponding transverse Dirichlet inequality. It also contracts the uniform distance between slices; a Lipschitz input gives a continuous, Lipschitz rearrangement (longitudinal Lipschitz control follows from the same one-dimensional slope bound).
+
+Slice means are preserved. For the sorted coordinate with target $c+x_1$, integrating $-(c+x_1)u_1$ over the slice leaves its mean and the two endpoint terms $c u(0,t)-(c+1)u(1,t)$. Here $c=a$ or $0$. Sorting lowers the lower endpoint and raises the upper endpoint. In the transverse integration by parts the edge integrals are preserved, since the whole distributions of the boundary slices are preserved. The total energy can only decrease. By uniqueness each minimizer equals its sort. Repeating in the other coordinate gives $v_i\ge0$ and $U_i\ge0$, hence $v_i\le A$, everywhere in $Q$ by interior differentiability. Segment inequalities and continuity give the corresponding one-sided difference bounds on the closed square.
+
+\paragraph{A cap competitor and interior products.} Suppose an affine support $P$ of slope $p$ touches at a fixed-boundary point $z$. Let $n$ be a unit outward normal of a side containing $z$ and set
+\[
+ H=P+\tfrac32\big((y-z)\cdot n+\epsilon\big)_+^2,\qquad w=(H-v)_+ .
+\]
+For $0<\epsilon<1$, $w(z)>0$, while $w=0$ outside the thin strip. Thus $w$ is nonconstant, $v+w=\max(v,H)$ is feasible, and minimality along the segment from $v$ to $v+w$ yields $J'_v(w)\ge0$. The chain rule and integration by parts for the Lipschitz field $DH-ae-y$ give
+\[
+ 0< J'_v(w)+\int_Q|Dw|^2
+   =\int_{\partial Q}w(DH-ae-y)\cdot n_Q\,d\mathcal H^1 .
+ \tag{1}
+\]
+Here $Dw=D(H-v)$ where $w>0$, $Dw=0$ a.e. elsewhere, and $\Delta H=3$ on $\{w>0\}$. This is a calculation with the explicit cap field.
+
+Fix $p\in(a,A)^2$. A support of this slope exists by compact minimization of $v-p\cdot y$. Its four unperturbed outward fluxes are $p_1-A,\ a-p_1,\ p_2-A,\ a-p_2$, all strictly negative. Since $|DH-p|\le3\epsilon$, a boundary contact contradicts (1) for small $\epsilon$. A contact set with two or more interior points contains a segment of equal gradients: every interior point of contact with a differentiable convex function has gradient $p$. A two-dimensional paid affine face is excluded by MRZ Theorem 1.1(1). A nontrivial one-dimensional leaf has closure meeting the boundary by part (2); continuity of the support relation would give the excluded boundary contact. There is exactly one contact, it is interior, and $v>0$ there since $p\ne0$. Part (3) gives a smooth Poisson neighborhood.
+
+\paragraph{A corner limit from products on the diagonal.} For $a<b<A$ the unique contact of $(b,b)$ is fixed by coordinate interchange. It is therefore $(t_b,t_b)$ for some $0<t_b<1$. The function
+\[
+ q(t)=v_1(t,t)=v_2(t,t)=\tfrac12\tfrac{d}{dt}v(t,t)
+\]
+is nondecreasing by one-dimensional convexity, is at most $A$, and assumes every $b\in(a,A)$. Consequently $q(t)\to A$ as $t\uparrow1$. The inward function $U$ above satisfies $U(t,t)-U(0)=o(t)$, by integrating its diagonal derivative $2[A-q(1-t)]$. For $x\in Q$, $t=\|x\|_\infty<1/2$, a forward difference of length $t$ and coordinate monotonicity give
+\[
+ 0\le U_i(x)\le\frac{U(x+t e_i)-U(x)}{t}
+             \le\frac{U(2t,2t)-U(0)}{t}.
+\]
+Thus $Dv(y)\to Ae$ uniformly as $y\to e$ through $Q$. Since $A-a=1$, both derivatives are strictly above $a$ throughout some positive-radius $D_{r_0}$. This proves the initial existence statement before any elliptic reflection or disk estimate.
+\section{The Poisson equation on the high-product region}
+
+Write $F=D^-v$ for the MRZ inner gradient trace, so $F=\nabla v$ in
+$Q$. This is a Borel selection of supporting slopes on its domain,
+which has full boundary arclength measure. Let $n$ denote the outer
+normal and let
+\[
+ d\sigma=(3-\Delta v)\,dy
+       +(F-ae-y)\cdot n\,d\mathcal H^1|_{\partial Q}.
+\]
+The interior density is the almost-everywhere Laplacian since
+$v\in C^{1,1}_{\rm loc}(Q)$. In the normalization $|Q|=1$, MRZ,
+Theorem A.6 and Corollary A.8, give $F_\#\sigma=\delta_0$.
+Indeed, by Theorem 1.1(1), the alternative to an exclusion set with
+interior would be a convex exclusion set of positive length contained
+in $\partial Q$. Such a set lies on a single side, which is incompatible
+with invariance under coordinate interchange. Thus the exclusion
+product is zero: the gradient vanishes in the interior of the exclusion
+set, and MRZ's identification of its common inner trace (proof of
+Theorem A.6) gives that same product at the balancing atom.
+
+We prove the measure identity
+\[
+ \left.\sigma\right|_{F^{-1}((a,A]^2)}=0.                 \tag{*}
+\]
+For slopes in $(a,A)^2$, the open-product result gives a unique
+interior singleton and excludes every boundary contact. Theorem
+1.1(3) gives $\Delta v=3$ on this interior region. It remains to treat
+the two partly saturated product faces and their common corner.
+
+Consider slopes $(A,b)$ with $a<b<A$. The cap comparison excludes
+supporting contacts on the west, north and south sides, including
+their endpoints. For north or south choose that side's outward normal.
+The flux on the east side stays zero, and the flux on the chosen side
+remains strictly negative for a sufficiently small cap. For west choose
+a cap supported in a west strip disjoint from the east side. All
+remaining contributing fluxes are nonpositive, contradicting the
+strict cap comparison. In particular the boundary part of $\sigma$
+with $F=(A,b)$ is zero: any such trace lies on the relative interior
+of the east side and its normal component is $A$ there. This argument
+applies simultaneously to all $b$ in this range, so the boundary
+density vanishes on the preimage of the entire product face.
+
+Set
+\[
+ L=\{(x,t)\in Q: v_1(x,t)=A,\ a<v_2(x,t)<A\},\qquad
+ f(t)=v(1,t)-A .
+\]
+For $(x,t)\in L$, the supporting plane gives
+$v(1,t)\geq v(x,t)+A(1-x)$ and the upper slope cap gives the reverse
+inequality. Hence the entire horizontal segment from $(x,t)$ to
+$(1,t)$ is a contact segment, and $v(x,t)=Ax+f(t)$ on $L$.
+If its product is $(A,b)$, all east-side contacts with that slope
+have height $t$. A different height would yield, by convexity, a
+triangle of contacts of positive area for a nonzero slope, contrary
+to MRZ, Theorem 1.1(1).
+
+For a measurable way of assigning this height, put
+\[
+ \tau(b)=\min\mathop{\rm argmin}_{0\leq s\leq 1}
+                    \{v(1,s)-bs\}.
+\]
+Compactness gives existence. Adding the two minimizing inequalities
+for $b<b'$ gives $\tau(b)\leq\tau(b')$, so $\tau$ is Borel.
+All minimizers in this one-dimensional definition are east-side
+contacts for $(A,b)$, since the slope cap implies
+$v(x,s)\geq v(1,s)+A(x-1)$ on $\overline Q$.
+Thus $\tau(b)=t$ at every $(x,t)\in L$ with $F(x,t)=(A,b)$.
+
+Choose a Borel function $d$ agreeing almost everywhere with the
+Alexandrov second derivative $f''$ of the convex function $f$.
+For area-almost every $(x,t)\in L$ we have
+\[
+              \Delta v(x,t)=d(t)=d(\tau(v_2(x,t))).
+\]
+In fact, outside a null set, $(x,t)$ is a density point of $L$ where
+$v$ is twice Alexandrov differentiable and $f$ is twice Alexandrov
+differentiable at $t$ (use Fubini for the exceptional heights).
+The difference $v(x,t)-Ax-f(t)$ vanishes on $L$.
+At a density point its affine and quadratic jets therefore vanish:
+if the first nonzero homogeneous Taylor term of degree one or two
+were nonzero, it would have magnitude bounded below by a positive
+multiple of the corresponding power of the radius in a cone of
+positive opening, contrary to density one. This proves the identity
+of traces of the Hessians.
+
+Partition the product face into the Borel sets
+$B_+=\{(A,b):a<b<A,\ 3-d(\tau(b))\geq0\}$ and its complement
+$B_-$ within that face. On $F^{-1}(B_+)$ the restricted measure
+$\sigma$ is nonnegative, and on $F^{-1}(B_-)$ it is nonpositive,
+by the density calculation and the zero boundary contribution.
+Each total mass is zero by $F_\#\sigma=\delta_0$, so both restricted
+measures vanish. This inference uses sign on the preimages of product
+sets and does not infer cancellation from the mass of any individual
+horizontal segment. Coordinate interchange treats $(b,A)$.
+
+The product $(A,A)$ cannot occur in the interior. Its supporting
+plane would touch both the horizontal and vertical segments from
+the interior contact to the upper sides and hence their positive-area
+convex hull. On the boundary the corresponding residual flux is
+nonpositive on every side. Its total mass is zero by the same
+pushforward identity, proving (*) also at the product corner.
+
+It follows that on the open set
+$G=\{y\in Q:\min(v_1(y),v_2(y))>a\}$ we have
+$\Delta v=3$ distributionally. Indeed its interior density vanishes
+almost everywhere there and the interior Hessian is absolutely
+continuous. Subtracting $3|y|^2/4$ and applying Weyl's lemma gives
+smoothness and real analyticity of $v$ on $G$. Convexity and the trace
+identity give $0\leq D^2v\leq 3I$. Identity (*) also gives zero
+normal residual arclength-almost everywhere on the boundary subset
+where $F\in(a,A]^2$.
+
+For completeness, once a corner quarter-disk has been placed inside
+$G$, let $C$ be its connected component in $G$. Interchange fixes $C$
+since the quarter-disk is invariant. Each $v_i$ is harmonic on $C$.
+If $v_1$ attained $A$ there, the slope cap and strong maximum principle
+would imply $v_1\equiv A$ on $C$. Symmetry would give $v_2\equiv A$
+there also, contradicting $\Delta v=3$. Thus $a<v_i<A$ throughout $C$,
+and the open-product theorem identifies every point of $C$ as a paid
+singleton. This applies to an arbitrarily small initial quarter-disk
+constructed using only the strict lower margin. It requires neither
+a global strict upper slope inequality nor any upper-wall regularity
+assertion from Section~4.4.
+\section{Upper-wall flux, weak reflection, and quantitative continuation}
+
+Write $Q=(0,1)^2$, $e=(1,1)$, $A=a+1$, $s=y_1+y_2$, and
+$D_r=Q\cap B_r(e)$. Set
+\[
+ G=\{y\in Q:\min(v_1(y),v_2(y))>a\}.
+\]
+Use the component $C$ of $G$ containing the initial quarter disk. The preceding variational results give a positive initial radius, $Dv(y)\to Ae$ as $y\to e$ in $Q$, and the following facts on $C$: the gradient lies in $(a,A)^2$, the type is a positive singleton, $v$ is smooth, and $\Delta v=3$. Convexity then gives $0\leq D^2v\leq3I$. These inputs are sufficient; we give an independent derivation of the boundary condition needed for reflection.
+
+\paragraph{Upper-wall contact lemma.}
+Suppose an affine function $P$ with slope $p$ supports $v$ on the closed square and touches at $z$ on the east wall. If $p_2\in[a,A]$, then $p_1\geq A$. On the north wall the corresponding implication interchanges the indices. To prove the east assertion, suppose $p_1<A$ and choose $0<\epsilon<1$ with $p_1+3\epsilon<A$. Use the cap in (1) with outward normal $(1,0)$, so that the added term is $\tfrac32(y_1-1+\epsilon)_+^2$. The flux on the east wall equals $p_1+3\epsilon-A<0$, the west contribution vanishes, and the north and south fluxes are $p_2-A\leq0$ and $a-p_2\leq0$. This contradicts (1) and proves the lemma. Only a supporting slope and its tangential coordinate are required; endpoints of the closed interval $[a,A]$ are allowed.
+
+\paragraph{The radius and its wall traces.}
+Define the interior-only maximal radius by
+\[
+ R=\sup\{r\in(0,1]:D_r\subset G\}.
+\]
+The admissible radii are downward closed and contain a positive number. Thus $0<R\leq1$ and $D_R\subset G$, even if the defining set is treated solely through its supremum. Indeed, every point of $D_R$ belongs to a smaller admissible disk. Its connectedness and intersection with the initial disk give $D_R\subset C$.
+
+Fix $r<R$. On the convex set $D_r$, the fundamental theorem of calculus along a segment and $\|D^2v\|_{\rm op}\leq3$ show that $Dv$ is $3$-Lipschitz. There is a unique continuous extension of the gradient to $\overline{D_r}$, with values in $[a,A]^2$. At any wall point $z$ in $B_r(e)$ this limit $p$ is a supporting slope: pass to the limit in
+$v(y)\geq v(y_n)+Dv(y_n)\cdot(y-y_n)$ for $y_n\in D_r$ tending to $z$, using the continuity of $v$ on $\overline Q$. The upper-wall contact lemma gives $p_1=A$ on the east wall and $p_2=A$ on the north wall. This argument also identifies both components at $e$. In particular $F(y)=v(y)-A(s-2)$ has zero normal derivative on the two straight edges, in the trace sense. It requires no boundary second derivative and no $C^{1,1}$ theorem on the rest of either edge.
+
+\paragraph{Weak reflection.}
+In coordinates $x=y-e$, write $F_-(x)=v(e+x)-A(x_1+x_2)$ on the negative quarter disk, and
+\[
+ \widetilde F(x)=F_-(-|x_1|,-|x_2|)\qquad (|x|<R).
+\]
+For every smooth $\psi$ on the closure of the negative quarter disk of radius $r$ supported away from its circular arc,
+\[
+ \int_{B_r(0)\cap(-\infty,0)^2}DF_-\cdot D\psi
+       =-3\int_{B_r(0)\cap(-\infty,0)^2}\psi .
+\]
+For example integrate first over $x_1<-\eta$, $x_2<-\eta$ within the disk. The circular boundary term vanishes and the two straight boundary terms tend to zero by continuity of the gradient and the just-proved normal trace. The omitted strips have area tending to zero. This proof includes tests nonzero at the vertex.
+
+Given $\phi\in C_c^\infty(B_r(0))$, use the sum of its four coordinate reflections for $\psi$. The four orthogonal changes of variables give
+$\int_{B_r(0)}D\widetilde F\cdot D\phi=-3\int_{B_r(0)}\phi$.
+Here $\widetilde F$ is Lipschitz on compact subdisks, and its weak gradient is the reflected gradient off the axes, as follows directly from Lipschitz composition. Thus
+\[
+ H(x)=\widetilde F(x)-\tfrac34|x|^2
+\]
+is distributionally harmonic on every $B_r(0)$ and hence on $B_R(0)$. Weyl's lemma identifies its continuous representative with a smooth harmonic function. Restoring the affine term gives the analytic Poisson extension $v_{\rm ext}(e+x)=\widetilde F(x)+A(x_1+x_2)$.
+
+\paragraph{Symmetry and traceless Hessian.}
+The reflections give evenness of $H$ in each coordinate. Coordinate interchange follows from uniqueness of the square minimizer under interchange. Together these symmetries include conjugation and a quarter turn. On the simply connected disk take $H=\Re h$ for holomorphic $h$, normalized by $\Im h(0)=0$. Writing $z=x_1+ix_2$, equality of real parts gives $h(\bar z)=\overline{h(z)}$ and $h(iz)=h(z)$, since the possible imaginary constants vanish at $0$. Therefore all Taylor coefficients are real and only powers divisible by four occur. In particular
+\[
+ v_{\rm ext}(e+x)=v(e)+A(x_1+x_2)+\tfrac34|z|^2
+                      +\sum_{k\geq1}c_k\Re(z^{4k}),\qquad |z|<R.
+\]
+The series and its derivatives converge locally uniformly. The holomorphic function
+$f=h''=H_{11}-iH_{12}$ vanishes to order at least two at $0$ (including the case $f\equiv0$). Its modulus equals $\|D^2v_{\rm ext}-\tfrac32I\|_{\rm op}$, since the latter matrix is symmetric with trace zero. In every open quadrant the Hessian of the extension is orthogonally conjugate to that of $v$ at the corresponding type. Its eigenvalues belong to $[0,3]$, and continuity gives the same bound on the axes. Thus $|f|\leq3/2$ on $B_R(0)$. Applying the order-two Schwarz lemma to $2f(\rho z)/3$ on the unit disk for $0<\rho<R$ and passing to $\rho\uparrow R$ yields
+\[
+ \left\|D^2v_{\rm ext}(e+x)-\tfrac32 I\right\|_{\rm op}
+           \leq \tfrac32\frac{|x|^2}{R^2}\qquad(|x|<R).
+\]
+
+\paragraph{Continuation.}
+The gradient at the center is $Ae$. Integrating the preceding estimate along the radius to a point of distance $t<R$ gives
+\[
+ \big|Dv(e+x)-Ae-\tfrac32x\big|\leq\frac{t^3}{2R^2},\qquad
+ |Dv(e+x)-Ae|\leq\tfrac32t+\frac{t^3}{2R^2}\leq 2R
+ \quad(e+x\in D_R).
+\]
+Suppose $R<1/2$ and put $\delta=1-2R>0$. Every point of $D_R$ has both gradient coordinates at least $a+\delta$. For any $z\in D_R$ and $y\in Q$ with $|y-z|<\delta/3$, the segment from $z$ to $y$ cannot leave $C$. Indeed, before first exit the segment is in $C$, hence its gradient changes by at most $3$ times distance from $z$. At a putative first exit the interior continuity of $Dv$ leaves both coordinates strictly above $a$. A neighborhood of that point lies in $G$ and meets $C$, hence belongs to the same component, a contradiction. Thus the entire $\delta/3$ neighborhood of $D_R$ relative to $Q$ belongs to $G$.
+
+Choose $0<\eta<\min(1-R,\delta/3)$. Every $y\in D_{R+\eta}\setminus D_R$ lies on an inward-pointing ray from $e$; on that ray there are points $z\in D_R$ with $|y-z|<\delta/3$. Hence $D_{R+\eta}\subset G$, contradicting the definition of $R$. We conclude $R\geq1/2$. The original quarter disk $D_{1/2}$ is consequently positive and consists of singleton leaves, with $a<v_i<A$, the displayed analytic expansion, and
+\[
+ \lambda_{\min}(D^2v(y))\geq\tfrac32(1-4|y-e|^2),\qquad y\in D_{1/2}.
+\]
+The radius assertion concerns the open disk; it requires no positive lower curvature bound on its circular boundary.
+\section{The critical diagonal and the release interface}
+The disk theorem holds at each admissible parameter. The additional diagonal field in the release concerns only the critical minimizer. Write $S=S_*$, $a_*=1/(2S)-3S/4$, $b=S/2$, $L=1/(2\sqrt{2})$, and $g(t)=v_{a_*}(t,t)$ on $[0,1]$. The Chapter~2 inputs are $0<S\le\sqrt{2/3}$, the exact zero set $\{y_1+y_2\le S\}$, and the absence of paid two-ended chords at onset. In particular $0<b<1-L$.
+
+\paragraph{All paid critical diagonal points are singletons.}
+Fix $b<t<1$. At $x=(t,t)$ the unique gradient is $p=(q,q)$ by symmetry and interior differentiability. Here $q>0$ by monotonicity, since a zero gradient would realize the global minimum zero. The supporting plane and its closed contact set are invariant under interchange of the coordinates. A positive-dimensional contact set through this paid point must be a segment whose closure reaches the boundary by MRZ Theorem~1.1. Its line is invariant under interchange and hence diagonal or antidiagonal. On the antidiagonal, reflection of a boundary contact gives a distinct second boundary contact, contrary to the critical no-chord conclusion. On the diagonal the segment must reach $(0,0)$ or $(1,1)$. The former would make $g$ affine with slope $2q>0$ on part of its zero interval. The latter would make $g$ affine inside the open northeast disk, where its Hessian is positive definite. Both are impossible. This uses the disk only after its independent proof.
+
+\paragraph{Witnesses on closed integration intervals.}
+The open singleton theorem gives smoothness near each $(t,t)$ for $b<t<1$. For $H=D^2v_{a_*}(t,t)$ and the unit vectors $n=(1,1)/\sqrt{2}$, $d=(1,-1)/\sqrt{2}$, we have
+\[
+0\le g''(t)=2n^THn=6-2d^THd\le 6.
+\]
+For $1-L<t<1$ the disk lower bound gives $d^THd\ge\tfrac32[1-8(1-t)^2]$. At $t=1-L$ the improved bound on $g''$ becomes the preceding global bound $6$. Define $G_1=g'$ on $(b,1)$ with $G_1(b)=0$ and $G_1(1)=2(a_*+1)$. The left value follows from interior differentiability and the triangle of zero utility, the right value from the analytic corner gradient. The mean value theorem makes $G_1$ $6$-Lipschitz on $(b,1)$, and hence on the closed interval by continuity. Define $G_2=g''$ on $(b,1)$, $G_2(b)=0$ and $G_2(1)=3$, the last value agreeing with $D^2v_{a_*}(1,1)=\tfrac32 I$ after affine correction and reflection. Extend $G_1,G_2$ arbitrarily outside $[b,1]$, for example by zero. Then $G_2$ is interval integrable,
+\[
+G_1(1)-G_1(b)=\int_b^1G_2(t)\,dt,
+\quad G_2\le6\ \text{on }[b,1-L],\qquad
+G_2(t)\le6-3[1-8(1-t)^2]\ \text{on }[1-L,1].
+\]
+These representatives realize every endpoint convention in the Lean diagonal field, without restricting a planar almost-everywhere identity to a line.
+
+\begingroup\raggedright\paragraph{Scope of the rc3 record.}
+In \texttt{Bridges/\allowbreak Ch2Ch44ToCh4NE\allowbreak DiskBridge.lean}, \texttt{Ch4NEDisk\allowbreak PDEInterface M} stores a real \texttt{R\_max}, its positivity, \texttt{hContinuation\allowbreak Extendable}, and \texttt{hDiagonalEigen\allowbreak GivenHalf}. For $0<R<1/2$, the continuation field takes the hypothesis $3r/2+r^3/(2R^2)<1$ for every $r\in[0,R]$ and returns $R\ne R_{\rm max}$. The last field takes $1/2\le R_{\rm max}$ and returns the two functions with the preceding integral, integrability, endpoint, and pointwise bound conditions. The record has no parameter $a$, upper bound $R_{\rm max}\le1$, definition of a supremum, or identity relating its radius to the gradients of $M.v$. Its diagonal functions likewise have no recorded identity as derivatives of $M.v$. For an actual realization choose the radius defined in the disk proof at $a_*$ and take $G_1,G_2$ above. A theorem for the full family should separately quantify $a$, define $R(a)$ from $v_a$, and expose the reflected function and its PDE. The Chapter~2 model's convexity, symmetry, and variational minimality fields are quantified at $a>0$. Its separate uniqueness field also covers candidates at $a=0$; an application at zero requires identifying the genuine zero-parameter minimizer and its needed properties.
+
+\paragraph{What the released kernels cover.}
+The open-product lemma in \texttt{Ch4/\allowbreak Northeast\allowbreak DiskCore.lean} derives an interior singleton from the boundary comparison and the no-interior-segment premise. Other kernels give the order-two Schwarz bound for a supplied holomorphic Hessian representative, radial integration for supplied derivative bounds, and a supremum lemma for a supplied extensible radius predicate. \texttt{Ch4/\allowbreak ProOpen2NE\allowbreak DiskClosures.lean} verifies cancellation for the individual homogeneous modes $1,2,3$, the segment margin from an already given two-point gradient estimate, and the diagonal curvature inequality from trace, symmetry, and transverse curvature. The bridge uses the scalar radial bound and its input interface to conclude $R_{\rm max}\ge1/2$ and the critical upper bound. The linked statements do not themselves construct the singleton region, reflected weak solution, harmonic series, or gradient continuation from the minimizer. The constructions in this note supply mathematical proofs for those steps. An end-to-end Lean implementation would still have to represent those objects and connect the analytic proofs to the economic functional.
+\par\endgroup
+\section{Intermediate statements for formalization}
+The following statements give concrete inputs and outputs for a model-linked successor to the release interface. All differential operators and distances in these statements use the Euclidean inner product. For Lean pairs with a product supremum norm one can state the estimates componentwise in squared Euclidean distance, or use a Euclidean space type.
+\begin{enumerate}\setlength{\itemsep}{4pt}
+\item \textbf{Sorted slope bound.} For the original minimizer and its inward affine correction, increasing rearrangement in either coordinate preserves convexity and obstacle admissibility and weakly decreases the energy. The two coordinatewise monotonicities yield the closed-square difference bound and $0\le v_i\le A$ in $Q$.
+\item \textbf{Contact exclusion and upper wall.} A cap at a supporting boundary point satisfies (1). Every $p\in(a,A)^2$ has a unique interior contact. A supporting $p$ touching an upper side with tangential coordinate in $[a,A]$ has normal coordinate at least $A$.
+\item \textbf{Uniform seed.} Diagonal allocation coverage and coordinate interchange imply $\lim_{t\uparrow1}Dv(t,t)=Ae$. Coordinatewise forward differences prove $\lim_{Q\ni y\to e}Dv(y)=Ae$ and produce $r_0>0$ with $D_{r_0}\subset G$.
+\item \textbf{Localization on a saturated product face.} For $p=(A,b)$ with $a<b<A$ define the Borel map $\tau(b)$ of Section~3. At almost every interior preimage, $3-\Delta v$ has the sign of $3-d(\tau(b))$, and the boundary density on the face vanishes. Apply the signed-pushforward identity separately on both sign sets. With the open product square and the remaining faces, conclude $\sigma|_{F^{-1}((a,A]^2)}=0$.
+\item \textbf{Corner component.} On $G$ one has $\Delta v=3$ in distributions. Its component $C$ containing $D_{r_0}$ is swap invariant, has $a<v_i<A$, and consists of paid singletons.
+\item \textbf{Gradient trace and weak reflection.} For $D_r\subset C$, $r<1$, $Dv$ extends with Lipschitz constant $3$ to $\overline{D_r}$. The traces are supporting slopes. The cap gives exact normal derivatives. The explicit fold of the affine correction solves $\Delta\widetilde F=3$ against all compactly supported disk tests.
+\item \textbf{Holomorphic Hessian.} Weyl's lemma and normalization of the conjugate give $H=\Re h$ with real $4k$ modes, $f=h''$, $f(0)=f'(0)=0$. The Euclidean operator norm of the traceless Hessian equals $|f|\le3/2$ also on the reflected axes.
+\item \textbf{Geometric continuation.} Define $R(a)=\sup\{r\in(0,1]:D_r\subset G\}$. Integrate the Schwarz estimate on each radial segment. At any $x\in C$ with both coordinates of $Dv(x)$ at least $a+\delta$, the open relative ball $Q\cap B_{\delta/3}(x)$ lies in $C$, by first exit. Apply this statement to every $x\in D_{R(a)}$ when $R(a)<1/2$ to contradict the radius definition.
+\item \textbf{Critical-model adapter.} Apply the preceding theorem at $a_*$ and use the two Chapter~2 facts about the zero triangle and two-ended chords to identify $G_1,G_2$ in Section~5. The abstract continuation field follows from the radius argument at $R=R(a_*)$; for $R\ne R(a_*)$ its conclusion already holds.
+\end{enumerate}
+
+\paragraph{Assessment of the manuscript.} F06 pp.~15--19 already give the open-product comparison, slope comparison, diagonal corner cap, product balance, reflection idea, harmonic expansion, Schwarz estimate and radial integration. The alternative diagonal initialization in Section~2 avoids a limiting vertex support. Section~3 restricts the saturation analysis to the two high-product faces; its measurable height selector supplies the sign argument used in outline by the manuscript. Section~4 uses a closed tangential interval to handle wall endpoints of an interior-only radius predicate. This addresses the possible loss of a strict tangential trace before applying Schwarz. The fourfold test identity includes the vertex, and the first-exit argument supplies the two-point estimate needed for extension. Section~5 identifies genuine diagonal derivatives rather than unrestricted real functions. These additions justify the indicated mathematics without claiming a new end-to-end Lean build.
+
+\paragraph{Uniqueness and the arc.} Global economic minimality selects a unique $v_a$, and its restriction and its specified reflection are unique. For a local quarter disk, even the center value, center gradient and straight-wall data do not determine the harmonic coefficients. For example adding $c\Re z^4$ to the affine-corrected radial quadratic preserves those data and the Poisson equation, and preserves strict convexity on a sufficiently small disk. The result concerns an open radius $1/2$ and supplies no claimed optimality of that radius.
+
+\paragraph{Sources.} F06, \emph{\emph{Complete mathematical manuscript, v1.0-rc3 (archived in companion monograph \texttt{full\_monograph.pdf})}}, pp.~15--20; \emph{rc3 release source (archived in companion monograph \texttt{full\_monograph.pdf})}, especially the two Chapter~4 kernels and the bridge in Section~5; and \emph{rc3 repair matrix (archived in companion monograph \texttt{full\_monograph.pdf})}, P0-C2 and PRO-OPEN-2. R. J. McCann, C. Rankin, and K. S. Zhang, \href{https://arxiv.org/html/2412.15505v4}{\emph{The monopolist's free boundary problem in the plane}, arXiv:2412.15505v4}, Theorem 1.1, Remark 1.9, equation (28), Theorem A.6 and Corollary A.8.
+\end{document}

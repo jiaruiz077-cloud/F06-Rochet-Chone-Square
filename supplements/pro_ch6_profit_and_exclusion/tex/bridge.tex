@@ -1,0 +1,21 @@
+\subsection{Comparison with a single product direction}
+The signed measure also explains which restricted menu supplies the candidate benchmark away from the square. Fix a unit $u$, set $s=u\cdot y$ and $\alpha=u\cdot b$. Suppose the scalar score has density $h$ and distribution function $H$. Suppose the optimal seller restricted to products $pu$, $p\ge0$, has allocation
+\[
+ p(s)=\left(\alpha+s-\frac{1-H(s)}{h(s)}\right)_+
+\]
+with upper active interval $s>t$, an interior cutoff and $h$ positive and continuous at $t$. For example, monotonicity of the displayed positive part ensures feasibility and a zero crossing gives the cutoff. These conditions avoid imposing a regular scalar market on all correlated laws. Optimality in the stated case follows by the same one-dimensional integration by parts used for the square.
+
+Let $C_t=K\cap\{s\le t\}$ and let $\mu$ be the full signed measure of Theorem~\ref{thm:weighted}. The divergence theorem gives, for smooth $g$,
+\[
+ \int_K g(s)\,d\mu=\int [g(s)-(\alpha+s)g'(s)]h(s)\,ds .
+\]
+Using cutoffs approaching $\mathbf1_{s\le t}$ and $s\mathbf1_{s\le t}$ gives
+\[
+ \mu(C_t)=H(t)+(\alpha+t)h(t)=1,\qquad
+ \int_{C_t}s\,d\mu=t(\alpha+t)h(t)-\alpha H(t).
+\]
+The projection of $\mu$ has no atom at $t$ since $(\alpha+s)h(s)$ is continuous there (its distributional derivative is a measure). The scalar envelope is $\mathbb Ep=(\alpha+t)(1-H(t))$, by integrating the virtual valuation on its active interval. Thus, under the full-dimensional localization hypotheses, the difference between the unrestricted and one-direction marginal profits in the direction $u$ is
+\[
+ \int_{Z_b\triangle C_t}|s-t|\,d\mu .
+\]
+The measure here is signed. Nonnegativity of its restriction to the exchanged regions suffices to make the differentiation premium locally nondecreasing. Positivity on a known container yields the usual stability bound when its projected density is bounded. Without that sign, the equal-mass and first-moment identities still hold but do not imply such an ordering. In particular this argument supplies no general identification of a geometric bifurcation from equality of two slopes.

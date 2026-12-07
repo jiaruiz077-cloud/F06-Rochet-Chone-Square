@@ -1,0 +1,232 @@
+{
+  "schema_version": "f06-wave26-formal-evidence-boundary-matrix-v1",
+  "supersedes": [
+    "retired Wave 25 premise-chain summary (archived privately; removed from public tree)"
+  ],
+  "retracted_claims": {
+    "D_UNCLOSED_ORIGINAL_MATH_eq_0": "WITHDRAWN in Wave 26 (v1.0-rc6). FormalLean interfaces isolate genuine external literature theorems AND F06 paper-proved analytic/PDE/variational hypotheses as typed structure fields rather than unconditionally eliminating all analytic proofs from the type signatures.",
+    "headline_end_to_end_unconditional_claims": "Replaced by exact per-chapter evidence separation distinguishing (A) machine-verified Lean theorems, (B) external literature inputs, (C) paper-proved PDE/variational fields, (D) paper-only results, and (E) externally replayed exact-rational numerical certificates."
+  },
+  "formal_suite_target": {
+    "lean_version": "leanprover/lean4:v4.36.0",
+    "module_count": 52,
+    "v7_modules_preserved": 30,
+    "theorem_and_lemma_decls_expected": 512,
+    "public_theorems_expected": 275,
+    "receipt_file": "formal/verification_receipt_v12_wave26.json",
+    "ch45_independent_of_ch44_closures": true
+  },
+  "evidence_classes": {
+    "A_MACHINE_VERIFIED_UNCONDITIONAL": "Proved inside Lean 4.36.0 from concrete definitions/axioms <= {propext, Classical.choice, Quot.sound} with zero domain-specific PDE assumptions.",
+    "B_EXTERNAL_LITERATURE": "Published external theorem (MRZ v4 arXiv:2412.15505v4, MRZ-Reg 2025 arXiv:2303.04937, Weyl/classical real analysis) passed as typed fields.",
+    "C_PAPER_PROVED_INTERFACE_HYPOTHESIS": "Analytic, PDE, boundary-trace, or variational bridge obligation proved on paper in full_monograph.tex or paper/pro_closures/, passed as a typed Lean structure field or hypothesis rather than mechanized from first principles.",
+    "D_PAPER_ONLY": "Classical mathematical proof in paper/full_monograph.tex not formalized in Lean 4.",
+    "E_EXTERNAL_EXACT_RATIONAL_NUMERICAL": "Exact Python fractions.Fraction / interval replay in numerical/ (kernel-checked rational bracket/margin transfers in Ch3_6 take hlS/hSu as real hypotheses)."
+  },
+  "chapters": [
+    {
+      "section": "Ch. 2 (Threshold, Continuation & Uniqueness)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch2.CleanMRZThresholdClosure",
+        "F06FormalEconLab.Ch2.MRZCoreClosure",
+        "F06FormalEconLab.Ch2.VariationalGrounding",
+        "F06FormalEconLab.Ch2.ThresholdMain"
+      ],
+      "machine_verified": [
+        "clean_symm_of_unique_minimizer",
+        "clean_zeroDiagNbhd_of_mrz_thm1_1_1",
+        "clean_diag_leaf_structure_two_points",
+        "clean_diagSecondDerivBound",
+        "unique_critical_threshold_of_clean_mrz"
+      ],
+      "external_literature_fields": [
+        "hLip (MRZ v4 Lemma A.1)",
+        "hMRZ_Thm1_1_1_ZeroDichotomy (MRZ v4 Thm 1.1(1))",
+        "hNoPaid2DFace (MRZ v4 Prop 2.3-2.4)",
+        "hDiagDiff / hDiagGradCont (MRZ v4 Thm 1.1 interior C^1)",
+        "hMRZ_Thm1_1_23_Diag (MRZ v4 Thm 1.1(2)+(3))"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "hMRZ_Eq1_SWCut & hMRZ_Eq1_CornerCut (variational cut disintegration + trace/divergence identities)",
+        "hIBP_MaxPerturb, hIBP_InnerProfile, hIBP_CornerQuadratic (smooth/Lipschitz integration by parts identities)",
+        "hZeroGradRigidity & hRCIntegrable & hRademacher",
+        "IsLipschitzOnSquare competitor class (W^{1,2} homothetic dilation density sits in classical analysis)"
+      ],
+      "remaining_gap_summary": "Discharges all 6 legacy F06 shortcuts (hSymm, hZeroDiagNbhd, hMRZ_DiagLeafStructure, E.Finite, hSWChordSlope, hInnerEq, hContinue, hClassify, hSmallBarrier, hLargeParam) inside Lean above Ch2CleanOriginalModel fields."
+    },
+    {
+      "section": "Ch. 3 (Pentagon L2 Reduction & Free vs Clamped Cones)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch3.ProjectionCertCore",
+        "F06FormalEconLab.Ch3.ConvexGradientProjectionGrounding",
+        "F06FormalEconLab.Bridges.Ch2ToCh3ProjectionBridge"
+      ],
+      "machine_verified": [
+        "ch3FieldF_outer_wall_zero_flux_and_div_one",
+        "ch3TargetField_kappa_eq_shifted",
+        "coneProjection_orthogonality_and_moreau_gap",
+        "pairedCert_exact_identity_and_soundness",
+        "free_vs_clamped_polar_counterexample",
+        "free_cone_moreau_vs_clamped_paired_bundle",
+        "exists_unique_isConeProjection_ch3FreeConvexGradCone",
+        "ch3_economicU_minimizes_exteriorEnergy_and_isConeProjection",
+        "ch2_rochet_chone_threshold_transfers_ch3_bracket"
+      ],
+      "external_literature_fields": [
+        "MRZ exterior cut disintegration at r = 1/8"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "Ch3FreePentagonDivClass (2D divergence/IBP & cut-trace identity for exterior potential energy)",
+        "H^1(D) to IsLipschitzOnSquare competitor density"
+      ],
+      "remaining_gap_summary": "Hilbert-space Moreau & paired-cone theory is unconditional in Lean; connecting physical U_a on pentagon D_r uses Ch3FreePentagonDivClass."
+    },
+    {
+      "section": "Sec. 3.6 (Exact Rational Certificates & Stage 8 Repair)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch3_6.ActualStage8AndPeelingCerts",
+        "F06FormalEconLab.Ch3_6.CertificateLegalityKernel",
+        "F06FormalEconLab.Ch3_6.PolygonCoverageAndEndpointKernel"
+      ],
+      "machine_verified": [
+        "checkBracketTransferQ_sound",
+        "outward_decimal_enclosure_sound",
+        "stage8_actual_trial_cut_signs_verified",
+        "stage8_repaired_hinge_norm_trial_cut_signs_verified",
+        "paid_prefix_peeling_three_steps_margin_verified",
+        "dec6_1917_ch23_baseline_bracket_verified",
+        "paid_prefix_peeling_ch45_bracket_verified",
+        "pro_cubic_ne_disk_ch45_bracket_verified",
+        "checkPolygonAreaCoverQ_sound"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "hlS and hSu real-parameter hypotheses on sSup(paidSWChordSums M.v) passed into Ch3_6 bracket theorems",
+        "checkPolygonAreaCoverQ_sound checks positive orientation & area sum, not full topological disjoint partition cover"
+      ],
+      "external_numerical_chains": {
+        "ch23_core_unconditional": {
+          "bracket_S": ["57622/100000", "59239703/100000000"],
+          "bracket_a_exact": ["9471972765415373/23695881200000000", "2509778837/5762200000"],
+          "outward_8dec": ["0.39973076", "0.43555914"],
+          "ancestry_and_repair": "Round 4 (28487/50000 -> 28497/50000) replayed via verify_round4_anchor.py; 19:17 BJT (0.57622) replayed from raw meshes via historical_recovery/replay.py --full-ancestry; Stage 8 Core repaired for direct-hinges.json norm error (margin > 2.56004e-12). Zero Sec. 4.5 dependency."
+        },
+        "sec45_enhanced_peeling": {
+          "bracket_S": ["11527107/20000000", "29619683/50000000"],
+          "bracket_a_exact": ["2368023136938533/5923936600000000", "401377412631653/922168560000000"],
+          "outward_8dec": ["0.39973809", "0.43525385"],
+          "outward_8dec_conservative_display": ["0.39973809", "0.43525386"],
+          "ancestry_and_repair": "Full ancestry reconstructed L0=57634877/100000000 -> 11527107/20000000 via historical_recovery/replay.py --peeling --full-ancestry; Stage 8 Poisson repaired (margin > 5.18762e-12). Explicitly requires BOTH Sec. 4.5 weak Poisson Delta U = 3 AND upper-wall matching normal trace (p - F)·n = 0."
+        },
+        "pro_interior_cubic_crosscheck": {
+          "bracket_S": ["57630/100000", "29619683/50000000"],
+          "bracket_a_exact": ["2368023136938533/5923936600000000", "100363493/230520000"],
+          "outward_8dec": ["0.39973809", "0.43537868"],
+          "dependency": "Pure-stdlib verified in verify_wave26_certificates.py (160,370 primal triangles under strict radial condition in B_{1/2}(1,1), cubic bubbles vanishing on triangle edges with debit 144333/10737418240000). Requires interior Laplacian Delta U = 3 only (no physical upper-wall flux terms)."
+        },
+        "negative_controls": [
+          "Stage 8 open-cut (-1,-1) pairing = 433209708038074293530733450451/3e36 > 0 (falsifies free-cone K^circ membership)",
+          "PREFIX_RUNS=0 guard fails non-zero cleanly"
+        ]
+      }
+    },
+    {
+      "section": "Sec. 4.4 (Open Upper-Edge C^{1,1} Closure)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch4_4.RearrangementAndIntegralClosure",
+        "F06FormalEconLab.Ch4_4.ConcreteAffineLiftAndC11Closure",
+        "F06FormalEconLab.Ch4_4.FullRearrangementAndSliceClosure",
+        "F06FormalEconLab.Audits.TiltedSectionScalingObstruction"
+      ],
+      "machine_verified": [
+        "unitFlip_measurePreserving",
+        "signReflect_measurePreserving",
+        "evenReflect_real_integral_minimality",
+        "ch44_hUpperSlope_of_classical1D",
+        "ch44_squareFTCAndSliceAnalysis_of_generic",
+        "concrete_affine_lift_witness",
+        "ch44_sharp_quadratic_growth_128",
+        "ch44_upper_boundary_c11_fderiv_sharp_of_classical_inputs",
+        "tiltedPlane_slab_and_height_blowup"
+      ],
+      "external_literature_fields": [
+        "Classical1DPolyaSzegoDirichlet (1D Polya-Szego / Hardy-Littlewood inequalities; untilted comparison only)"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "Ch44GenericAnalysisInputs (generic subgradient existence, frame volume, rotated Fubini FTC, 2D divergence identity hSquareFTC)",
+        "Note: 128(3 + 2a/d) is a valid quadratic growth constant, NOT sharp (32(3 + 2a/d) also holds)."
+      ]
+    },
+    {
+      "section": "Sec. 4.5-4.6 (Northeast Poisson Disk)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch4.NortheastPoissonDiskClosure",
+        "F06FormalEconLab.Ch4.WeylHarmonicDiskClosure",
+        "F06FormalEconLab.Bridges.Ch45NortheastDiskBridgeClosure"
+      ],
+      "machine_verified": [
+        "weyl_lemma_harmonicOnNhd_of_weak_harmonic",
+        "neFoldedH_weakHarmonicOnDisk",
+        "holomorphic_quarter_turn_kills_second_and_third_deriv",
+        "traceless_hessian_schwarz_lemma_and_eigenvalue_bound",
+        "ch45_first_exit_forces_neMaxRadius_ge_half",
+        "ch45_onset_upper_bound_without_hWeylDisk"
+      ],
+      "external_literature_fields": [
+        "Ch45PublishedMRZInputsWithoutWeyl.hInteriorDiff, hMRZ_subsingleton, hHighProdOpen, hGradContOnOpen"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "hGradLipOnSegment (MRZ + F06 paper-proved derivation: MRZ Poisson regularity holds on the open singleton-leaf region while extension across partially saturated product faces in highProductRegion is proved in F06_Northeast_Poisson_Disk.tex)",
+        "hQuarterNeumann (... -> NeQuarterWeakNeumann Mmin.v a R) encoding weak Laplacian + physical upper-wall normal trace",
+        "hDiagonal (1D FTC along diagonal & second-derivative bounds <= 6 and transverse eigenvalue improvement)",
+        "hUpperSlope (when grounding Ch2OriginalModel; Ch45MinimizerAt itself permits a = 0)",
+        "Paper companion reductions (F06_Northeast_Poisson_Disk.tex): singleton-to-highProductRegion Poisson extension, wall normal trace, and Hessian component identification with D^2 Mmin.v"
+      ]
+    },
+    {
+      "section": "Sec. 4.7 & Ch. 5 (Higher Dimensions & Two-Coordinate Barrier)",
+      "lean_modules": [],
+      "paper_only_results": [
+        "Sec. 4.7 n-dimensional open product share >= [n/(n+1)]^n",
+        "Ch. 5 two-coordinate barrier lower bound a_* >= 0.03611012498..."
+      ]
+    },
+    {
+      "section": "Ch. 6 & Sec. 6.4 (Marginal Profit Excess & One-Ended Bunching)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch6.MarginalProfitDefs",
+        "F06FormalEconLab.Ch6.MarginalProfitCore",
+        "F06FormalEconLab.Ch6.ProSquareClosures",
+        "F06FormalEconLab.Ch6_4.Ch64Main",
+        "F06FormalEconLab.Bridges.Ch2ToCh64BridgeDefs",
+        "F06FormalEconLab.Bridges.Ch2ToCh64Bridge"
+      ],
+      "machine_verified": [
+        "pro_diff_premium_integral_eq_one_over_54",
+        "zeroSet_interior_pos_of_squareSymmetry",
+        "positiveAreaOneEndedBunching",
+        "positiveAreaOneEndedBunching_below_ch2_threshold"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "Ch6FirstMomentIdentity (hZeroMuMassOne, hZeroAreaLeOneThird, hZeroBarycenterEqGlobalMoment)",
+        "Ch6ZeroCutExteriorLocalization (hExtNonneg, hExtSelfZero, hExtAffineZero)",
+        "Ch64BridgeInputs & Ch64BridgeBranchInputs (F continuous selection, boundaryOffZMeasure, hBoundaryPushforwardZero, hWestPushforwardAC on 0 < a <= a_*)"
+      ]
+    },
+    {
+      "section": "Ch. 7 (Supercritical Welfare, Seam Bunching & O'Brien Remark 4.5)",
+      "lean_modules": [
+        "F06FormalEconLab.Ch7.WelfarePhaseTransitionDefs",
+        "F06FormalEconLab.Ch7.WelfarePhaseTransitionCore",
+        "F06FormalEconLab.Ch7.WelfareClosures"
+      ],
+      "machine_verified": [
+        "ch7_welfare_decomposition_and_euler_profit_eq_cost",
+        "ch7_supercritical_primitives_and_asymptotics",
+        "ch7_seam_one_ended_bunching_positive_area"
+      ],
+      "paper_proved_interface_hypotheses": [
+        "Ch7SeamPDEInterface (hBoundaryReach, hSingletonWeakPoisson with economic seam flux -2 * innerProfileDeriv a SStar * int phi - 3 * int phi, and hUniqueCont)"
+      ]
+    }
+  ]
+}

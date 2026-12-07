@@ -1,0 +1,247 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array,booktabs,graphicx,xcolor}
+\usepackage[authoryear,round]{natbib}
+
+\definecolor{linkblue}{HTML}{1B4F72}
+\usepackage[
+  colorlinks=true,
+  linkcolor=linkblue,
+  citecolor=linkblue,
+  urlcolor=linkblue,
+  pdfauthor={Jiarui Zhang},
+  pdfcreator={},
+  pdfproducer={},
+  pdftitle={A Unique Bunching Threshold in the Rochet-Chone Square Model: Executive Research Summary}
+]{hyperref}
+
+\linespread{1.06}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Qdom}{Q}
+\newcommand{\calH}{\mathcal{H}}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\curl}{curl}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\symdiff}{\triangle}
+\DeclareRobustCommand{\code}[1]{{\ttfamily\def\_{\textunderscore\allowbreak}\def\/{/\allowbreak}#1}}
+
+\title{\Large\bfseries A Unique Bunching Threshold in the\\
+Rochet--Chon\'e Square Model: Executive Research Summary}
+
+\author{
+  {Jiarui Zhang}\thanks{Independent Researcher. ORCID: \href{https://orcid.org/0009-0007-3220-6520}{0009-0007-3220-6520}; Email: \href{mailto:jiaruiz077@gmail.com}{jiaruiz077@gmail.com}. Executive research summary accompanying the standalone research paper (\code{full\_monograph.pdf}) and companion proofs (\code{paper/pro\_closures/}); formal status \code{scientific\_acceptance: NOT\_GRANTED}. Repository: \url{https://github.com/jiaruiz077-cloud/F06-Rochet-Chone-Square}.}
+}
+
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study the critical transition for two-ended paid bunching in the two-dimensional quadratic-cost Rochet--Chon\'e screening model on translated squares $(a,a+1)^2$, $a>0$, without imposing global $C^{1,1}(\overline{Q})$ regularity as a standing hypothesis. Using unconditional interior structure and localization theorems of McCann, Rankin, and Zhang (\citealp{mccann2026freeboundary}, \texttt{arXiv:2412.15505v4}), we prove existence and uniqueness of a critical shift $a_* > 0$ such that paid two-ended bunching chords occur precisely on $(a_*, \infty)$, governed by the Rochet--Chon\'e / McCann--Zhang threshold identity $a_* = \frac{1}{2S_*} - \frac{3S_*}{4}$ at a universal anti-diagonal sum $S_* \in (0, \sqrt{2/3})$ derived from $\frac{3}{2}t_a^2 + 2a t_a = 1$. We reduce $S_*$ to a single $L^2(D_r;\mathbb{R}^2)$ convex-gradient projection problem on a fixed pentagon (\texttt{Ch3PentagonL2}), prove two-sided analytical bounds $0.03611012 < a_* \le 1.10035742$, establish open upper-edge $C^{1,1}$ regularity via even reflection adapting \citet[Theorem~6 and Lemma~9]{mccann2025c11} with quadratic growth constant $128(3 + 2a/d)$ (explicitly non-sharp; $32(3+2a/d)$ also holds) and Fr\'echet derivative binding, solve the open product square $(a,a+1)^2$ ($\ge 4/9$ buyer share, $\ge [n/(n+1)]^n$ in $\R^n$) and northeast quarter-disk ($R_{\max} \ge 1/2$ for all $a \ge 0$, proved strictly independently of \S4.4), prove an exact marginal-profit excess formula whose weighted symmetric-difference excess vanishes precisely on $[a_*,\infty)$, prove positive-area one-ended bunching for every $0 < a \le a_*$, and derive supercritical welfare primitives showing logarithmic profit excess $\Pi(a) - a^2 = \frac{1}{4}\log a + O(1)$ and served-buyer deadweight loss $D(a) = \frac{1}{4}\log a + O(1)$, so that the normalized profit remainder $\Xi(r) = (\Pi(a)-a^2)/r = \frac{\log r}{4r} + O(r^{-1})$ ($r = \sqrt{2}\,a$) answers the $O(r^{-1})$ upper-bound question in \citet[Remark~4.5]{obrien2026sellers} via \citet[Theorem~1.1(1), Eq.~(8)]{obrien2026sellers} in the negative alongside birth scaling exponents, seam bunching, and equal-quantity nonlinear tariffs. Separate exact-rational primal--polar certificates enclose $a_*$ within exact rational bounds whose strictly outward-rounded 8-digit decimal enclosures are $(0.39973076, 0.43555914)$ unconditionally on Chapters~2--3 (width $< 0.0358284$) and $(0.39973809, 0.43525386)$ conditionally on \S4.5 weak Poisson $\Delta U = 3$ and upper-wall normal trace $(p-F)\cdot n = 0$ (width $< 0.0355158$; an interior-only NE-disk cubic cross-check under the strict radial condition gives $(0.39973809, 0.43537868)$; heuristic finite-grid extrapolations near $0.405$ are not certified bounds). Free-cone Moreau error balls ($\xi \in K^\circ$) and free convex-gradient cones ($K$) are cleanly separated from zero-trace clamped subcones ($C \subseteq K$, $u(y)=-y_1-y_2 \in K \setminus C$), full historical upstream reconstruction of $0.56994 \to 0.57622 \to 0.57635535$ is replayed cleanly, the Stage~8 direct-hinge squared-norm rounding defect is repaired with exact rational re-verification, Chapter~2 removes unproved model shortcuts, \S4.4 reduces all 18 rearrangement fields to pure 1D P\'olya--Szeg\H{o} inputs and proves $C^{1,1}$ closure from generic FTC primitives, \S4.5 proves Mathlib-only Weyl regularity independently of \S4.4, and a standalone 52-module Lean~4.36.0/Lake project passes \texttt{\#check} and \texttt{\#print axioms} checks over standard axioms only above explicitly audited external interfaces (clearly separating proved statements from hypothesis-indexed interfaces). Complete mathematical proofs appear in \code{full\_monograph.pdf} and \code{paper/pro\_closures/}.
+\end{abstract}
+
+\tableofcontents
+
+\section{Introduction and Scientific Status}
+\label{sec:intro}
+
+The multidimensional screening model of \citet{rochet1998ironing} minimizes a convex quadratic objective over nonnegative convex utilities on convex type sets. On the unit square with uniform buyer types $(a,a+1)^2$, characterizing the free boundary separating customized singleton consumers from lower-dimensional pooled menus has remained open since \citet{armstrong1996multiproduct} and \citet{rochet1998ironing}. \citet{mccann2025c11,mccann2026freeboundary} established interior $C^{1,1}_{\mathrm{loc}}$ regularity, boundary-reaching leaf partitions, and convex-order first-variation disintegration, offering a conditional square classification \citep[Theorem~1.5]{mccann2026freeboundary} under an unproved global $C^{1,1}(\overline{Q})$ assumption and posing the bifurcation threshold as a conjectural expectation.
+
+This executive note summarizes the mathematical conclusions and formal/numerical verification boundaries of the companion research paper (\code{full\_monograph.pdf}) and independent boundary/disk closures (\code{paper/pro\_closures/}); methodology records, five-class evidence matrices, and archival scripts live in \code{methodology/} and \code{numerical/}.
+\begin{itemize}
+\item External published theorems from \citet{mccann2026freeboundary} (\texttt{arXiv:2412.15505v4}) and \citet{mccann2025c11} (\emph{Adv.\ Math.}, \texttt{arXiv:2303.04937}) are isolated in typed interfaces rather than silently assumed.
+\item Analytical bounds give $a_L = 0.03611012498\dots \le a_* \le \sqrt{(2-L)^2 - 3/2} = 1.10035741358\dots$ ($L = 1/(2\sqrt{2})$), while decoupled exact-rational (\texttt{fractions.Fraction}) continuum certificates---with full-ancestry historical reconstruction and Stage~8 \code{direct-hinges.json} repair verified cleanly---narrow $a_*$ to width $< 0.0358284$ (Chapters~2--3 baseline), $< 0.0355158$ (\S4.5-conditional peeling requiring both weak $\Delta U = 3$ and matching upper-wall normal trace), and $< 0.0356406$ (interior-only NE-disk cross-check). Heuristic extrapolations near $a_* \approx 0.405$ are \emph{not} certified bounds, and the width target $0.01$ remains open.
+\item A standalone \texttt{Lean 4.36.0 + Mathlib} Lake project (52 modules, 275 audited public theorems including all \texttt{@[simp] lemma} declarations, 0 \texttt{sorry}, 0 custom axioms, built via \texttt{lake build} and axiom-audited across all public theorems) mechanizes Chapters~2, 3, 3.6, 4.4, 4.5--4.6, 6, 6.4, and 7 above explicitly classified external literature inputs and paper-proved PDE/variational hypotheses (\code{methodology/wave26-formal-evidence-boundary\-matrix.md}); higher-dimensional extensions and the two-coordinate barrier carry classical analytical proofs in \code{full\_monograph.pdf}.
+\end{itemize}
+
+\subsection{Literature Positioning and Independence from the 2026 Boundary Gap}
+\label{sec:literature}
+Compared with classic duality frameworks \citep{daskalakis2017strong,kleiner2019strong} and $C^{1,1}$ structural analyses \citep{figalli2011when,manelli2006bundling,manelli2007multidimensional,carlier2001regularity}, in version~4 of \citet{mccann2026freeboundary} (Remark~1.9) McCann, Rankin, and Zhang withdrew Theorem~4.1 of version~3 because tilted perturbation planes $(h/(2r))(x\cdot\xi+r) + (4h/a)(x\cdot\zeta) + s$ suffer a slab/height ratio blow-up of order $L/a$ near boundary corners as ray length $a \to 0$. Consequently, the global $C^{1,1}$ proofs in Theorems~1.1--1.2 of \citet{chen2026global} (invoking MRZ~v3 Theorem~4.1 via Proposition~2.2 and Lemma~2.6) inherit an unclosed proof gap as written, whereas \citet[Theorem~1.4]{chen2026global} is conditional on $C^{1,1}(\overline{Q})$, \citet[Theorem~1.5]{chen2026global} is unconditional, and \citet{mccann2026hausdorff} obtain unconditional Hausdorff dimension $<2$ singularity bounds without boundary $C^{1,1}$.
+
+Our proofs do not invoke MRZ~v3 Theorem~4.1 or \citet[Theorems~1.1--1.2]{chen2026global}, and explicitly decline MRZ~v4 \citep[Assumption~1, Theorem~1.5]{mccann2026freeboundary}. In \S4.4, even reflection across the north and east edges maps every open upper-edge point strictly into the interior of $D=(-1,1)^2$ at positive distance $d>0$, where only the \emph{untilted} interior comparison estimates of \citet[Theorem~6 and Lemma~9]{mccann2025c11} apply uniformly in $d$ (formally contrasted in \code{Audits/TiltedSection\-ScalingObstruction.lean}). \code{FullRearrangementAnd\-SliceClosure.lean} reduces all 18 rearrangement fields and \code{hUpperSlope} to 3 pure 1D P\'olya--Szeg\H{o} primitives (\code{Classical1DPolyaSzegoDirichlet}) and proves quadratic growth $128(3+2a/d)$ (explicitly non-sharp; $32(3+2a/d)$ also holds) and \code{HasFDerivAt} from generic FTC primitives (\code{Ch44GenericAnalysisInputs}), while \code{WeylHarmonicDiskClosure.lean} discharges \code{hWeylDisk} via Mathlib radial mollifiers strictly independently of \S4.4. Full five-class separation of machine-verified deductions, external literature fields, paper-proved PDE/variational interfaces, paper-only proofs, and replayed numerical certificates is documented in \code{methodology/wave26-formal-evidence-boundary-matrix.md}.
+
+\section{Variational Formulation and the Single Critical Threshold}
+\label{sec:threshold}
+
+Translating types from $(a,a+1)^2$ to $Q = (0,1)^2$, write $e=(1,1)$, $s = y_1 + y_2$, and let $v_a$ minimize
+\begin{equation}
+\label{eq:rc-obj}
+J_a(v) := \int_Q \left\{ \frac{1}{2}|\nabla v(y) - ae - y|^2 + v(y) \right\} dy
+\end{equation}
+over nonnegative finite-energy convex functions on $Q$, extended continuously to $\overline{Q}$. A \emph{paid two-ended chord} is a 1D supporting contact segment with positive utility and nonzero slope $p \neq 0$ intersecting $Q$ with both endpoints on $\partial Q$.
+
+\begin{assumption}[Unconditional Exterior Structure \citep{mccann2026freeboundary}]
+\label{assump:mrz-ch2}
+From \citet[Theorem~1.1, Lemma~A.1 (unconditional global Lipschitz constant $2\sup_\Omega|x|$), Theorem~A.6, Corollary~A.8]{mccann2026freeboundary}: $v_a \in \mathrm{Lip}(\overline{Q}) \cap C^{1,1}_{\mathrm{loc}}(Q)$; $Q$ partitions into zero set $Z_a = \{v_a=0\}$ (either positive area or positive boundary length), 1D paid leaves reaching $\partial Q$, and an open singleton region with $\Delta v_a = 3$; no 2D affine face carries nonzero slope; and variational measure disintegration identities hold on Lipschitz test functions. (\texttt{Assumption~1} [$C^1(\overline{Q})$], \texttt{Theorem~1.5}, and withdrawn v3 \texttt{Theorem~4.1} / \texttt{Remark~1.9} are \emph{not} assumed.)
+\end{assumption}
+
+\begin{theorem}[Critical Bunching Threshold]
+\label{thm:main-threshold}
+Under Assumption~\ref{assump:mrz-ch2}, there exists a unique $a_* > 0$ such that paid two-ended chords exist for $v_a$ if and only if $a > a_*$. Moreover there exists $S_* \in (0, \sqrt{2/3})$ satisfying
+\begin{equation}
+\label{eq:kappa}
+a_* = \kappa(S_*) := \frac{1}{2S_*} - \frac{3S_*}{4}.
+\end{equation}
+Above $a_*$, the entire anti-diagonal band $t_a < y_1+y_2 < S_*$ (with $t_a > 0$ solving the Rochet--Chon\'e / McCann--Zhang quadratic $\frac{3}{2}t_a^2 + 2at_a = 1$, yielding $a_*(S_*) = \frac{1}{2S_*} - \frac{3S_*}{4}$ as in \citealp{rochet1998ironing,mccann2024multidimensional}) consists of paid two-ended chords together with the terminal paid chord $y_1+y_2 = S_*$; at $a = a_*$, $Z_{a_*} = \{y \in \overline{Q} : y_1+y_2 \le S_*\}$.
+\end{theorem}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/chord_onset.png}
+\caption{Exploratory finite-grid diagnostics (non-certified). \emph{Left:} endpoint-minus-midpoint utility gap ($\times 10^{-3}$) versus anti-diagonal chord sum $s = y_1 + y_2$ across three independent discretizations, showing empirical departure from full-chord flatness near $S_* \approx 0.590$. \emph{Right:} gap profiles on a common grid across $a \in \{0.39, 0.43, 0.8\}$, illustrating exterior invariance above onset.}
+\label{fig:chord-onset}
+\end{figure}
+
+\section{Pentagon $L^2$ Reduction and Certified Brackets}
+\label{sec:projection}
+
+On $D_r = \{y \in Q : y_1+y_2 > r\}$ ($r = 1/8$), minimizing $J_a$ modulo linear terms reduces $S_*$ to the projection of $f_b(y) = F(y) - h(b)e$ onto the $H^1$ convex-gradient cone $K \subset L^2(D_r;\R^2)$, where $\operatorname{div} F = 3$, $h(b) = \frac{3}{4}b - \frac{1}{2b}$, and convex-trace monitoring uses the cut-trace curvature observable $\ell_b(u) := \int_{-b}^{b} (d^2 - b^2/3)\,U(b,d)\,dd$ (parameterized along anti-diagonal offset $d$).
+
+\begin{theorem}[Free Convex-Gradient Cone Moreau Error Ball]
+\label{thm:free-moreau}
+Let $p = P_K f$ be the $L^2$ projection onto a closed convex cone $K \subset H$. For every primal test $g \in K$ and every dual vector $\xi \in K^\circ$ in the \emph{free} polar cone $K^\circ = \{z \in H : \langle z, q\rangle \le 0\ \forall q \in K\}$, setting $m := \frac{1}{2}(f + g - \xi)$ and
+\[
+\operatorname{moreauGapSq}(f,g,\xi) := \|g + \xi - f\|^2 - 2\langle g,\xi\rangle = \|g - f\|^2 - 2\langle f,\xi\rangle + \|\xi\|^2,
+\]
+one has the unconditional error-ball bound
+\begin{equation}
+\label{eq:free-moreau}
+\|p - m\|^2 \le \frac{\operatorname{moreauGapSq}(f,g,\xi) - 2\langle g,\xi\rangle}{4} \le \frac{1}{2}\,\operatorname{moreauGapSq}(f,g,\xi).
+\end{equation}
+Since $-\langle g,\xi\rangle \ge 0$, the stronger inequality $\le \frac{1}{4}\operatorname{moreauGapSq}(f,g,\xi)$ is false in general: on $H=\R$, $K=[0,\infty)$, taking $f=p=0$, $g=1 \in K$, and $\xi=-1 \in K^\circ$ gives $m=1$, $\operatorname{moreauGapSq}(0,1,-1) = 2$, and $\|p-m\|^2 = 1 > \frac{1}{2} = \operatorname{moreauGapSq}/4$.
+\end{theorem}
+
+\begin{theorem}[Clamped-Cone Paired Null Certificate (Distinct from $\xi \in K^\circ$)]
+\label{thm:clamped-paired}
+Let $C \subseteq K$ be a clamped convex subcone. Because polar cones reverse inclusion ($K^\circ \subseteq C^\circ$), a dual test $z \in C^\circ$ need not belong to $K^\circ$, so $z \in C^\circ$ alone does \emph{not} generate an unconditional free-cone Moreau ball $\|p - m\|^2 \le \|m\|^2 - \langle f, g\rangle$. Indeed, for $H = \R$, $K = \R$, $C = \{0\}$, $f = p = g = 1 \in K$, and $z = 1 \in C^\circ$ ($z \notin K^\circ$), one obtains $m = 1/2$ and $\|m\|^2 - \langle f,g\rangle = -3/4 < 0$. Instead, for $g \in K$, $z \in C^\circ$, and $m = \frac{1}{2}(f+g-z)$, define the paired score
+\[
+M(f,g,z) := 2\langle g, z\rangle - \frac{1}{2}\|f - g - z\|^2.
+\]
+Under the null hypothesis $p \in C$, necessarily $M(f,g,z) \le -2\|p - m\|^2 \le 0$. Consequently, any dual witness $z \in C^\circ$ satisfying $M(f,g,z) + 2D > 0$ for some lower bound $0 \le D \le \|p - m\|^2$ unconditionally refutes $p \in C$ without requiring $z \in K^\circ$.
+\end{theorem}
+
+\begin{theorem}[Verified Exact-Rational and Outward Decimal Brackets on $S_*$ and $a_*$]
+\label{thm:brackets}
+With rational boundary witnesses checked exactly in Python (\texttt{fractions.Fraction}) and sound transfer kernels verified in Lean~4.36.0 (\code{Ch3\_6/ActualStage8AndPeelingCerts.lean}, \code{PolygonCoverageAndEndpointKernel.lean}):
+\begin{enumerate}
+\item \textbf{Round~1 Replay (\texttt{round1}):} $S_* \in \left(\frac{43}{80}, \frac{31}{50}\right)$ and $a_* \in \left(\frac{2117}{6200}, \frac{7253}{13760}\right)$.
+\item \textbf{Unconditional Chapters~2--3 Baseline (Stage~8 Core + Historical Local Hull):}
+\[
+S_* \in \left(\frac{57622}{100000},\; \frac{59239703}{100000000}\right), \qquad
+a_* \in \left(\frac{9471972765415373}{23695881200000000},\; \frac{2509778837}{5762200000}\right),
+\]
+with strictly outward-rounded 8-digit decimal enclosure $(0.39973076, 0.43555914)$ and width $< 0.0358284$.
+\item \textbf{\S4.5-Conditional Peeling Branch (Weak Poisson $\Delta U = 3$ + Matching Upper-Wall Normal Trace $(p-F)\cdot n = 0$):}
+\[
+S_* \in \left(\frac{11527107}{20000000},\; \frac{29619683}{50000000}\right), \qquad
+a_* \in \left(\frac{2368023136938533}{5923936600000000},\; \frac{401377412631653}{922168560000000}\right),
+\]
+with strictly outward-rounded 8-digit decimal enclosure $(0.39973809, 0.43525386)$ and width $< 0.0355158$ (reconstructed with full upstream ancestry $0.56994 \to 0.57622 \to 0.57635535$).
+\item \textbf{Independent Interior-Only NE-Disk Cross-Check (Weak Poisson $\Delta U = 3$ Alone):} Summing cubic barycentric NE-disk bubbles (which vanish identically along all triangle edges and therefore require no physical upper-wall flux terms) across $160{,}370$ primal triangles lying inside $B_{1/2}(1,1)$ under the strict radial condition gives $S_* \in (\frac{57630}{100000}, \frac{29619683}{50000000})$ and outward $(0.39973809, 0.43537868)$.
+\end{enumerate}
+Note that Stage~8's exact-rational \code{direct-hinges.json} centered squared-norm rounding understatement ($\sim 4.51605\times 10^{-13} < 451606/10^{18}$) is repaired in this release with positive re-verified margins ($>2.56004\times 10^{-12}$ Core; $>5.18762\times 10^{-12}$ Poisson), and an un-replayed archival working note mentioning $S_* > 0.57628009$ lies outside the verified release baseline.
+\end{theorem}
+
+\section{Upper-Edge Regularity, the Northeast Disk, and Quantitative Barriers}
+\label{sec:geometry}
+
+\begin{theorem}[Open Product Square]
+Every product $p \in (a,a+1)^2$ is chosen by a unique interior type $y_0 \in Q$, where $\det(D^2 v_a(y_0))^{-1} \ge 4/9$; consequently products in $(a,a+1)^2$ account for at least $4/9$ of buyers. Over any bounded open convex domain $D \subset \R^n$, the buyer share for $D \setminus \{0\}$ is at least $[n/(n+1)]^n \to 1/e$ (classical proof in \code{full\_monograph.pdf}, Theorem~4.7).
+\end{theorem}
+
+\begin{theorem}[Upper-Edge $C^{1,1}$ Regularity via Even Reflection, \S4.4]
+\label{thm:upper-c11}
+Let $A = a+1$ and define $U(t) = v_a(1-t_1, 1-t_2) + A(t_1+t_2)$ on $[0,1]^2$, extended evenly via $W(t) = U(|t_1|, |t_2|)$ to $D = (-1,1)^2$. Grounded on \code{Ch2OriginalModel} via measure-preserving inward rearrangement (\code{ch44\_hUpperSlope\_of\_rearrangement}) and 4-quadrant reflected integral minimality (\code{evenReflect\_real\_integral\_minimality}), a unified concrete affine lift (\code{concrete\_affine\_lift\_witness}) satisfies $|S|h^2 \le 128 r^2 E$ and quadratic growth $h \le 128(3 + 2a/d)r^2$ (valid, explicitly non-sharp; $32(3+2a/d)$ also holds), binding the Lipschitz limit to \code{HasFDerivAt} with $\partial_1 v_a(1, y_2) = A$ and $\partial_2 v_a(y_1, 1) = A$ (\code{Ch4\_4/ConcreteAffineLiftAnd\-C11Closure.lean}, \code{Ch4\_4/RearrangementAndIntegralClosure.lean}; companion proof in \code{pro\_closures/F06\_Upper\_Boundary\_Closure.pdf}).
+\end{theorem}
+
+\begin{theorem}[Northeast Quarter Disk \& Two-Coordinate Barrier, \S\S4.5--4.6 \& Ch.~5]
+\label{thm:ne-disk}
+Valid for all $a \ge 0$ and proved strictly independent of \S4.4 (\code{Ch4/NortheastPoissonDiskClosure.lean}, \code{Bridges/Ch45NortheastDisk\-BridgeClosure.lean}; companion proof \code{pro\_closures/F06\_Northeast\_Poisson\_Disk.pdf}): under explicit \code{Ch45Published\-MRZAndWeylInputs}, hinge-cap boundary exclusion, holomorphic quarter-turn cancellation ($h''(0)=h'''(0)=0$), Schwarz's lemma $|D^2 v - \frac{3}{2}I| \le \frac{3}{2}(|z|/R)^2$, and topological first-exit continuation force $R_{\max} \ge 1/2$ and $\lambda_{\min}(D^2 v_a) \ge \frac{3}{2}(1 - 4|z|^2)$ on $Q \cap B_{1/2}(1,1)$, hence $a_* \le \sqrt{(2-L)^2 - 3/2} = 1.10035741358\dots$ ($L = 1/(2\sqrt{2})$). Conversely, the explicit two-coordinate barrier $H(x,y) = \max\{F(x)+ay-au, F(y)+ax-au\}$ with $F(x)=\frac{3}{2}(x-(2-a)/3)_+^2$ yields $a_* \ge a_L = 0.03611012498\dots$.
+\end{theorem}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/geometry_and_welfare.png}
+\caption{Supercritical geometry and welfare asymptotics. \emph{Left:} finite-grid consumer type partition on $Q=(0,1)^2$ at $a=0.7$, showing the excluded triangle, equal-quantity paid band, high-product region, other paid types, and the proved northeast harmonic quarter-disk boundary of radius $1/2$ (dashed curve). \emph{Right:} exact deadweight-loss increment relative to $a=1.11$ (solid curve) compared with $\frac{1}{4}\log(a/1.11)$ (dashed line) on a logarithmic shift scale.}
+\label{fig:geom-welfare}
+\end{figure}
+
+\section{Marginal Profit, Onset Equivalence, One-Ended Bunching, and Welfare}
+\label{sec:profit-welfare}
+
+\begin{theorem}[Marginal-Profit Excess \& Positive-Area One-Ended Bunching, Ch.~6]
+Under \citet[Proposition~2.4, Theorem~A.6, Corollary~A.8]{mccann2026freeboundary}, with reference measure $\mu_a = 3\,dy|_Q + a\,d\calH^1|_W + a\,d\calH^1|_S$ on $\overline{Q}$ and profit $\Pi(a) = \frac{1}{2}\int_Q |ae+y|^2 dy - \min_v J_a(v)$, we have $\mu_a(Z_a) = 1$, $|Z_a| \le 1/3$, and for all $a \ge 0$,
+\begin{equation}
+\label{eq:profit-id}
+\Pi'(a) - (2a + a t_a^2 + t_a^3) = \int_{Z_a \symdiff T_{t_a}} |s - t_a|\,d\mu_a \ge \frac{\mu_a(Z_a \symdiff T_{t_a})^2}{4(3+2a)},
+\end{equation}
+with equality if and only if $a \ge a_*$. Moreover, for every $0 < a \le a_*$, one-ended paid bunching leaves occupy strictly positive Lebesgue area in $Q$ (\S6.4).
+\end{theorem}
+
+\begin{theorem}[Supercritical Welfare Primitives, Seam Bunching, and O'Brien Remark 4.5, Ch.~7]
+For all $a \ge a_*$, centered allocations $\nabla v_a(y) - ae$ arise from the onset profile via shift and componentwise clipping. Explicitly: $\Pi = \mathrm{Cost} = \mathrm{Rev}/2$ globally; $\Pi(a) = a^2 + \frac{1}{4}\log a + O(1)$, $C(a) = a - \frac{1}{2}\log a + O(1)$, and $D(a) = \frac{1}{4}\log a + O(1)$ as $a \to \infty$; band birth powers scale as $O(\delta), O(\delta^2), O(\delta^3)$; one-ended bunching occupies positive area near any interior point of $s = S_*$ (conditional on \citealp[Theorem~1.1]{mccann2026freeboundary} boundary reach and 2D harmonic unique continuation); and for $0 \le p \le a-a_*$,
+\[
+P_a(p,p) = 2ap + \frac{3}{8}(t_{a-p}^2 - t_a^2) + \frac{1}{2}\log\frac{t_{a-p}}{t_a}.
+\]
+In O'Brien's unit-shift parameterization \citep{obrien2026sellers} ($r := a_{\mathrm{OB}} = \sqrt{2}\,a$ along $\tau = \frac{1}{\sqrt{2}}(1,1)$), \citet[Eq.~(5)]{obrien2026sellers} introduces the profit objective, \citet[Eq.~(8)]{obrien2026sellers} introduces the remainder $\Xi$, \citet[Theorem~1.1(1)]{obrien2026sellers} gives unit-mass asymptotics $\Pi_r = \frac{1}{2}r^2 + r\,\Xi(r)$, and \citet[Corollary~4.4, Remark~4.5]{obrien2026sellers} treat the square exclusion expansion and the $O(r^{-1})$ upper-bound question (with exclusion area $|Z_a| = t_a^2/2 = \frac{1}{8a^2} + O(a^{-4}) = \frac{1}{4r^2} + O(r^{-4})$, noting that the printed per-coordinate simplification in Remark~4.5 omits a factor of $1/2$ in $1/(8a^2)$). Under this identification, we establish
+\[
+\Xi(r) = \frac{\Pi(a)-a^2}{r} = \frac{\log r}{4r} + O(r^{-1}) \qquad (r \to \infty),
+\]
+exceeding $O(r^{-1})$ and answering in the negative the upper-bound question posed in \citet[Remark~4.5]{obrien2026sellers}: although exclusion vanishes at order $r^{-2}$, marginal profit satisfies $\Pi'(a) - 2a = \frac{1}{4a} + O(a^{-3})$, creating logarithmic profit excess $\Pi(a) - a^2 = \frac{1}{4}\log a + O(1)$ alongside logarithmic served-buyer deadweight loss $D(a) = \frac{1}{4}\log a + O(1)$ and consumer-surplus reduction $C(a) = a - \frac{1}{2}\log a + O(1)$.
+\end{theorem}
+
+\appendix
+
+\section{Formal Verification Matrix and External Trust Boundaries}
+\label{app:obligations}
+Table~\ref{tab:lean-map} summarizes the 52-module Lean~4.36.0 standalone Lake project (\code{F06FormalEconLab} + \code{F06FormalEconLabAudits}, 275 audited public theorems, \code{ch45\_independent\_of\_ch44\_closures = true}, built cleanly via \texttt{lake build} and audited across all public theorems via \texttt{\#check} and \texttt{\#print axioms} over standard axioms only). Python upstream triangulation, full-ancestry historical recovery, Round~4 anchor replay, cone-validity auditing (\code{numerical\_cone\_audit.json}), exact-rational LP solves, and CI scripts are audited separately. Five-class formal/numerical boundary matrices (\code{wave26-formal-evidence-boundary-matrix.md}) and epistemic boundaries (\code{scientific\_acceptance: NOT\_GRANTED}) are documented in \code{methodology/}.
+
+\begin{table}[htbp]
+\centering
+\caption{Summary mapping between paper sections and Lean~4.36.0 modules.}
+\label{tab:lean-map}
+\footnotesize
+\begin{tabular}{p{1.3cm}>{\raggedright\arraybackslash}p{4.5cm}p{2.0cm}>{\raggedright\arraybackslash}p{6.0cm}}
+\toprule
+Section & Lean Folder / Key Modules & Status & Explicit External Interfaces / Boundary \\
+\midrule
+Ch.\ 2 & \code{Ch2/*.lean} (9 mods incl.\ \code{CleanMRZ...}) & Lean-verified & \code{Ch2CleanOriginalModel} (MRZ~v4 Thm~1.1, Lem~A.1, A.6/A.8) \\
+Ch.\ 3 & \code{Ch3/*.lean} (3 mods incl.\ \code{ConvexGradient...}) & Lean-verified & \code{Ch3FreePentagonDivClass} ($L^2$ IBP), $H^1$--Lip density \\
+\S3.6 & \code{Ch3\_6/*.lean} (5 mods incl.\ \code{PolygonCoverage...}) & Kernel + Replay & External Python \code{Fraction} mesh; cone-audited (0 invalid) \\
+Ch.\ 4.4 & \code{Ch4\_4/*.lean} (11 mods incl.\ \code{FullRearrangement...}) & Lean-verified & \code{Classical1DPolya\-SzegoDirichlet}, \code{Ch44GenericAnalysisInputs} \\
+\S\S4.5--4.6 & \code{Ch4/*.lean} (5 mods incl.\ \code{WeylHarmonic...}) & Lean-verified & \code{Ch45PublishedMRZ\-InputsWithoutWeyl} (indep.\ of \S4.4) \\
+Ch.\ 4.7, 5 & --- & Math only & Classical proofs in \code{full\_monograph.pdf} \\
+Ch.\ 6 & \code{Ch6/*.lean} (4 mods incl.\ \code{ProSquareClosures}) & Lean-verified & \code{Ch6ZeroCutExteriorLocalization}, $L^1$ moment \\
+Ch.\ 6.4 & \code{Ch6\_4/*.lean}, \code{Bridges/*.lean} & Lean-verified & \code{Ch64BridgeBranchInputs} \\
+Ch.\ 7 & \code{Ch7/*.lean} (3 mods) & Lean-verified & \code{Ch7SeamPDEInterface}, unique cont. \\
+Audit & \code{Audits/TiltedSection\-ScalingObstruction} & Lean-verified & None (MRZ~v3 Thm~4.1 blow-up \& McShane) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Generative AI Use, Verification Boundaries, and Licensing}
+Under the direction of sole human author Jiarui Zhang (Independent Researcher; ORCID: \href{https://orcid.org/0009-0007-3220-6520}{0009-0007-3220-6520}; Email: \href{mailto:jiaruiz077@gmail.com}{jiaruiz077@gmail.com}), who handled topic selection, direction decisions, task design, resource organization, and verification arrangements, core candidate mathematical proofs were primarily discovered and generated by AI systems (\texttt{GPT-6 Pro}, \texttt{Codex}, and \texttt{Gemini}). The project underwent independent AI reviews, deterministic \texttt{Lean 4.36.0} kernel verification, and exact-rational computational replays (\code{methodology/}). All 52 Lean~4.36.0 modules and 275 public theorems and lemmas pass \texttt{lake build} and exhaustive \texttt{\#check}/\texttt{\#print axioms} checks over standard axioms only (\texttt{0} \texttt{sorry}, \texttt{0} custom axioms), while explicitly documented external literature theorems and paper-proved analytic/PDE interfaces remain typed assumptions (\code{wave26-formal-evidence-boundary-matrix.md}). No AI model is an author. This work has not undergone comprehensive mathematical review by human experts or formal academic peer review (\texttt{scientific\_acceptance: NOT\_GRANTED}), and automated checks must not be represented as unconditional end-to-end formalization or formal academic certification. Companion source files are hosted at \url{https://github.com/jiaruiz077-cloud/F06-Rochet-Chone-Square} (private pre-release; Zenodo archival DOI not yet assigned). The standalone papers and author-owned figures are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); author-owned Lean and Python source code is licensed under Apache License 2.0; all third-party materials retain their original licenses and attributions.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,77 @@
+\section{Seller's-market rates and the exposed face}
+\label{sec:rates}
+Here is a rate theorem for the full screening problem. It uses only the participation constraint, the quadratic cost and the geometry of the type distribution near a supporting hyperplane. The mass on a single hyperplane is zero in all the examples; the dimension of the face where that plane touches the type domain still matters.
+
+Let $K$ be a compact convex body in $\mathbb R^n$. Expectations are taken under a probability density $0<\lambda\le f\le\Lambda<\infty$ a.e. on $K$. Take a unit vector $\tau$, write $t$ for translation distance and put
+\[
+ m=\min_{y\in K}\tau\cdot y,\quad S=\{y\in K:\tau\cdot y=m\},\quad
+ d=n-\dim S,\qquad R(t)=\Pi(t\tau)-t^2/2-tm.
+\]
+The affine utility $t(\tau\cdot y-m)$ offers everyone the common allocation $t\tau$ and earns $t^2/2+tm$. Thus $R$ is the gain from the entire optimal menu over a feasible common product. Define
+\[
+ H_d(t)=\begin{cases}1&d=1,\\ \log(2+t)&d=2,\\(1+t)^{(d-2)/(d-1)}&d\ge3.\end{cases}
+\]
+\begin{theorem}[Worst-case rates by codimension]\label{thm:face}
+For $t\ge1$ the following bounds hold, with constants allowed to depend on the fixed domain, direction and density bounds:
+\[
+ 0\le R(t)\le C H_d(t),\quad
+ D(t):=\tfrac12\mathbb E|q_t-(y+t\tau)|^2\le R(t),\quad
+ \mathbb P(q_t=0)\le C H_d(t)/t^2.
+\]
+The law of $q_t/t$ has squared $W_2$ distance at most $C H_d(t)/t^2$ from the unit point mass at $\tau$. For each possible $d$ there are uniform examples in every ambient dimension $n\ge d$ where $R(t)\ge cH_d(t)$ for all sufficiently large $t$. On these examples $D(t)\ge c'H_d(t)$ if $d\ge2$. These sharpness assertions concern profit and, in the divergent cases, distortion. A matching general lower bound for exclusion is a different question.
+\end{theorem}
+\begin{proof}[Upper bounds]
+Set $L=\operatorname{diam}K$, $\ell(y)=\tau\cdot y-m$, and write any feasible utility as $t\ell+w$, with $g=\nabla w$. Cancellation in the profit integral gives the gain
+\begin{equation}\label{eq:radobj}
+ \mathbb E[y\cdot g-w]-\tfrac12\mathbb E|g|^2,\qquad w\ge-t\ell .
+\end{equation}
+It suffices to treat Lipschitz utilities by the menu truncation argument given in the discussion of the general model. Fix $x\in S$ and $0<\delta<L/2$. Parametrize $y=x+r\theta$ radially about $x$. The intersection along each admissible ray is an interval. Up to distance $\delta$, $-w\le t\delta$. Beyond it,
+\[
+ -w(x+r\theta)\le t\delta+\int_\delta^r |g(x+s\theta)|\,ds.
+\]
+For each fixed $x$ this follows on almost every ray by absolute continuity and polar coordinates, including when $x$ is a boundary point. Integrate in $r$ and $\theta$, exchange integrals, and bound $\int_s^L \Lambda r^{n-1}dr$ by $\Lambda L^n/n$. The result is
+\[
+ -\mathbb Ew\le t\delta+C\int_K |g(y)|\,|y-x|^{1-n}\mathbf1_{\{|y-x|\ge\delta\}}\,dy.
+\]
+When $k=\dim S>0$, take $\nu$ uniform on a fixed relative $k$-disk in $S$. For $k=0$ use a point mass. Average the kernel in this inequality against $\nu(dx)$ and denote it by $J_\delta(y)$. Let $r$ now denote distance to $\operatorname{aff} S$. The bound $\nu(B(y,h))\le C h^k$ for $h\le 2L$ gives
+\[
+ J_\delta(y)\le
+ \begin{cases}
+ C[1+\log(2L/\max\{r,\delta\})]&d=1,\\
+ C\max\{r,\delta\}^{1-d}&d\ge2 .
+ \end{cases}
+\]
+Indeed, on doubling annuli starting at $\max\{r,\delta\}$ the summands are at most $C h^{k+1-n}$. For $n=1$ the kernel is already bounded. Integrating the squared bounds in the $d$ transverse directions over a bounded cylinder gives
+\begin{equation}\label{eq:kernel}
+ \|J_\delta\|_{L^2(K)}^2\le
+ \begin{cases}
+ C &d=1,\\
+ C[1+\log(2L/\delta)]&d=2,\\
+ C[1+\delta^{2-d}]&d\ge3 .
+ \end{cases}
+\end{equation}
+For $d=1$ the integral of the squared logarithm is finite at zero. For $d\ge2$ the part outside the $\delta$-tube is bounded by a constant times $\int_\delta^{2L}r^{1-d}dr$, and the inner tube contributes $O(\delta^{2-d})$. Cauchy--Schwarz and $f\ge\lambda$ bound the linear terms in \eqref{eq:radobj} by $t\delta+C(1+\|J_\delta\|_2)(\mathbb E|g|^2)^{1/2}$. Maximizing the resulting quadratic gives $R(t)\le t\delta+C(1+\|J_\delta\|_2^2)$. Let $\delta\downarrow0$ for $d=1$, use $\delta=t^{-1}$ for $d=2$ and $\delta=t^{-1/(d-1)}$ for $d\ge3$. It suffices to consider large $t$, since the finite interval is bounded by first-best surplus.
+
+For the welfare inequality, the efficient potential $t\ell+|y|^2/2$ is feasible, assigns $t\tau+y$ and earns exactly $t^2/2+tm$. The first variation at the optimum against this competitor and exact quadratic expansion bound its profit gap below by $D(t)$. On $q_t=0$, $|t\tau+y|\ge t-\max_K|y|$. Finally $\mathbb E|q_t/t-\tau|^2\le (4D(t)+2\mathbb E|y|^2)/t^2$. Coupling with a point mass is unique.
+\end{proof}
+\begin{proof}[Matching profit and distortion orders]
+Use a uniform height-one $d$-dimensional pyramid whose apex is at the origin and whose base is perpendicular to $\tau$, times an $(n-d)$-dimensional box. For $d=1$ take an interval. The direction has no component in the box. The scalar $s=\tau\cdot y$ has distribution $s^d$ on $[0,1]$, so its density is $h(s)=d s^{d-1}$. Restrict the seller to products $k(s)\tau$ with $k$ nonnegative and increasing, and utility $\int_0^s k$. Fubini gives the objective
+\[
+ \int_0^1[(t+\phi(s))k(s)-k(s)^2/2]h(s)\,ds,\qquad
+ \phi(s)=(1+1/d)s-s^{1-d}/d.
+\]
+It has the feasible pointwise maximizer $k=(t+\phi)_+$. Moreover $\int\phi h=0$. Subtract $t^2/2+t\int\phi h$: the gain has integrand $\phi^2/2$ where $\phi\ge-t$, and $-t^2/2-t\phi\ge0$ on the remainder. When $d=1$, $t\ge1$ gives gain $1/6$. For $d\ge2$ fix $s_0>0$ small enough that $-\phi(s)\ge s^{1-d}/(2d)$ on $(0,s_0]$. For $s\ge (dt)^{-1/(d-1)}$ one has $\phi(s)\ge-t$. The contribution of the intervening interval is at least $c\int_{(dt)^{-1/(d-1)}}^{s_0}s^{1-d}ds$. This yields the asserted lower orders for the unrestricted optimum because this menu is feasible in it.
+
+For the distortion lower bound write $p(t)=\Pi(t\tau)$. Scaling the optimal utility by $1+\epsilon$ shows $2p=\mathbb E|q_t|^2$. The envelope gives $p'=\tau\cdot\mathbb E q_t$. Hence
+\[
+ \mathbb E|q_t-t\tau|^2=2(R(t)-tR'(t)).
+\]
+The function $R$ is concave because $p'$ is 1-Lipschitz along a unit direction. For $0<\epsilon<1$ its tangent at $t$ gives
+\[
+ R(t)-tR'(t)\ \ge\ [R(\epsilon t)-\epsilon R(t)]/(1-\epsilon).
+\]
+For $d=2$, choose fixed $\epsilon$ with $\epsilon C<c/2$ and use $\log(\epsilon t)\sim\log t$. For $d\ge3$, writing $\gamma=(d-2)/(d-1)<1$, choose $\epsilon$ small enough that $c\epsilon^\gamma>2C\epsilon$ (enlarging constants for the displayed bounds). In both cases the right side is $\gtrsim H_d(t)\to\infty$. The reverse triangle inequality in $L^2$ now yields $(2D)^{1/2}\ge (\mathbb E|q_t-t\tau|^2)^{1/2}-(\mathbb E|y|^2)^{1/2}$. This proves the matching distortion order.
+\end{proof}
+
+\paragraph{What the bound distinguishes.}
+In the plane a translation normal to a flat minimizing edge gives bounded deadweight loss. A translation toward an isolated minimizing vertex permits logarithmically growing loss, even on the same square. The face dimension supplies a worst-case bound; smoother contact or a particular density can improve a given instance. The proof uses no free-boundary regularity or numerical threshold. For $m=0$, O'Brien's monotonicity quantity in unit-mass normalization is $R(t)/t$ \cite[Theorem 3.1 and Lemma 4.1]{OB}. Thus the rates in Theorem~\ref{thm:face} answer its rate question at the level of sharp uniform orders for fixed face codimension. The constants need not be uniform over changing shapes or vanishing density bounds.
