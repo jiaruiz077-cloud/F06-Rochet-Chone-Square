@@ -29,5 +29,5 @@
       "resource_type": "software"
     }
   ],
-  "notes": "Publication deposit preparation (v1.0.0; Zenodo eligibility under separate inquiry; no DOI assigned yet). Standalone paper and author-owned figures licensed CC-BY-4.0; companion Lean/Python source code licensed Apache-2.0. scientific_acceptance = NOT_GRANTED."
+  "notes": "Publication deposit preparation (v1.0.0; Zenodo eligibility under separate inquiry; no DOI assigned yet). Standalone paper and author-owned figures licensed CC-BY-4.0; companion Lean/Python source code licensed Apache-2.0. public_release_authorization = GRANTED (GitHub Pre-release); scientific_acceptance = NOT_GRANTED."
 }

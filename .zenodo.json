@@ -26,5 +26,5 @@
       "resource_type": "software"
     }
   ],
-  "notes": "Software release preparation metadata (v1.0.0); Zenodo record eligibility under separate inquiry (no DOI assigned yet). Code licensed Apache-2.0 preserving Mathlib4 and Econlib (Daniel Lyng, 2026) Apache-2.0 attributions; paper/figures licensed CC-BY-4.0. scientific_acceptance = NOT_GRANTED."
+  "notes": "Software release preparation metadata (v1.0.0); Zenodo record eligibility under separate inquiry (no DOI assigned yet). Code licensed Apache-2.0 preserving Mathlib4 and Econlib (Daniel Lyng, 2026) Apache-2.0 attributions; paper/figures licensed CC-BY-4.0. public_release_authorization = GRANTED (GitHub Pre-release); scientific_acceptance = NOT_GRANTED."
 }

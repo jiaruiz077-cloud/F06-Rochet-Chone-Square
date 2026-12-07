@@ -25,5 +25,5 @@
       "resource_type": "software"
     }
   ],
-  "notes": "Software category deposit preparation (Zenodo eligibility under separate inquiry; no DOI assigned yet). Author-owned Lean/Python code licensed Apache-2.0 preserving Econlib (Copyright 2026 Daniel Lyng) and Mathlib4 Apache-2.0 notices; accompanying paper and figures licensed CC-BY-4.0. scientific_acceptance = NOT_GRANTED."
+  "notes": "Software category deposit preparation (Zenodo eligibility under separate inquiry; no DOI assigned yet). Author-owned Lean/Python code licensed Apache-2.0 preserving Econlib (Copyright 2026 Daniel Lyng) and Mathlib4 Apache-2.0 notices; accompanying paper and figures licensed CC-BY-4.0. public_release_authorization = GRANTED (GitHub Pre-release); scientific_acceptance = NOT_GRANTED."
 }

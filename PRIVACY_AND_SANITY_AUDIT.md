@@ -1,6 +1,6 @@
 # Privacy, Scope & Integrity Audit (`F06 v1.0.0`)
 
-> **Status**: PASS FOR PRIVATE GITHUB REPOSITORY & ARCHIVAL PACKAGING (`0` host paths, `0` local usernames, `0` unapproved emails, `0` API tokens, `0` private Google Drive/Docs URLs or bare Drive IDs, `0` bracketed placeholder tokens, `0` platform-wide telemetry/registry artifacts) | **Scientific Acceptance**: `scientific_acceptance: NOT_GRANTED`
+> **Status**: PASS FOR PUBLIC GITHUB REPOSITORY & ARCHIVAL PACKAGING (`0` host paths, `0` local usernames, `0` unapproved emails, `0` API tokens, `0` private Google Drive/Docs URLs or bare Drive IDs, `0` bracketed placeholder tokens, `0` platform-wide telemetry/registry artifacts) | **Public Release Authorization**: `public_release_authorization: GRANTED` | **Scientific Acceptance**: `scientific_acceptance: NOT_GRANTED`
 
 ## Scope Checked
 
